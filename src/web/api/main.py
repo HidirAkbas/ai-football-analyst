@@ -18,6 +18,7 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",
         "http://127.0.0.1:5173",
+        "https://ai-football-analyst-rqg3.vercel.app",
         "https://ai-football-analyst.vercel.app",
         "https://ai-football-analyst-git-main-hidirakbass-projects.vercel.app",
     ],

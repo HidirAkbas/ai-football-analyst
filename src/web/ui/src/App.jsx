@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
 import "./App.css";
 
-const API_BASE = "http://127.0.0.1:8000/api/v1";
+const API_ROOT =
+  import.meta.env.VITE_API_BASE_URL?.replace(/\/$/, "") || "http://127.0.0.1:8000";
+const API_BASE = `${API_ROOT}/api/v1`;
 const ACTIVE_SEASON = "25/26";
 
 const LEAGUE_META = {
@@ -12,6 +14,25 @@ const LEAGUE_META = {
     label: "La Liga",
   },
 };
+
+async function fetchJson(url, options = {}) {
+  const res = await fetch(url, options);
+  const contentType = res.headers.get("content-type") || "";
+
+  let data;
+  if (contentType.includes("application/json")) {
+    data = await res.json();
+  } else {
+    const text = await res.text();
+    data = { detail: text || `Request failed with status ${res.status}` };
+  }
+
+  if (!res.ok) {
+    throw new Error(data?.detail || `Request failed with status ${res.status}`);
+  }
+
+  return data;
+}
 
 function parseDate(value) {
   if (!value) return null;
@@ -447,31 +468,23 @@ function App() {
     setResult(null);
 
     try {
-      const [savedRes, fixtureRes] = await Promise.all([
-        fetch(
+      const [savedData, fixtureData] = await Promise.all([
+        fetchJson(
           `${API_BASE}/predict/remaining?league=${encodeURIComponent(
             selectedLeague
           )}&season=${encodeURIComponent(ACTIVE_SEASON)}`
         ),
-        fetch(
+        fetchJson(
           `${API_BASE}/predict/fixtures?league=${encodeURIComponent(
             selectedLeague
           )}&season=${encodeURIComponent(ACTIVE_SEASON)}`
         ),
       ]);
 
-      const savedData = await savedRes.json();
-      const fixtureData = await fixtureRes.json();
-
-      if (!savedRes.ok) {
-        throw new Error(savedData.detail || "Failed to load saved predictions.");
-      }
-
       const savedRows = Array.isArray(savedData.predictions) ? savedData.predictions : [];
-      const completedRows =
-        fixtureRes.ok && Array.isArray(fixtureData.completed_matches)
-          ? fixtureData.completed_matches
-          : [];
+      const completedRows = Array.isArray(fixtureData.completed_matches)
+        ? fixtureData.completed_matches
+        : [];
 
       const csvFixtures = savedRows.map((row, idx) => ({
         id: `${row.home_team}-${row.away_team}-${row.match_date || idx}`,
@@ -516,14 +529,9 @@ function App() {
   async function loadStandings(selectedLeague) {
     setLoadingStandings(true);
     try {
-      const res = await fetch(
+      const data = await fetchJson(
         `${API_BASE}/standings?league=${encodeURIComponent(selectedLeague)}`
       );
-      const data = await res.json();
-
-      if (!res.ok) {
-        throw new Error(data.detail || "Failed to load standings.");
-      }
 
       const table = Array.isArray(data.table) ? data.table : [];
       setStandings(table);
@@ -554,14 +562,9 @@ function App() {
     setLoadingStats(true);
 
     try {
-      const res = await fetch(
+      const data = await fetchJson(
         `${API_BASE}/stats/top-players?league=${encodeURIComponent(selectedLeague)}`
       );
-      const data = await res.json();
-
-      if (!res.ok) {
-        throw new Error(data.detail || "Failed to load player statistics.");
-      }
 
       setTopPlayers(Array.isArray(data.players) ? data.players : []);
     } catch (err) {
@@ -589,7 +592,7 @@ function App() {
     setLoadingPrediction(true);
 
     try {
-      const res = await fetch(`${API_BASE}/predict/match`, {
+      const data = await fetchJson(`${API_BASE}/predict/match`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -602,19 +605,13 @@ function App() {
         }),
       });
 
-      const data = await res.json();
-
-      if (!res.ok) {
-        throw new Error(data.detail || "Could not generate prediction.");
-      }
-
       setHomeTeam(selectedHomeTeam);
       setAwayTeam(selectedAwayTeam);
       setResult(data);
       setActiveTab("prediction");
       setFixturesInfo(
         data.saved_prediction_id
-          ? `Prediction saved successfully.`
+          ? "Prediction saved successfully."
           : "Prediction generated successfully."
       );
     } catch (err) {
