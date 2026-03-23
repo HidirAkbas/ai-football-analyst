@@ -1,0 +1,2041 @@
+League,Season,Date,HomeTeam,AwayTeam,FTHG,FTAG,xG_home,xG_away
+EPL,23/24,2023-08-11,Burnley,Manchester City,0,3,0.311032,2.40074
+EPL,23/24,2023-08-12,Arsenal,Nottingham Forest,2,1,0.84262,0.966305
+EPL,23/24,2023-08-12,Bournemouth,West Ham,1,1,1.51025,1.4834
+EPL,23/24,2023-08-12,Brighton,Luton,4,1,4.36748,1.88594
+EPL,23/24,2023-08-12,Everton,Fulham,0,1,2.59001,1.58144
+EPL,23/24,2023-08-12,Sheffield United,Crystal Palace,0,1,0.422704,2.27616
+EPL,23/24,2023-08-12,Newcastle United,Aston Villa,5,1,4.32208,1.486
+EPL,23/24,2023-08-13,Brentford,Tottenham,2,2,1.90756,1.45316
+EPL,23/24,2023-08-13,Chelsea,Liverpool,1,1,1.93258,1.29994
+EPL,23/24,2023-08-14,Manchester United,Wolverhampton Wanderers,1,0,1.97087,1.72228
+EPL,23/24,2023-08-18,Nottingham Forest,Sheffield United,2,1,1.37181,0.551038
+EPL,23/24,2023-08-19,Wolverhampton Wanderers,Brighton,1,4,2.68821,3.15562
+EPL,23/24,2023-08-19,Fulham,Brentford,0,3,0.399899,3.46888
+EPL,23/24,2023-08-19,Liverpool,Bournemouth,3,1,3.25448,1.3867
+EPL,23/24,2023-08-19,Tottenham,Manchester United,2,0,2.53904,2.44604
+EPL,23/24,2023-08-19,Manchester City,Newcastle United,1,0,1.22528,0.257154
+EPL,23/24,2023-08-20,Aston Villa,Everton,4,0,3.24336,0.721465
+EPL,23/24,2023-08-20,West Ham,Chelsea,3,1,1.71234,1.60916
+EPL,23/24,2023-08-21,Crystal Palace,Arsenal,0,1,1.06916,2.20593
+EPL,23/24,2023-08-25,Chelsea,Luton,3,0,3.41419,0.465741
+EPL,23/24,2023-08-26,Bournemouth,Tottenham,0,2,0.483582,2.26115
+EPL,23/24,2023-08-26,Arsenal,Fulham,2,2,3.23088,0.849817
+EPL,23/24,2023-08-26,Brentford,Crystal Palace,1,1,0.948011,1.06061
+EPL,23/24,2023-08-26,Everton,Wolverhampton Wanderers,0,1,1.89792,1.40228
+EPL,23/24,2023-08-26,Manchester United,Nottingham Forest,3,2,3.02803,0.960354
+EPL,23/24,2023-08-26,Brighton,West Ham,1,3,1.3743,2.9527
+EPL,23/24,2023-08-27,Burnley,Aston Villa,1,3,0.630605,2.83691
+EPL,23/24,2023-08-27,Sheffield United,Manchester City,1,2,0.762232,3.84804
+EPL,23/24,2023-08-27,Newcastle United,Liverpool,1,2,1.62037,0.856121
+EPL,23/24,2023-09-01,Luton,West Ham,1,2,2.02244,1.22528
+EPL,23/24,2023-09-02,Sheffield United,Everton,2,2,1.575,2.73871
+EPL,23/24,2023-09-02,Manchester City,Fulham,5,1,2.00152,1.46427
+EPL,23/24,2023-09-02,Brentford,Bournemouth,2,2,3.07185,2.11013
+EPL,23/24,2023-09-02,Burnley,Tottenham,2,5,1.66604,2.39785
+EPL,23/24,2023-09-02,Chelsea,Nottingham Forest,0,1,2.28442,1.1505
+EPL,23/24,2023-09-02,Brighton,Newcastle United,3,1,1.32258,0.90476
+EPL,23/24,2023-09-03,Crystal Palace,Wolverhampton Wanderers,3,2,2.32935,1.13911
+EPL,23/24,2023-09-03,Liverpool,Aston Villa,3,0,2.73138,0.615503
+EPL,23/24,2023-09-03,Arsenal,Manchester United,3,1,1.90973,0.966109
+EPL,23/24,2023-09-16,Wolverhampton Wanderers,Liverpool,1,3,0.538833,2.82701
+EPL,23/24,2023-09-16,Tottenham,Sheffield United,2,1,2.15909,0.790655
+EPL,23/24,2023-09-16,West Ham,Manchester City,1,3,0.895632,4.15046
+EPL,23/24,2023-09-16,Aston Villa,Crystal Palace,3,1,2.31518,1.11696
+EPL,23/24,2023-09-16,Fulham,Luton,1,0,1.75704,1.45705
+EPL,23/24,2023-09-16,Manchester United,Brighton,1,3,0.719951,1.93908
+EPL,23/24,2023-09-16,Newcastle United,Brentford,1,0,1.50126,0.633678
+EPL,23/24,2023-09-17,Bournemouth,Chelsea,0,0,1.32515,1.39677
+EPL,23/24,2023-09-17,Everton,Arsenal,0,1,0.28317,0.802605
+EPL,23/24,2023-09-18,Nottingham Forest,Burnley,1,1,0.705795,0.807651
+EPL,23/24,2023-09-23,Luton,Wolverhampton Wanderers,1,1,2.24101,0.762984
+EPL,23/24,2023-09-23,Manchester City,Nottingham Forest,2,0,1.33984,0.729109
+EPL,23/24,2023-09-23,Crystal Palace,Fulham,0,0,0.37236,0.542678
+EPL,23/24,2023-09-23,Brentford,Everton,1,3,1.57402,2.51497
+EPL,23/24,2023-09-23,Burnley,Manchester United,0,1,0.935444,0.840273
+EPL,23/24,2023-09-24,Chelsea,Aston Villa,0,1,1.19716,1.13479
+EPL,23/24,2023-09-24,Brighton,Bournemouth,3,1,2.14533,1.58984
+EPL,23/24,2023-09-24,Arsenal,Tottenham,2,2,2.3429,2.21166
+EPL,23/24,2023-09-24,Liverpool,West Ham,3,1,4.14262,1.53878
+EPL,23/24,2023-09-24,Sheffield United,Newcastle United,0,8,0.579392,5.1082
+EPL,23/24,2023-09-30,Aston Villa,Brighton,6,1,1.90746,1.72819
+EPL,23/24,2023-09-30,Everton,Luton,1,2,3.65377,1.5102
+EPL,23/24,2023-09-30,Manchester United,Crystal Palace,0,1,1.55408,1.19015
+EPL,23/24,2023-09-30,Newcastle United,Burnley,2,0,3.08516,0.801849
+EPL,23/24,2023-09-30,Bournemouth,Arsenal,0,4,0.644443,4.0742
+EPL,23/24,2023-09-30,West Ham,Sheffield United,2,0,3.19753,0.911997
+EPL,23/24,2023-09-30,Wolverhampton Wanderers,Manchester City,2,1,0.673985,0.98075
+EPL,23/24,2023-09-30,Tottenham,Liverpool,2,1,2.18823,1.12299
+EPL,23/24,2023-10-01,Nottingham Forest,Brentford,1,1,0.800317,1.75862
+EPL,23/24,2023-10-02,Fulham,Chelsea,0,2,0.889383,1.98461
+EPL,23/24,2023-10-03,Luton,Burnley,1,2,1.53058,0.920206
+EPL,23/24,2023-10-07,Luton,Tottenham,0,1,0.848118,2.37947
+EPL,23/24,2023-10-07,Burnley,Chelsea,1,4,0.956642,1.97566
+EPL,23/24,2023-10-07,Everton,Bournemouth,3,0,3.16482,0.981732
+EPL,23/24,2023-10-07,Fulham,Sheffield United,3,1,2.26612,0.251809
+EPL,23/24,2023-10-07,Manchester United,Brentford,2,1,1.29356,1.02509
+EPL,23/24,2023-10-07,Crystal Palace,Nottingham Forest,0,0,0.982452,1.22105
+EPL,23/24,2023-10-08,Brighton,Liverpool,2,2,2.23187,2.51029
+EPL,23/24,2023-10-08,West Ham,Newcastle United,2,2,0.931345,1.97865
+EPL,23/24,2023-10-08,Wolverhampton Wanderers,Aston Villa,1,1,1.76232,1.81618
+EPL,23/24,2023-10-08,Arsenal,Manchester City,1,0,0.386558,0.858071
+EPL,23/24,2023-10-21,Liverpool,Everton,2,0,2.28568,0.0937725
+EPL,23/24,2023-10-21,Bournemouth,Wolverhampton Wanderers,1,2,1.01839,2.30454
+EPL,23/24,2023-10-21,Brentford,Burnley,3,0,3.15685,0.693129
+EPL,23/24,2023-10-21,Manchester City,Brighton,2,1,0.962509,0.963733
+EPL,23/24,2023-10-21,Newcastle United,Crystal Palace,4,0,3.73336,1.08795
+EPL,23/24,2023-10-21,Nottingham Forest,Luton,2,2,3.27549,1.49555
+EPL,23/24,2023-10-21,Chelsea,Arsenal,2,2,1.71838,1.05791
+EPL,23/24,2023-10-21,Sheffield United,Manchester United,1,2,1.41074,1.46187
+EPL,23/24,2023-10-22,Aston Villa,West Ham,4,1,2.34143,0.659622
+EPL,23/24,2023-10-23,Tottenham,Fulham,2,0,1.63523,0.745838
+EPL,23/24,2023-10-27,Crystal Palace,Tottenham,1,2,0.561834,0.989103
+EPL,23/24,2023-10-28,Chelsea,Brentford,0,2,1.71801,2.48137
+EPL,23/24,2023-10-28,Bournemouth,Burnley,2,1,1.10052,0.90255
+EPL,23/24,2023-10-28,Arsenal,Sheffield United,5,0,3.03496,0.0281554
+EPL,23/24,2023-10-28,Wolverhampton Wanderers,Newcastle United,2,2,0.863393,2.31987
+EPL,23/24,2023-10-29,West Ham,Everton,0,1,0.618578,0.733813
+EPL,23/24,2023-10-29,Aston Villa,Luton,3,1,3.07654,0.453117
+EPL,23/24,2023-10-29,Brighton,Fulham,1,1,1.31996,0.552523
+EPL,23/24,2023-10-29,Liverpool,Nottingham Forest,3,0,2.70428,0.642014
+EPL,23/24,2023-10-29,Manchester United,Manchester City,0,3,0.714628,4.54595
+EPL,23/24,2023-11-04,Fulham,Manchester United,0,1,1.18241,0.697095
+EPL,23/24,2023-11-04,Brentford,West Ham,3,2,1.82944,1.75505
+EPL,23/24,2023-11-04,Burnley,Crystal Palace,0,2,1.4998,1.43653
+EPL,23/24,2023-11-04,Everton,Brighton,1,1,0.617607,0.442489
+EPL,23/24,2023-11-04,Manchester City,Bournemouth,6,1,2.39949,0.643127
+EPL,23/24,2023-11-04,Sheffield United,Wolverhampton Wanderers,2,1,1.10165,1.14803
+EPL,23/24,2023-11-04,Newcastle United,Arsenal,1,0,1.12355,0.535473
+EPL,23/24,2023-11-05,Nottingham Forest,Aston Villa,2,0,0.592447,1.33116
+EPL,23/24,2023-11-05,Luton,Liverpool,1,1,1.3411,3.03925
+EPL,23/24,2023-11-06,Tottenham,Chelsea,1,4,0.959108,4.05865
+EPL,23/24,2023-11-11,Wolverhampton Wanderers,Tottenham,2,1,1.90884,0.432315
+EPL,23/24,2023-11-11,Arsenal,Burnley,3,1,2.63194,0.327706
+EPL,23/24,2023-11-11,Crystal Palace,Everton,2,3,1.89194,1.7904
+EPL,23/24,2023-11-11,Manchester United,Luton,1,0,2.74105,0.408265
+EPL,23/24,2023-11-11,Bournemouth,Newcastle United,2,0,2.78424,0.306141
+EPL,23/24,2023-11-12,Aston Villa,Fulham,3,1,2.86039,0.648745
+EPL,23/24,2023-11-12,Brighton,Sheffield United,1,1,1.08601,0.84434
+EPL,23/24,2023-11-12,Liverpool,Brentford,3,0,1.56004,1.44954
+EPL,23/24,2023-11-12,West Ham,Nottingham Forest,3,2,2.06402,1.42128
+EPL,23/24,2023-11-12,Chelsea,Manchester City,4,4,3.47238,3.19324
+EPL,23/24,2023-11-25,Manchester City,Liverpool,1,1,1.79622,0.766278
+EPL,23/24,2023-11-25,Burnley,West Ham,1,2,1.44228,1.36963
+EPL,23/24,2023-11-25,Luton,Crystal Palace,2,1,0.996153,1.83546
+EPL,23/24,2023-11-25,Newcastle United,Chelsea,4,1,2.15227,0.968061
+EPL,23/24,2023-11-25,Nottingham Forest,Brighton,2,3,2.22655,1.21792
+EPL,23/24,2023-11-25,Sheffield United,Bournemouth,1,3,0.816227,3.13975
+EPL,23/24,2023-11-25,Brentford,Arsenal,0,1,1.66315,1.82699
+EPL,23/24,2023-11-26,Tottenham,Aston Villa,1,2,2.22542,2.39755
+EPL,23/24,2023-11-26,Everton,Manchester United,0,3,2.49764,2.07334
+EPL,23/24,2023-11-27,Fulham,Wolverhampton Wanderers,3,2,2.49057,1.57875
+EPL,23/24,2023-12-02,Arsenal,Wolverhampton Wanderers,2,1,3.30368,1.07886
+EPL,23/24,2023-12-02,Brentford,Luton,3,1,3.25952,0.227176
+EPL,23/24,2023-12-02,Burnley,Sheffield United,5,0,2.60469,0.618131
+EPL,23/24,2023-12-02,Nottingham Forest,Everton,0,1,0.673085,0.623789
+EPL,23/24,2023-12-02,Newcastle United,Manchester United,1,0,2.90191,0.422674
+EPL,23/24,2023-12-03,Bournemouth,Aston Villa,2,2,2.54937,0.89511
+EPL,23/24,2023-12-03,Chelsea,Brighton,3,2,1.66304,0.855058
+EPL,23/24,2023-12-03,Liverpool,Fulham,4,3,2.72831,1.51005
+EPL,23/24,2023-12-03,West Ham,Crystal Palace,1,1,1.1466,0.987682
+EPL,23/24,2023-12-03,Manchester City,Tottenham,3,3,2.90729,0.433077
+EPL,23/24,2023-12-05,Wolverhampton Wanderers,Burnley,1,0,1.11886,0.781542
+EPL,23/24,2023-12-05,Luton,Arsenal,3,4,0.526254,2.58815
+EPL,23/24,2023-12-06,Brighton,Brentford,2,1,1.54099,1.22007
+EPL,23/24,2023-12-06,Fulham,Nottingham Forest,5,0,3.09427,0.218659
+EPL,23/24,2023-12-06,Sheffield United,Liverpool,0,2,0.834172,1.80116
+EPL,23/24,2023-12-06,Crystal Palace,Bournemouth,0,2,1.26441,1.79997
+EPL,23/24,2023-12-06,Aston Villa,Manchester City,1,0,2.1922,1.00198
+EPL,23/24,2023-12-06,Manchester United,Chelsea,2,1,4.03949,2.3512
+EPL,23/24,2023-12-07,Everton,Newcastle United,3,0,2.95393,1.29564
+EPL,23/24,2023-12-07,Tottenham,West Ham,1,2,1.61268,1.7409
+EPL,23/24,2023-12-09,Crystal Palace,Liverpool,1,2,1.79152,1.3708
+EPL,23/24,2023-12-09,Brighton,Burnley,1,1,2.96247,1.05162
+EPL,23/24,2023-12-09,Manchester United,Bournemouth,0,3,1.11296,1.9742
+EPL,23/24,2023-12-09,Sheffield United,Brentford,1,0,0.841976,0.644638
+EPL,23/24,2023-12-09,Wolverhampton Wanderers,Nottingham Forest,1,1,1.02199,1.21801
+EPL,23/24,2023-12-09,Aston Villa,Arsenal,1,0,0.628499,1.71667
+EPL,23/24,2023-12-10,Everton,Chelsea,2,0,1.11437,0.885512
+EPL,23/24,2023-12-10,Fulham,West Ham,5,0,2.1884,0.983
+EPL,23/24,2023-12-10,Luton,Manchester City,1,2,0.689037,2.23353
+EPL,23/24,2023-12-10,Tottenham,Newcastle United,4,1,4.40118,1.61368
+EPL,23/24,2023-12-15,Nottingham Forest,Tottenham,0,2,1.70569,1.60738
+EPL,23/24,2023-12-16,Chelsea,Sheffield United,2,0,3.27322,0.44014
+EPL,23/24,2023-12-16,Manchester City,Crystal Palace,2,2,2.41646,1.64977
+EPL,23/24,2023-12-16,Newcastle United,Fulham,3,0,4.27933,0.471042
+EPL,23/24,2023-12-16,Burnley,Everton,0,2,0.811435,2.22305
+EPL,23/24,2023-12-17,Arsenal,Brighton,2,0,2.76976,0.663054
+EPL,23/24,2023-12-17,Brentford,Aston Villa,1,2,0.796812,1.4664
+EPL,23/24,2023-12-17,West Ham,Wolverhampton Wanderers,3,0,1.03828,0.556206
+EPL,23/24,2023-12-17,Liverpool,Manchester United,0,0,1.97111,0.632715
+EPL,23/24,2023-12-21,Crystal Palace,Brighton,1,1,1.65409,1.33653
+EPL,23/24,2023-12-22,Aston Villa,Sheffield United,1,1,1.21861,0.646159
+EPL,23/24,2023-12-23,West Ham,Manchester United,2,0,1.51468,0.730496
+EPL,23/24,2023-12-23,Fulham,Burnley,0,2,1.38096,0.41714
+EPL,23/24,2023-12-23,Luton,Newcastle United,1,0,1.81844,1.41488
+EPL,23/24,2023-12-23,Nottingham Forest,Bournemouth,2,3,0.791806,1.89067
+EPL,23/24,2023-12-23,Tottenham,Everton,2,1,1.57527,1.98385
+EPL,23/24,2023-12-23,Liverpool,Arsenal,1,1,0.982901,0.851681
+EPL,23/24,2023-12-24,Wolverhampton Wanderers,Chelsea,2,1,1.74626,1.75447
+EPL,23/24,2023-12-26,Newcastle United,Nottingham Forest,1,3,2.79106,3.1074
+EPL,23/24,2023-12-26,Bournemouth,Fulham,3,0,2.07911,0.324365
+EPL,23/24,2023-12-26,Sheffield United,Luton,2,3,3.61788,0.715575
+EPL,23/24,2023-12-26,Burnley,Liverpool,0,2,0.972389,1.68451
+EPL,23/24,2023-12-26,Manchester United,Aston Villa,3,2,1.20104,1.83637
+EPL,23/24,2023-12-27,Brentford,Wolverhampton Wanderers,1,4,2.59347,1.89483
+EPL,23/24,2023-12-27,Chelsea,Crystal Palace,2,1,2.73005,0.958077
+EPL,23/24,2023-12-27,Everton,Manchester City,1,3,1.23529,2.28321
+EPL,23/24,2023-12-28,Brighton,Tottenham,4,2,3.84702,2.06955
+EPL,23/24,2023-12-28,Arsenal,West Ham,0,2,2.7884,1.59711
+EPL,23/24,2023-12-30,Luton,Chelsea,2,3,2.64093,1.57463
+EPL,23/24,2023-12-30,Aston Villa,Burnley,3,2,2.92587,1.11923
+EPL,23/24,2023-12-30,Crystal Palace,Brentford,3,1,1.61057,1.28731
+EPL,23/24,2023-12-30,Manchester City,Sheffield United,2,0,2.24229,0.263211
+EPL,23/24,2023-12-30,Wolverhampton Wanderers,Everton,3,0,2.64477,0.519641
+EPL,23/24,2023-12-30,Nottingham Forest,Manchester United,2,1,0.744348,0.651905
+EPL,23/24,2023-12-31,Fulham,Arsenal,2,1,1.52829,1.6591
+EPL,23/24,2023-12-31,Tottenham,Bournemouth,3,1,2.15027,1.58229
+EPL,23/24,2024-01-01,Liverpool,Newcastle United,4,2,6.67151,0.910974
+EPL,23/24,2024-01-02,West Ham,Brighton,0,0,0.9831,2.1552
+EPL,23/24,2024-01-12,Burnley,Luton,1,1,1.52023,0.965167
+EPL,23/24,2024-01-13,Chelsea,Fulham,1,0,2.0456,0.697847
+EPL,23/24,2024-01-13,Newcastle United,Manchester City,2,3,1.23638,2.55452
+EPL,23/24,2024-01-14,Everton,Aston Villa,0,0,1.03664,1.3435
+EPL,23/24,2024-01-14,Manchester United,Tottenham,2,2,0.923233,1.31224
+EPL,23/24,2024-01-20,Arsenal,Crystal Palace,5,0,3.52167,0.288083
+EPL,23/24,2024-01-20,Brentford,Nottingham Forest,3,2,1.94219,1.22251
+EPL,23/24,2024-01-21,Sheffield United,West Ham,2,2,2.61362,2.4241
+EPL,23/24,2024-01-21,Bournemouth,Liverpool,0,4,0.834585,1.53344
+EPL,23/24,2024-01-22,Brighton,Wolverhampton Wanderers,0,0,1.3701,1.14116
+EPL,23/24,2024-01-30,Nottingham Forest,Arsenal,1,2,0.631618,1.39143
+EPL,23/24,2024-01-30,Fulham,Everton,0,0,2.37499,2.83317
+EPL,23/24,2024-01-30,Luton,Brighton,4,0,3.63312,1.01366
+EPL,23/24,2024-01-30,Crystal Palace,Sheffield United,3,2,1.1601,0.768467
+EPL,23/24,2024-01-30,Aston Villa,Newcastle United,1,3,1.44485,3.3224
+EPL,23/24,2024-01-31,Tottenham,Brentford,3,2,3.36194,1.59637
+EPL,23/24,2024-01-31,Manchester City,Burnley,3,1,1.84756,1.49114
+EPL,23/24,2024-01-31,Liverpool,Chelsea,4,1,3.6627,0.477972
+EPL,23/24,2024-02-01,West Ham,Bournemouth,1,1,1.3128,1.13487
+EPL,23/24,2024-02-01,Wolverhampton Wanderers,Manchester United,3,4,2.27609,3.22698
+EPL,23/24,2024-02-03,Everton,Tottenham,2,2,3.25881,0.922371
+EPL,23/24,2024-02-03,Brighton,Crystal Palace,4,1,1.92591,0.241137
+EPL,23/24,2024-02-03,Burnley,Fulham,2,2,1.00428,1.28806
+EPL,23/24,2024-02-03,Newcastle United,Luton,4,4,2.37353,2.67463
+EPL,23/24,2024-02-03,Sheffield United,Aston Villa,0,5,1.52784,2.99015
+EPL,23/24,2024-02-04,Bournemouth,Nottingham Forest,1,1,1.1895,0.456548
+EPL,23/24,2024-02-04,Chelsea,Wolverhampton Wanderers,2,4,2.35967,2.48996
+EPL,23/24,2024-02-04,Manchester United,West Ham,3,0,0.96721,1.1807
+EPL,23/24,2024-02-04,Arsenal,Liverpool,3,1,2.8526,0.542052
+EPL,23/24,2024-02-05,Brentford,Manchester City,1,3,0.865741,2.10785
+EPL,23/24,2024-02-10,Manchester City,Everton,2,0,1.58971,0.192072
+EPL,23/24,2024-02-10,Fulham,Bournemouth,3,1,1.7456,2.60612
+EPL,23/24,2024-02-10,Liverpool,Burnley,3,1,3.14734,1.11123
+EPL,23/24,2024-02-10,Luton,Sheffield United,1,3,1.76215,1.98283
+EPL,23/24,2024-02-10,Tottenham,Brighton,2,1,2.10928,1.49285
+EPL,23/24,2024-02-10,Wolverhampton Wanderers,Brentford,0,2,1.05781,1.84908
+EPL,23/24,2024-02-10,Nottingham Forest,Newcastle United,2,3,0.968075,0.511375
+EPL,23/24,2024-02-11,West Ham,Arsenal,0,6,0.191065,3.99893
+EPL,23/24,2024-02-11,Aston Villa,Manchester United,1,2,2.64675,2.44591
+EPL,23/24,2024-02-12,Crystal Palace,Chelsea,1,3,0.719516,1.26948
+EPL,23/24,2024-02-17,Brentford,Liverpool,1,4,1.69518,3.08952
+EPL,23/24,2024-02-17,Burnley,Arsenal,0,5,0.335143,2.20575
+EPL,23/24,2024-02-17,Fulham,Aston Villa,1,2,1.41796,1.57297
+EPL,23/24,2024-02-17,Newcastle United,Bournemouth,2,2,2.38425,2.08098
+EPL,23/24,2024-02-17,Nottingham Forest,West Ham,2,0,2.66942,0.520016
+EPL,23/24,2024-02-17,Tottenham,Wolverhampton Wanderers,1,2,1.59768,1.77591
+EPL,23/24,2024-02-17,Manchester City,Chelsea,1,1,2.77713,1.82903
+EPL,23/24,2024-02-18,Sheffield United,Brighton,0,5,0.586214,3.35549
+EPL,23/24,2024-02-18,Luton,Manchester United,1,2,1.57234,3.58973
+EPL,23/24,2024-02-19,Everton,Crystal Palace,1,1,2.44588,0.734685
+EPL,23/24,2024-02-20,Manchester City,Brentford,1,0,2.53766,0.503799
+EPL,23/24,2024-02-21,Liverpool,Luton,4,1,3.70302,0.956512
+EPL,23/24,2024-02-24,Aston Villa,Nottingham Forest,4,2,3.48861,2.25569
+EPL,23/24,2024-02-24,Brighton,Everton,1,1,1.6538,0.286655
+EPL,23/24,2024-02-24,Crystal Palace,Burnley,3,0,2.41612,0.0760216
+EPL,23/24,2024-02-24,Manchester United,Fulham,1,2,1.96036,1.1385
+EPL,23/24,2024-02-24,Bournemouth,Manchester City,0,1,0.925889,1.79636
+EPL,23/24,2024-02-24,Arsenal,Newcastle United,4,1,2.59336,0.217373
+EPL,23/24,2024-02-25,Wolverhampton Wanderers,Sheffield United,1,0,1.21618,0.654342
+EPL,23/24,2024-02-26,West Ham,Brentford,4,2,2.06873,1.33683
+EPL,23/24,2024-03-02,Brentford,Chelsea,2,2,2.4732,2.1523
+EPL,23/24,2024-03-02,Everton,West Ham,1,3,3.12075,2.17948
+EPL,23/24,2024-03-02,Fulham,Brighton,3,0,1.37604,1.15198
+EPL,23/24,2024-03-02,Newcastle United,Wolverhampton Wanderers,3,0,3.33495,0.507769
+EPL,23/24,2024-03-02,Nottingham Forest,Liverpool,0,1,0.971466,1.32259
+EPL,23/24,2024-03-02,Tottenham,Crystal Palace,3,1,2.6625,0.277887
+EPL,23/24,2024-03-02,Luton,Aston Villa,2,3,2.43312,2.08586
+EPL,23/24,2024-03-03,Burnley,Bournemouth,0,2,1.60461,1.43616
+EPL,23/24,2024-03-03,Manchester City,Manchester United,3,1,2.64173,0.153764
+EPL,23/24,2024-03-04,Sheffield United,Arsenal,0,6,0.201374,2.47294
+EPL,23/24,2024-03-09,Manchester United,Everton,2,0,2.9016,1.8214
+EPL,23/24,2024-03-09,Bournemouth,Sheffield United,2,2,3.92657,1.91752
+EPL,23/24,2024-03-09,Crystal Palace,Luton,1,1,3.25103,1.08531
+EPL,23/24,2024-03-09,Wolverhampton Wanderers,Fulham,2,1,1.29589,2.94155
+EPL,23/24,2024-03-09,Arsenal,Brentford,2,1,1.59369,0.733239
+EPL,23/24,2024-03-10,Aston Villa,Tottenham,0,4,1.23267,2.25381
+EPL,23/24,2024-03-10,Brighton,Nottingham Forest,1,0,0.534518,0.687034
+EPL,23/24,2024-03-10,West Ham,Burnley,2,2,1.87414,0.88131
+EPL,23/24,2024-03-10,Liverpool,Manchester City,1,1,2.25492,1.37289
+EPL,23/24,2024-03-11,Chelsea,Newcastle United,3,2,1.78315,0.568435
+EPL,23/24,2024-03-13,Bournemouth,Luton,4,3,2.84403,2.79419
+EPL,23/24,2024-03-16,Burnley,Brentford,2,1,2.69776,1.25123
+EPL,23/24,2024-03-16,Luton,Nottingham Forest,1,1,0.853782,1.95268
+EPL,23/24,2024-03-16,Fulham,Tottenham,3,0,2.47234,2.14564
+EPL,23/24,2024-03-17,West Ham,Aston Villa,1,1,1.32829,0.911274
+EPL,23/24,2024-03-30,Newcastle United,West Ham,4,3,3.80922,0.994584
+EPL,23/24,2024-03-30,Bournemouth,Everton,2,1,1.39268,0.93378
+EPL,23/24,2024-03-30,Chelsea,Burnley,2,2,4.46643,2.10422
+EPL,23/24,2024-03-30,Nottingham Forest,Crystal Palace,1,1,0.784652,0.900972
+EPL,23/24,2024-03-30,Sheffield United,Fulham,3,3,1.78824,1.10254
+EPL,23/24,2024-03-30,Tottenham,Luton,2,1,2.46523,0.402402
+EPL,23/24,2024-03-30,Aston Villa,Wolverhampton Wanderers,2,0,1.28271,1.66232
+EPL,23/24,2024-03-30,Brentford,Manchester United,1,1,3.16487,0.989565
+EPL,23/24,2024-03-31,Liverpool,Brighton,2,1,3.21149,0.43922
+EPL,23/24,2024-03-31,Manchester City,Arsenal,0,0,1.22009,0.511402
+EPL,23/24,2024-04-02,Nottingham Forest,Fulham,3,1,1.94619,1.04304
+EPL,23/24,2024-04-02,Newcastle United,Everton,1,1,2.65009,1.69834
+EPL,23/24,2024-04-02,Bournemouth,Crystal Palace,1,0,1.30969,0.174389
+EPL,23/24,2024-04-02,Burnley,Wolverhampton Wanderers,1,1,1.12581,1.01021
+EPL,23/24,2024-04-02,West Ham,Tottenham,1,1,1.47017,1.39423
+EPL,23/24,2024-04-03,Arsenal,Luton,2,0,1.14384,0.292082
+EPL,23/24,2024-04-03,Brentford,Brighton,0,0,0.423299,1.22404
+EPL,23/24,2024-04-03,Manchester City,Aston Villa,4,1,3.87704,1.18643
+EPL,23/24,2024-04-04,Liverpool,Sheffield United,3,1,2.51772,0.720948
+EPL,23/24,2024-04-04,Chelsea,Manchester United,4,3,3.48048,1.56686
+EPL,23/24,2024-04-06,Crystal Palace,Manchester City,2,4,1.49472,2.26381
+EPL,23/24,2024-04-06,Aston Villa,Brentford,3,3,1.16333,1.42064
+EPL,23/24,2024-04-06,Everton,Burnley,1,0,0.659844,0.34699
+EPL,23/24,2024-04-06,Fulham,Newcastle United,0,1,0.834564,1.18012
+EPL,23/24,2024-04-06,Luton,Bournemouth,2,1,1.30478,0.616108
+EPL,23/24,2024-04-06,Wolverhampton Wanderers,West Ham,1,2,1.78341,1.14133
+EPL,23/24,2024-04-06,Brighton,Arsenal,0,3,0.428514,4.16518
+EPL,23/24,2024-04-07,Manchester United,Liverpool,2,2,0.814509,4.43457
+EPL,23/24,2024-04-07,Sheffield United,Chelsea,2,2,1.74265,0.521789
+EPL,23/24,2024-04-07,Tottenham,Nottingham Forest,3,1,1.61978,2.00122
+EPL,23/24,2024-04-13,Newcastle United,Tottenham,4,0,3.1483,0.737596
+EPL,23/24,2024-04-13,Brentford,Sheffield United,2,0,1.09071,0.834498
+EPL,23/24,2024-04-13,Burnley,Brighton,1,1,1.8522,0.889445
+EPL,23/24,2024-04-13,Manchester City,Luton,5,1,4.64245,0.809775
+EPL,23/24,2024-04-13,Nottingham Forest,Wolverhampton Wanderers,2,2,1.76244,1.45688
+EPL,23/24,2024-04-13,Bournemouth,Manchester United,2,2,2.38519,1.52274
+EPL,23/24,2024-04-14,Liverpool,Crystal Palace,0,1,3.04497,2.12879
+EPL,23/24,2024-04-14,West Ham,Fulham,0,2,1.45307,3.61413
+EPL,23/24,2024-04-14,Arsenal,Aston Villa,0,2,1.89003,0.929049
+EPL,23/24,2024-04-15,Chelsea,Everton,6,0,3.37093,1.21791
+EPL,23/24,2024-04-20,Luton,Brentford,1,5,0.497799,3.7809
+EPL,23/24,2024-04-20,Sheffield United,Burnley,1,4,1.97816,2.42338
+EPL,23/24,2024-04-20,Wolverhampton Wanderers,Arsenal,0,2,0.164516,1.66179
+EPL,23/24,2024-04-21,Everton,Nottingham Forest,2,0,0.473233,1.18916
+EPL,23/24,2024-04-21,Aston Villa,Bournemouth,3,1,2.62687,2.05211
+EPL,23/24,2024-04-21,Crystal Palace,West Ham,5,2,3.7185,1.34536
+EPL,23/24,2024-04-21,Fulham,Liverpool,1,3,0.83885,1.02445
+EPL,23/24,2024-04-23,Arsenal,Chelsea,5,0,3.45858,1.60343
+EPL,23/24,2024-04-24,Wolverhampton Wanderers,Bournemouth,0,1,0.484454,2.40311
+EPL,23/24,2024-04-24,Crystal Palace,Newcastle United,2,0,1.43661,0.55129
+EPL,23/24,2024-04-24,Everton,Liverpool,2,0,1.89111,1.87155
+EPL,23/24,2024-04-24,Manchester United,Sheffield United,4,2,3.51311,1.20517
+EPL,23/24,2024-04-25,Brighton,Manchester City,0,4,0.572021,1.90507
+EPL,23/24,2024-04-27,West Ham,Liverpool,2,2,0.794025,2.29298
+EPL,23/24,2024-04-27,Fulham,Crystal Palace,1,1,1.39418,1.05387
+EPL,23/24,2024-04-27,Manchester United,Burnley,1,1,3.06197,1.89591
+EPL,23/24,2024-04-27,Newcastle United,Sheffield United,5,1,2.93477,1.82408
+EPL,23/24,2024-04-27,Wolverhampton Wanderers,Luton,2,1,1.49011,0.90435
+EPL,23/24,2024-04-27,Everton,Brentford,1,0,1.21399,0.956356
+EPL,23/24,2024-04-27,Aston Villa,Chelsea,2,2,0.612257,1.56401
+EPL,23/24,2024-04-28,Bournemouth,Brighton,3,0,2.48132,1.35682
+EPL,23/24,2024-04-28,Tottenham,Arsenal,2,3,2.60458,1.51469
+EPL,23/24,2024-04-28,Nottingham Forest,Manchester City,0,2,2.17312,0.932063
+EPL,23/24,2024-05-02,Chelsea,Tottenham,2,0,2.22432,1.27064
+EPL,23/24,2024-05-03,Luton,Everton,1,1,0.950391,1.22959
+EPL,23/24,2024-05-04,Arsenal,Bournemouth,3,0,3.91372,0.4687
+EPL,23/24,2024-05-04,Brentford,Fulham,0,0,0.809379,1.45579
+EPL,23/24,2024-05-04,Burnley,Newcastle United,1,4,1.28632,4.25643
+EPL,23/24,2024-05-04,Sheffield United,Nottingham Forest,1,3,2.48986,1.93818
+EPL,23/24,2024-05-04,Manchester City,Wolverhampton Wanderers,5,1,4.52542,0.396887
+EPL,23/24,2024-05-05,Brighton,Aston Villa,1,0,2.63566,0.0644055
+EPL,23/24,2024-05-05,Chelsea,West Ham,5,0,4.21838,0.893899
+EPL,23/24,2024-05-05,Liverpool,Tottenham,4,2,3.26222,1.17205
+EPL,23/24,2024-05-06,Crystal Palace,Manchester United,4,0,2.0656,0.341417
+EPL,23/24,2024-05-11,Fulham,Manchester City,0,4,0.0886245,3.15218
+EPL,23/24,2024-05-11,Bournemouth,Brentford,1,2,1.07237,1.92722
+EPL,23/24,2024-05-11,Everton,Sheffield United,1,0,1.82411,0.465523
+EPL,23/24,2024-05-11,Newcastle United,Brighton,1,1,2.45163,1.91556
+EPL,23/24,2024-05-11,Tottenham,Burnley,2,1,3.00238,0.950331
+EPL,23/24,2024-05-11,West Ham,Luton,3,1,3.71009,0.640456
+EPL,23/24,2024-05-11,Wolverhampton Wanderers,Crystal Palace,1,3,1.1561,2.51452
+EPL,23/24,2024-05-11,Nottingham Forest,Chelsea,2,3,2.44569,2.41068
+EPL,23/24,2024-05-12,Manchester United,Arsenal,0,1,0.551669,1.73104
+EPL,23/24,2024-05-13,Aston Villa,Liverpool,3,3,2.71655,1.89968
+EPL,23/24,2024-05-14,Tottenham,Manchester City,0,2,1.84285,2.70331
+EPL,23/24,2024-05-15,Brighton,Chelsea,1,2,1.32423,1.544
+EPL,23/24,2024-05-15,Manchester United,Newcastle United,3,2,1.49706,2.27657
+EPL,23/24,2024-05-19,Arsenal,Everton,2,1,3.2117,0.664904
+EPL,23/24,2024-05-19,Brentford,Newcastle United,2,4,1.70157,3.65044
+EPL,23/24,2024-05-19,Brighton,Manchester United,0,2,1.9717,1.00404
+EPL,23/24,2024-05-19,Burnley,Nottingham Forest,1,2,1.08222,1.57962
+EPL,23/24,2024-05-19,Chelsea,Bournemouth,2,1,1.59771,2.002
+EPL,23/24,2024-05-19,Crystal Palace,Aston Villa,5,0,2.23189,0.598846
+EPL,23/24,2024-05-19,Liverpool,Wolverhampton Wanderers,2,0,5.65937,0.731254
+EPL,23/24,2024-05-19,Luton,Fulham,2,4,2.06743,1.11598
+EPL,23/24,2024-05-19,Manchester City,West Ham,3,1,2.31504,0.240159
+EPL,23/24,2024-05-19,Sheffield United,Tottenham,0,3,0.697312,3.19675
+EPL,24/25,2024-08-16,Manchester United,Fulham,1,0,2.04268,0.418711
+EPL,24/25,2024-08-17,Ipswich,Liverpool,0,2,0.342601,3.92906
+EPL,24/25,2024-08-17,Arsenal,Wolverhampton Wanderers,2,0,1.6283,0.575835
+EPL,24/25,2024-08-17,Everton,Brighton,0,3,0.405325,1.79083
+EPL,24/25,2024-08-17,Newcastle United,Southampton,1,0,0.433489,1.95483
+EPL,24/25,2024-08-17,Nottingham Forest,Bournemouth,1,1,1.24405,1.90915
+EPL,24/25,2024-08-17,West Ham,Aston Villa,1,2,2.8047,2.6703
+EPL,24/25,2024-08-18,Brentford,Crystal Palace,2,1,1.38064,1.14757
+EPL,24/25,2024-08-18,Chelsea,Manchester City,0,2,1.06123,1.18038
+EPL,24/25,2024-08-19,Leicester,Tottenham,1,1,1.02614,1.40775
+EPL,24/25,2024-08-24,Brighton,Manchester United,2,1,2.14153,1.28556
+EPL,24/25,2024-08-24,Crystal Palace,West Ham,0,2,1.3761,1.53421
+EPL,24/25,2024-08-24,Fulham,Leicester,2,1,1.96218,0.857005
+EPL,24/25,2024-08-24,Manchester City,Ipswich,4,1,3.07818,0.479999
+EPL,24/25,2024-08-24,Southampton,Nottingham Forest,0,1,0.214952,2.86475
+EPL,24/25,2024-08-24,Tottenham,Everton,4,0,2.61143,0.648869
+EPL,24/25,2024-08-24,Aston Villa,Arsenal,0,2,1.31664,1.41399
+EPL,24/25,2024-08-25,Wolverhampton Wanderers,Chelsea,2,6,2.4181,2.02935
+EPL,24/25,2024-08-25,Bournemouth,Newcastle United,1,1,2.53513,1.89287
+EPL,24/25,2024-08-25,Liverpool,Brentford,2,0,2.71877,0.457239
+EPL,24/25,2024-08-31,Arsenal,Brighton,1,1,2.41798,1.81748
+EPL,24/25,2024-08-31,Brentford,Southampton,3,1,3.86281,1.64713
+EPL,24/25,2024-08-31,Everton,Bournemouth,2,3,2.55629,2.95688
+EPL,24/25,2024-08-31,Ipswich,Fulham,1,1,0.707048,1.18883
+EPL,24/25,2024-08-31,Leicester,Aston Villa,1,2,0.774741,2.16385
+EPL,24/25,2024-08-31,Nottingham Forest,Wolverhampton Wanderers,1,1,1.41069,0.937632
+EPL,24/25,2024-08-31,West Ham,Manchester City,1,3,0.947201,3.19297
+EPL,24/25,2024-09-01,Newcastle United,Tottenham,2,1,1.58694,1.63304
+EPL,24/25,2024-09-01,Chelsea,Crystal Palace,1,1,2.97743,0.459708
+EPL,24/25,2024-09-01,Manchester United,Liverpool,0,3,1.50087,2.10397
+EPL,24/25,2024-09-14,Southampton,Manchester United,0,3,1.35593,3.02693
+EPL,24/25,2024-09-14,Brighton,Ipswich,0,0,1.75696,0.721323
+EPL,24/25,2024-09-14,Fulham,West Ham,1,1,2.88601,0.682719
+EPL,24/25,2024-09-14,Liverpool,Nottingham Forest,0,1,1.17044,0.589532
+EPL,24/25,2024-09-14,Crystal Palace,Leicester,2,2,2.88716,1.65187
+EPL,24/25,2024-09-14,Manchester City,Brentford,2,1,1.55279,1.05094
+EPL,24/25,2024-09-14,Aston Villa,Everton,3,2,3.15876,0.852158
+EPL,24/25,2024-09-14,Bournemouth,Chelsea,0,1,1.53731,0.932726
+EPL,24/25,2024-09-15,Tottenham,Arsenal,0,1,0.792595,1.1209
+EPL,24/25,2024-09-15,Wolverhampton Wanderers,Newcastle United,1,2,1.46969,1.48343
+EPL,24/25,2024-09-21,West Ham,Chelsea,0,3,0.758267,2.39727
+EPL,24/25,2024-09-21,Southampton,Ipswich,1,1,2.89813,1.645
+EPL,24/25,2024-09-21,Leicester,Everton,1,1,1.33793,1.82377
+EPL,24/25,2024-09-21,Liverpool,Bournemouth,3,0,2.43731,1.46979
+EPL,24/25,2024-09-21,Fulham,Newcastle United,3,1,3.21141,1.09768
+EPL,24/25,2024-09-21,Aston Villa,Wolverhampton Wanderers,3,1,2.37351,0.520117
+EPL,24/25,2024-09-21,Tottenham,Brentford,3,1,3.89481,0.893565
+EPL,24/25,2024-09-21,Crystal Palace,Manchester United,0,0,1.66928,2.35056
+EPL,24/25,2024-09-22,Brighton,Nottingham Forest,2,2,1.56836,1.36923
+EPL,24/25,2024-09-22,Manchester City,Arsenal,2,2,2.75588,1.28411
+EPL,24/25,2024-09-28,Newcastle United,Manchester City,1,1,1.34344,1.26516
+EPL,24/25,2024-09-28,Nottingham Forest,Fulham,0,1,0.614351,1.43592
+EPL,24/25,2024-09-28,Everton,Crystal Palace,2,1,1.10959,1.12358
+EPL,24/25,2024-09-28,Arsenal,Leicester,4,2,6.05305,0.337909
+EPL,24/25,2024-09-28,Brentford,West Ham,1,1,0.370222,0.878617
+EPL,24/25,2024-09-28,Chelsea,Brighton,4,2,3.65839,1.20712
+EPL,24/25,2024-09-28,Wolverhampton Wanderers,Liverpool,1,2,0.748925,2.11724
+EPL,24/25,2024-09-29,Ipswich,Aston Villa,2,2,1.84608,1.14494
+EPL,24/25,2024-09-29,Manchester United,Tottenham,0,3,0.600721,5.4072
+EPL,24/25,2024-09-30,Bournemouth,Southampton,3,1,1.44215,0.696068
+EPL,24/25,2024-10-05,Crystal Palace,Liverpool,0,1,0.609481,2.07332
+EPL,24/25,2024-10-05,Leicester,Bournemouth,1,0,0.912063,1.94963
+EPL,24/25,2024-10-05,Manchester City,Fulham,3,2,1.36684,2.75846
+EPL,24/25,2024-10-05,West Ham,Ipswich,4,1,4.39402,1.18463
+EPL,24/25,2024-10-05,Arsenal,Southampton,3,1,3.25165,1.27313
+EPL,24/25,2024-10-05,Brentford,Wolverhampton Wanderers,5,3,4.13513,0.696254
+EPL,24/25,2024-10-05,Everton,Newcastle United,0,0,0.692214,1.79048
+EPL,24/25,2024-10-06,Chelsea,Nottingham Forest,1,1,2.27752,1.66654
+EPL,24/25,2024-10-06,Aston Villa,Manchester United,0,0,0.532809,0.448537
+EPL,24/25,2024-10-06,Brighton,Tottenham,3,2,1.97217,1.09279
+EPL,24/25,2024-10-19,Tottenham,West Ham,4,1,1.44052,0.858803
+EPL,24/25,2024-10-19,Fulham,Aston Villa,1,3,2.63074,1.43595
+EPL,24/25,2024-10-19,Ipswich,Everton,0,2,1.174,1.60804
+EPL,24/25,2024-10-19,Manchester United,Brentford,2,1,1.76555,0.892843
+EPL,24/25,2024-10-19,Newcastle United,Brighton,0,1,1.93657,1.6779
+EPL,24/25,2024-10-19,Southampton,Leicester,2,3,2.42776,2.83826
+EPL,24/25,2024-10-19,Bournemouth,Arsenal,2,0,2.18419,0.740758
+EPL,24/25,2024-10-20,Wolverhampton Wanderers,Manchester City,1,2,0.761217,1.36569
+EPL,24/25,2024-10-20,Liverpool,Chelsea,2,1,2.22517,1.33904
+EPL,24/25,2024-10-21,Nottingham Forest,Crystal Palace,1,0,1.88573,0.835001
+EPL,24/25,2024-10-25,Leicester,Nottingham Forest,1,3,0.832415,2.54488
+EPL,24/25,2024-10-26,Manchester City,Southampton,1,0,3.16286,0.369989
+EPL,24/25,2024-10-26,Aston Villa,Bournemouth,1,1,1.974,0.328651
+EPL,24/25,2024-10-26,Brentford,Ipswich,4,3,4.09663,1.65698
+EPL,24/25,2024-10-26,Brighton,Wolverhampton Wanderers,2,2,1.51347,1.11074
+EPL,24/25,2024-10-26,Everton,Fulham,1,1,0.884845,1.49531
+EPL,24/25,2024-10-27,Chelsea,Newcastle United,2,1,1.61794,1.74225
+EPL,24/25,2024-10-27,Crystal Palace,Tottenham,1,0,0.978611,1.0192
+EPL,24/25,2024-10-27,West Ham,Manchester United,2,1,2.99312,2.62598
+EPL,24/25,2024-10-27,Arsenal,Liverpool,2,2,1.0883,1.35346
+EPL,24/25,2024-11-02,Newcastle United,Arsenal,1,0,0.859715,0.911305
+EPL,24/25,2024-11-02,Bournemouth,Manchester City,2,1,2.4493,2.3527
+EPL,24/25,2024-11-02,Ipswich,Leicester,1,1,1.33617,2.33858
+EPL,24/25,2024-11-02,Liverpool,Brighton,2,1,1.81037,1.01568
+EPL,24/25,2024-11-02,Nottingham Forest,West Ham,3,0,2.35011,0.132317
+EPL,24/25,2024-11-02,Southampton,Everton,1,0,0.540345,1.78581
+EPL,24/25,2024-11-02,Wolverhampton Wanderers,Crystal Palace,2,2,1.65018,2.64849
+EPL,24/25,2024-11-03,Tottenham,Aston Villa,4,1,2.09751,2.48749
+EPL,24/25,2024-11-03,Manchester United,Chelsea,1,1,2.1605,1.21071
+EPL,24/25,2024-11-04,Fulham,Brentford,2,1,1.43017,0.739231
+EPL,24/25,2024-11-09,Brentford,Bournemouth,3,2,1.56474,2.49234
+EPL,24/25,2024-11-09,Crystal Palace,Fulham,0,2,1.96037,2.25331
+EPL,24/25,2024-11-09,West Ham,Everton,0,0,1.1237,0.865983
+EPL,24/25,2024-11-09,Wolverhampton Wanderers,Southampton,2,0,0.912781,0.792655
+EPL,24/25,2024-11-09,Brighton,Manchester City,2,1,2.87116,2.60334
+EPL,24/25,2024-11-09,Liverpool,Aston Villa,2,0,2.68196,1.66337
+EPL,24/25,2024-11-10,Nottingham Forest,Newcastle United,1,3,1.17852,1.86904
+EPL,24/25,2024-11-10,Manchester United,Leicester,3,0,1.2369,0.417295
+EPL,24/25,2024-11-10,Tottenham,Ipswich,1,2,1.75088,2.18392
+EPL,24/25,2024-11-10,Chelsea,Arsenal,1,1,1.24067,1.9605
+EPL,24/25,2024-11-23,Leicester,Chelsea,1,2,0.967987,2.81658
+EPL,24/25,2024-11-23,Bournemouth,Brighton,1,2,1.91157,1.23059
+EPL,24/25,2024-11-23,Arsenal,Nottingham Forest,3,0,1.66016,0.403136
+EPL,24/25,2024-11-23,Everton,Brentford,0,0,1.5951,1.34314
+EPL,24/25,2024-11-23,Aston Villa,Crystal Palace,2,2,3.04455,1.61437
+EPL,24/25,2024-11-23,Fulham,Wolverhampton Wanderers,1,4,0.717158,1.33903
+EPL,24/25,2024-11-23,Manchester City,Tottenham,0,4,2.15899,3.30449
+EPL,24/25,2024-11-24,Southampton,Liverpool,2,3,1.53985,3.18835
+EPL,24/25,2024-11-24,Ipswich,Manchester United,1,1,1.98714,1.26912
+EPL,24/25,2024-11-25,Newcastle United,West Ham,0,2,1.49781,0.942824
+EPL,24/25,2024-11-29,Brighton,Southampton,1,1,1.86986,0.934969
+EPL,24/25,2024-11-30,Brentford,Leicester,4,1,2.21885,0.907555
+EPL,24/25,2024-11-30,Crystal Palace,Newcastle United,1,1,2.29595,0.020989
+EPL,24/25,2024-11-30,Nottingham Forest,Ipswich,1,0,1.76587,0.462771
+EPL,24/25,2024-11-30,Wolverhampton Wanderers,Bournemouth,2,4,0.866034,3.07901
+EPL,24/25,2024-11-30,West Ham,Arsenal,2,5,1.23539,3.99935
+EPL,24/25,2024-12-01,Chelsea,Aston Villa,3,0,1.94939,0.875443
+EPL,24/25,2024-12-01,Manchester United,Everton,4,0,1.76161,0.766749
+EPL,24/25,2024-12-01,Tottenham,Fulham,1,1,1.01086,1.57274
+EPL,24/25,2024-12-01,Liverpool,Manchester City,2,0,3.70054,0.745015
+EPL,24/25,2024-12-03,Ipswich,Crystal Palace,0,1,0.471708,1.65422
+EPL,24/25,2024-12-03,Leicester,West Ham,3,1,2.78061,2.87716
+EPL,24/25,2024-12-04,Everton,Wolverhampton Wanderers,4,0,1.49904,0.847724
+EPL,24/25,2024-12-04,Manchester City,Nottingham Forest,3,0,3.20169,0.802155
+EPL,24/25,2024-12-04,Newcastle United,Liverpool,3,3,1.52057,2.22766
+EPL,24/25,2024-12-04,Southampton,Chelsea,1,5,1.91014,5.8331
+EPL,24/25,2024-12-04,Arsenal,Manchester United,2,0,2.96684,0.256083
+EPL,24/25,2024-12-04,Aston Villa,Brentford,3,1,3.21673,1.13266
+EPL,24/25,2024-12-05,Fulham,Brighton,3,1,0.666644,1.09939
+EPL,24/25,2024-12-05,Bournemouth,Tottenham,1,0,3.27716,0.623934
+EPL,24/25,2024-12-07,Aston Villa,Southampton,1,0,2.51338,0.385832
+EPL,24/25,2024-12-07,Brentford,Newcastle United,4,2,1.746,1.95645
+EPL,24/25,2024-12-07,Crystal Palace,Manchester City,2,2,1.21476,1.5846
+EPL,24/25,2024-12-07,Manchester United,Nottingham Forest,2,3,1.4697,0.651217
+EPL,24/25,2024-12-08,Fulham,Arsenal,1,1,0.150988,2.4333
+EPL,24/25,2024-12-08,Ipswich,Bournemouth,1,2,1.5668,3.49127
+EPL,24/25,2024-12-08,Leicester,Brighton,2,2,1.42438,1.12184
+EPL,24/25,2024-12-08,Tottenham,Chelsea,3,4,3.25488,2.57326
+EPL,24/25,2024-12-09,West Ham,Wolverhampton Wanderers,2,1,1.19808,1.47567
+EPL,24/25,2024-12-14,Liverpool,Fulham,2,2,2.09698,1.2862
+EPL,24/25,2024-12-14,Arsenal,Everton,0,0,1.30865,0.132166
+EPL,24/25,2024-12-14,Wolverhampton Wanderers,Ipswich,1,2,1.23748,1.73349
+EPL,24/25,2024-12-14,Newcastle United,Leicester,4,0,3.95461,0.186759
+EPL,24/25,2024-12-14,Nottingham Forest,Aston Villa,2,1,2.2861,0.389423
+EPL,24/25,2024-12-15,Brighton,Crystal Palace,1,3,1.32323,3.00618
+EPL,24/25,2024-12-15,Manchester City,Manchester United,1,2,0.638103,2.04662
+EPL,24/25,2024-12-15,Chelsea,Brentford,2,1,2.59146,1.65861
+EPL,24/25,2024-12-15,Southampton,Tottenham,0,5,1.27356,3.89322
+EPL,24/25,2024-12-16,Bournemouth,West Ham,1,1,2.04842,1.81827
+EPL,24/25,2024-12-21,Aston Villa,Manchester City,2,1,2.05988,1.09627
+EPL,24/25,2024-12-21,Brentford,Nottingham Forest,0,2,0.769004,0.964897
+EPL,24/25,2024-12-21,West Ham,Brighton,1,1,1.22937,1.34379
+EPL,24/25,2024-12-21,Ipswich,Newcastle United,0,4,1.06427,3.23386
+EPL,24/25,2024-12-21,Crystal Palace,Arsenal,1,5,1.6052,3.05434
+EPL,24/25,2024-12-22,Fulham,Southampton,0,0,1.25255,0.280031
+EPL,24/25,2024-12-22,Everton,Chelsea,0,0,1.07081,1.51591
+EPL,24/25,2024-12-22,Manchester United,Bournemouth,0,3,2.28533,1.82831
+EPL,24/25,2024-12-22,Leicester,Wolverhampton Wanderers,0,3,0.78868,1.13531
+EPL,24/25,2024-12-22,Tottenham,Liverpool,3,6,1.20245,5.20214
+EPL,24/25,2024-12-26,Manchester City,Everton,1,1,2.51965,0.653289
+EPL,24/25,2024-12-26,Bournemouth,Crystal Palace,0,0,1.20189,0.500066
+EPL,24/25,2024-12-26,Chelsea,Fulham,1,2,1.55626,1.77929
+EPL,24/25,2024-12-26,Newcastle United,Aston Villa,3,0,2.82867,0.225522
+EPL,24/25,2024-12-26,Nottingham Forest,Tottenham,1,0,1.30018,1.05758
+EPL,24/25,2024-12-26,Southampton,West Ham,0,1,2.19833,1.90111
+EPL,24/25,2024-12-26,Wolverhampton Wanderers,Manchester United,2,0,0.826489,0.358876
+EPL,24/25,2024-12-26,Liverpool,Leicester,3,1,1.89935,0.22097
+EPL,24/25,2024-12-27,Brighton,Brentford,0,0,1.33538,0.961233
+EPL,24/25,2024-12-27,Arsenal,Ipswich,1,0,2.16462,0.0783327
+EPL,24/25,2024-12-29,Leicester,Manchester City,0,2,1.84208,1.58002
+EPL,24/25,2024-12-29,Crystal Palace,Southampton,2,1,3.05417,1.21853
+EPL,24/25,2024-12-29,Everton,Nottingham Forest,0,2,0.615191,2.02753
+EPL,24/25,2024-12-29,Fulham,Bournemouth,2,2,0.961566,1.70692
+EPL,24/25,2024-12-29,Tottenham,Wolverhampton Wanderers,2,2,2.28433,0.640697
+EPL,24/25,2024-12-29,West Ham,Liverpool,0,5,0.518279,3.29868
+EPL,24/25,2024-12-30,Aston Villa,Brighton,2,2,1.87997,0.938042
+EPL,24/25,2024-12-30,Ipswich,Chelsea,2,0,1.50093,1.60622
+EPL,24/25,2024-12-30,Manchester United,Newcastle United,0,2,1.00073,2.2424
+EPL,24/25,2025-01-01,Brentford,Arsenal,1,3,0.272604,1.99848
+EPL,24/25,2025-01-04,Tottenham,Newcastle United,1,2,1.00333,2.42963
+EPL,24/25,2025-01-04,Bournemouth,Everton,1,0,2.61852,0.561015
+EPL,24/25,2025-01-04,Aston Villa,Leicester,2,1,2.3456,0.81548
+EPL,24/25,2025-01-04,Crystal Palace,Chelsea,1,1,1.2766,1.51541
+EPL,24/25,2025-01-04,Manchester City,West Ham,4,1,1.97986,1.53286
+EPL,24/25,2025-01-04,Southampton,Brentford,0,5,0.249614,5.54874
+EPL,24/25,2025-01-04,Brighton,Arsenal,1,1,1.76513,1.81142
+EPL,24/25,2025-01-05,Fulham,Ipswich,2,2,2.65469,1.4434
+EPL,24/25,2025-01-05,Liverpool,Manchester United,2,2,2.862,1.67469
+EPL,24/25,2025-01-06,Wolverhampton Wanderers,Nottingham Forest,0,3,1.90463,2.57227
+EPL,24/25,2025-01-14,Brentford,Manchester City,2,2,2.39088,2.65315
+EPL,24/25,2025-01-14,West Ham,Fulham,3,2,0.937322,2.83581
+EPL,24/25,2025-01-14,Chelsea,Bournemouth,2,2,2.53808,1.14845
+EPL,24/25,2025-01-14,Nottingham Forest,Liverpool,1,1,0.5292,2.72291
+EPL,24/25,2025-01-15,Everton,Aston Villa,0,1,1.23126,1.28522
+EPL,24/25,2025-01-15,Leicester,Crystal Palace,0,2,2.09904,2.2647
+EPL,24/25,2025-01-15,Newcastle United,Wolverhampton Wanderers,3,0,2.13327,1.47433
+EPL,24/25,2025-01-15,Arsenal,Tottenham,2,1,2.25501,0.777071
+EPL,24/25,2025-01-16,Ipswich,Brighton,0,2,0.268127,1.06343
+EPL,24/25,2025-01-16,Manchester United,Southampton,3,1,3.10847,1.36705
+EPL,24/25,2025-01-18,Newcastle United,Bournemouth,1,4,0.837801,2.70174
+EPL,24/25,2025-01-18,Brentford,Liverpool,0,2,1.20021,4.16249
+EPL,24/25,2025-01-18,Leicester,Fulham,0,2,0.676934,2.36823
+EPL,24/25,2025-01-18,West Ham,Crystal Palace,0,2,0.221062,1.62561
+EPL,24/25,2025-01-18,Arsenal,Aston Villa,2,2,1.64458,1.20602
+EPL,24/25,2025-01-19,Everton,Tottenham,3,2,2.56089,1.35719
+EPL,24/25,2025-01-19,Manchester United,Brighton,1,3,1.31823,2.17172
+EPL,24/25,2025-01-19,Nottingham Forest,Southampton,3,2,2.36419,1.25922
+EPL,24/25,2025-01-19,Ipswich,Manchester City,0,6,0.795637,3.20228
+EPL,24/25,2025-01-20,Chelsea,Wolverhampton Wanderers,3,1,3.14882,1.06726
+EPL,24/25,2025-01-25,Bournemouth,Nottingham Forest,5,0,2.8254,0.996166
+EPL,24/25,2025-01-25,Brighton,Everton,0,1,0.64378,0.870883
+EPL,24/25,2025-01-25,Liverpool,Ipswich,4,1,2.16809,0.804707
+EPL,24/25,2025-01-25,Southampton,Newcastle United,1,3,0.825621,3.08319
+EPL,24/25,2025-01-25,Wolverhampton Wanderers,Arsenal,0,1,0.514724,0.887358
+EPL,24/25,2025-01-25,Manchester City,Chelsea,3,1,2.23213,1.49843
+EPL,24/25,2025-01-26,Crystal Palace,Brentford,1,2,1.23177,1.92037
+EPL,24/25,2025-01-26,Tottenham,Leicester,1,2,1.27483,1.40469
+EPL,24/25,2025-01-26,Aston Villa,West Ham,1,1,0.907851,1.67886
+EPL,24/25,2025-01-26,Fulham,Manchester United,0,1,0.560571,0.201988
+EPL,24/25,2025-02-01,Nottingham Forest,Brighton,7,0,4.0677,0.756296
+EPL,24/25,2025-02-01,Bournemouth,Liverpool,0,2,1.65273,2.7219
+EPL,24/25,2025-02-01,Everton,Leicester,4,0,3.11261,0.447136
+EPL,24/25,2025-02-01,Ipswich,Southampton,1,2,1.94845,1.17566
+EPL,24/25,2025-02-01,Newcastle United,Fulham,1,2,1.22716,1.60881
+EPL,24/25,2025-02-01,Wolverhampton Wanderers,Aston Villa,2,0,2.00146,0.742809
+EPL,24/25,2025-02-02,Brentford,Tottenham,0,2,1.66475,0.945355
+EPL,24/25,2025-02-02,Manchester United,Crystal Palace,0,2,1.50706,2.44633
+EPL,24/25,2025-02-02,Arsenal,Manchester City,5,1,1.53202,0.743191
+EPL,24/25,2025-02-03,Chelsea,West Ham,2,1,1.39066,1.1868
+EPL,24/25,2025-02-12,Everton,Liverpool,2,2,0.910523,0.929103
+EPL,24/25,2025-02-14,Brighton,Chelsea,3,0,2.06892,0.649788
+EPL,24/25,2025-02-15,Leicester,Arsenal,0,2,0.233209,1.75
+EPL,24/25,2025-02-15,Aston Villa,Ipswich,1,1,2.89841,0.332864
+EPL,24/25,2025-02-15,Fulham,Nottingham Forest,2,1,2.20993,0.331301
+EPL,24/25,2025-02-15,Manchester City,Newcastle United,4,0,2.12004,0.157211
+EPL,24/25,2025-02-15,Southampton,Bournemouth,1,3,0.974418,2.08722
+EPL,24/25,2025-02-15,West Ham,Brentford,0,1,0.673466,1.96499
+EPL,24/25,2025-02-15,Crystal Palace,Everton,1,2,2.30646,1.01565
+EPL,24/25,2025-02-16,Liverpool,Wolverhampton Wanderers,2,1,1.86758,1.05329
+EPL,24/25,2025-02-16,Tottenham,Manchester United,1,0,1.97109,1.42652
+EPL,24/25,2025-02-19,Aston Villa,Liverpool,2,2,1.02269,2.04279
+EPL,24/25,2025-02-21,Leicester,Brentford,0,4,0.727901,2.03465
+EPL,24/25,2025-02-22,Everton,Manchester United,2,2,2.10444,0.645685
+EPL,24/25,2025-02-22,Bournemouth,Wolverhampton Wanderers,0,1,0.629691,2.10124
+EPL,24/25,2025-02-22,Arsenal,West Ham,0,1,1.37264,1.02684
+EPL,24/25,2025-02-22,Fulham,Crystal Palace,0,2,0.23426,1.46203
+EPL,24/25,2025-02-22,Ipswich,Tottenham,1,4,1.15389,1.58741
+EPL,24/25,2025-02-22,Southampton,Brighton,0,4,0.154147,5.12018
+EPL,24/25,2025-02-22,Aston Villa,Chelsea,2,1,2.69413,2.17418
+EPL,24/25,2025-02-23,Newcastle United,Nottingham Forest,4,3,3.45858,2.38603
+EPL,24/25,2025-02-23,Manchester City,Liverpool,0,2,0.58248,0.807058
+EPL,24/25,2025-02-25,Brighton,Bournemouth,2,1,2.57927,1.70169
+EPL,24/25,2025-02-25,Wolverhampton Wanderers,Fulham,1,2,0.928973,1.43473
+EPL,24/25,2025-02-25,Crystal Palace,Aston Villa,4,1,4.02522,0.667217
+EPL,24/25,2025-02-25,Chelsea,Southampton,4,0,2.98234,0.845039
+EPL,24/25,2025-02-26,Brentford,Everton,1,1,1.34009,1.44955
+EPL,24/25,2025-02-26,Nottingham Forest,Arsenal,0,0,0.508611,1.31766
+EPL,24/25,2025-02-26,Tottenham,Manchester City,0,1,1.28426,2.38641
+EPL,24/25,2025-02-26,Manchester United,Ipswich,3,2,1.40202,1.04498
+EPL,24/25,2025-02-26,Liverpool,Newcastle United,2,0,1.40027,0.45882
+EPL,24/25,2025-02-27,West Ham,Leicester,2,0,1.70437,0.289578
+EPL,24/25,2025-03-08,Nottingham Forest,Manchester City,1,0,0.501476,0.721234
+EPL,24/25,2025-03-08,Brighton,Fulham,2,1,1.94417,0.708227
+EPL,24/25,2025-03-08,Crystal Palace,Ipswich,1,0,3.13879,1.63282
+EPL,24/25,2025-03-08,Liverpool,Southampton,3,1,4.98996,0.511566
+EPL,24/25,2025-03-08,Brentford,Aston Villa,0,1,0.637743,1.29638
+EPL,24/25,2025-03-08,Wolverhampton Wanderers,Everton,1,1,0.812432,1.3672
+EPL,24/25,2025-03-09,Chelsea,Leicester,1,0,1.76844,0.108487
+EPL,24/25,2025-03-09,Tottenham,Bournemouth,2,2,1.35053,2.22536
+EPL,24/25,2025-03-09,Manchester United,Arsenal,1,1,1.31107,1.82996
+EPL,24/25,2025-03-10,West Ham,Newcastle United,0,1,0.823986,1.62976
+EPL,24/25,2025-03-15,Everton,West Ham,1,1,1.189,0.516029
+EPL,24/25,2025-03-15,Ipswich,Nottingham Forest,2,4,0.520839,1.30722
+EPL,24/25,2025-03-15,Manchester City,Brighton,2,2,2.02642,2.11119
+EPL,24/25,2025-03-15,Southampton,Wolverhampton Wanderers,1,2,1.2821,0.540718
+EPL,24/25,2025-03-15,Bournemouth,Brentford,1,2,2.02714,1.60321
+EPL,24/25,2025-03-16,Arsenal,Chelsea,1,0,0.695725,0.286036
+EPL,24/25,2025-03-16,Fulham,Tottenham,2,0,1.03966,1.40865
+EPL,24/25,2025-03-16,Leicester,Manchester United,0,3,1.30455,1.13892
+EPL,24/25,2025-04-01,Arsenal,Fulham,2,1,2.30189,1.44206
+EPL,24/25,2025-04-01,Wolverhampton Wanderers,West Ham,1,0,1.10359,1.73057
+EPL,24/25,2025-04-01,Nottingham Forest,Manchester United,1,0,0.512063,1.86688
+EPL,24/25,2025-04-02,Brighton,Aston Villa,0,3,0.558009,1.20715
+EPL,24/25,2025-04-02,Bournemouth,Ipswich,1,2,1.99637,1.41263
+EPL,24/25,2025-04-02,Manchester City,Leicester,2,0,2.07165,0.104741
+EPL,24/25,2025-04-02,Newcastle United,Brentford,2,1,2.26584,1.53201
+EPL,24/25,2025-04-02,Southampton,Crystal Palace,1,1,0.687304,0.93776
+EPL,24/25,2025-04-02,Liverpool,Everton,1,0,1.29718,0.823136
+EPL,24/25,2025-04-03,Chelsea,Tottenham,1,0,1.30443,1.40274
+EPL,24/25,2025-04-05,Everton,Arsenal,1,1,1.22875,1.4031
+EPL,24/25,2025-04-05,Crystal Palace,Brighton,2,1,0.443965,1.27226
+EPL,24/25,2025-04-05,Ipswich,Wolverhampton Wanderers,1,2,0.872356,2.8096
+EPL,24/25,2025-04-05,West Ham,Bournemouth,2,2,0.907832,1.94869
+EPL,24/25,2025-04-05,Aston Villa,Nottingham Forest,2,1,2.63349,0.96769
+EPL,24/25,2025-04-06,Brentford,Chelsea,0,0,1.36123,1.47829
+EPL,24/25,2025-04-06,Fulham,Liverpool,3,2,1.72764,1.40638
+EPL,24/25,2025-04-06,Tottenham,Southampton,3,1,2.648,0.780439
+EPL,24/25,2025-04-06,Manchester United,Manchester City,0,0,1.23317,0.687894
+EPL,24/25,2025-04-07,Leicester,Newcastle United,0,3,0.354575,3.44111
+EPL,24/25,2025-04-12,Manchester City,Crystal Palace,5,2,4.59724,1.33808
+EPL,24/25,2025-04-12,Brighton,Leicester,2,2,3.6978,1.98444
+EPL,24/25,2025-04-12,Nottingham Forest,Everton,0,1,0.423949,1.26036
+EPL,24/25,2025-04-12,Southampton,Aston Villa,0,3,0.412256,2.99927
+EPL,24/25,2025-04-12,Arsenal,Brentford,1,1,0.767369,0.588583
+EPL,24/25,2025-04-13,Chelsea,Ipswich,2,2,2.90758,1.60301
+EPL,24/25,2025-04-13,Liverpool,West Ham,2,1,1.42902,1.46598
+EPL,24/25,2025-04-13,Wolverhampton Wanderers,Tottenham,4,2,2.22977,1.62887
+EPL,24/25,2025-04-13,Newcastle United,Manchester United,4,1,2.6383,0.786568
+EPL,24/25,2025-04-14,Bournemouth,Fulham,1,0,1.8577,1.07203
+EPL,24/25,2025-04-16,Newcastle United,Crystal Palace,5,0,2.32947,2.37548
+EPL,24/25,2025-04-19,Brentford,Brighton,4,2,2.95516,1.24107
+EPL,24/25,2025-04-19,Crystal Palace,Bournemouth,0,0,0.337818,0.664093
+EPL,24/25,2025-04-19,Everton,Manchester City,0,2,0.81683,1.87989
+EPL,24/25,2025-04-19,West Ham,Southampton,1,1,0.98423,0.922877
+EPL,24/25,2025-04-19,Aston Villa,Newcastle United,4,1,3.05371,1.27176
+EPL,24/25,2025-04-20,Fulham,Chelsea,1,2,0.306122,0.75172
+EPL,24/25,2025-04-20,Ipswich,Arsenal,0,4,0.192879,2.81362
+EPL,24/25,2025-04-20,Manchester United,Wolverhampton Wanderers,0,1,1.13966,0.187814
+EPL,24/25,2025-04-20,Leicester,Liverpool,0,1,0.232205,4.52706
+EPL,24/25,2025-04-21,Tottenham,Nottingham Forest,1,2,2.4024,0.557682
+EPL,24/25,2025-04-22,Manchester City,Aston Villa,2,1,1.36232,1.85906
+EPL,24/25,2025-04-23,Arsenal,Crystal Palace,2,2,1.92149,2.50515
+EPL,24/25,2025-04-26,Chelsea,Everton,1,0,0.768313,0.916838
+EPL,24/25,2025-04-26,Brighton,West Ham,3,2,1.29433,1.24134
+EPL,24/25,2025-04-26,Newcastle United,Ipswich,3,0,4.11539,0.127203
+EPL,24/25,2025-04-26,Southampton,Fulham,1,2,0.935581,1.9956
+EPL,24/25,2025-04-26,Wolverhampton Wanderers,Leicester,3,0,2.57666,1.04978
+EPL,24/25,2025-04-27,Bournemouth,Manchester United,1,1,0.60995,1.91039
+EPL,24/25,2025-04-27,Liverpool,Tottenham,5,1,2.51104,0.512812
+EPL,24/25,2025-05-01,Nottingham Forest,Brentford,0,2,0.670607,1.52054
+EPL,24/25,2025-05-02,Manchester City,Wolverhampton Wanderers,1,0,0.859463,0.622455
+EPL,24/25,2025-05-03,Aston Villa,Fulham,1,0,1.29013,0.702787
+EPL,24/25,2025-05-03,Everton,Ipswich,2,2,0.808481,1.14351
+EPL,24/25,2025-05-03,Leicester,Southampton,2,0,1.60739,0.550774
+EPL,24/25,2025-05-03,Arsenal,Bournemouth,1,2,2.05484,1.41783
+EPL,24/25,2025-05-04,West Ham,Tottenham,1,1,1.15166,0.847022
+EPL,24/25,2025-05-04,Brighton,Newcastle United,1,1,0.687863,1.63777
+EPL,24/25,2025-05-04,Brentford,Manchester United,4,3,3.58737,1.13404
+EPL,24/25,2025-05-04,Chelsea,Liverpool,3,1,3.51944,1.4267
+EPL,24/25,2025-05-05,Crystal Palace,Nottingham Forest,1,1,2.34037,0.63684
+EPL,24/25,2025-05-10,Fulham,Everton,1,3,1.20869,1.32604
+EPL,24/25,2025-05-10,Ipswich,Brentford,0,1,0.717433,1.32077
+EPL,24/25,2025-05-10,Southampton,Manchester City,0,0,0.136995,1.58463
+EPL,24/25,2025-05-10,Wolverhampton Wanderers,Brighton,0,2,0.73395,1.41254
+EPL,24/25,2025-05-10,Bournemouth,Aston Villa,0,1,1.02272,1.12376
+EPL,24/25,2025-05-11,Newcastle United,Chelsea,2,0,1.6703,0.646426
+EPL,24/25,2025-05-11,Manchester United,West Ham,0,2,2.31287,2.15985
+EPL,24/25,2025-05-11,Nottingham Forest,Leicester,2,2,1.76909,1.22949
+EPL,24/25,2025-05-11,Tottenham,Crystal Palace,0,2,0.806792,3.98546
+EPL,24/25,2025-05-11,Liverpool,Arsenal,2,2,2.74682,2.18795
+EPL,24/25,2025-05-16,Aston Villa,Tottenham,2,0,1.69061,0.523016
+EPL,24/25,2025-05-16,Chelsea,Manchester United,1,0,1.29571,0.337632
+EPL,24/25,2025-05-18,Everton,Southampton,2,0,2.67793,1.05025
+EPL,24/25,2025-05-18,West Ham,Nottingham Forest,1,2,0.850457,2.14756
+EPL,24/25,2025-05-18,Brentford,Fulham,2,3,2.43045,1.61741
+EPL,24/25,2025-05-18,Leicester,Ipswich,2,0,0.788544,1.36957
+EPL,24/25,2025-05-18,Arsenal,Newcastle United,1,0,1.15958,2.24634
+EPL,24/25,2025-05-19,Brighton,Liverpool,3,2,2.17789,3.065
+EPL,24/25,2025-05-20,Crystal Palace,Wolverhampton Wanderers,4,2,1.68451,1.42886
+EPL,24/25,2025-05-20,Manchester City,Bournemouth,3,1,1.59779,0.962014
+EPL,24/25,2025-05-25,Nottingham Forest,Chelsea,0,1,1.58014,1.30874
+EPL,24/25,2025-05-25,Newcastle United,Everton,0,1,1.1591,1.07279
+EPL,24/25,2025-05-25,Manchester United,Aston Villa,2,0,2.96259,0.335222
+EPL,24/25,2025-05-25,Liverpool,Crystal Palace,1,1,1.92122,1.4144
+EPL,24/25,2025-05-25,Tottenham,Brighton,1,4,1.85265,3.11624
+EPL,24/25,2025-05-25,Southampton,Arsenal,1,2,0.598144,2.40711
+EPL,24/25,2025-05-25,Wolverhampton Wanderers,Brentford,1,1,1.10889,1.97196
+EPL,24/25,2025-05-25,Bournemouth,Leicester,2,0,2.72449,0.156702
+EPL,24/25,2025-05-25,Ipswich,West Ham,1,3,0.893095,0.967379
+EPL,24/25,2025-05-25,Fulham,Manchester City,0,2,2.21797,2.45923
+EPL,25/26,2025-08-15,Liverpool,Bournemouth,4,2,2.33007,1.57303
+EPL,25/26,2025-08-16,Aston Villa,Newcastle United,0,0,0.318601,1.40098
+EPL,25/26,2025-08-16,Brighton,Fulham,1,1,1.44008,0.902883
+EPL,25/26,2025-08-16,Sunderland,West Ham,3,0,0.724368,0.558948
+EPL,25/26,2025-08-16,Tottenham,Burnley,3,0,1.97858,0.734138
+EPL,25/26,2025-08-16,Wolverhampton Wanderers,Manchester City,0,4,0.519436,2.29903
+EPL,25/26,2025-08-17,Chelsea,Crystal Palace,0,0,1.36793,1.03414
+EPL,25/26,2025-08-17,Nottingham Forest,Brentford,3,1,1.7555,1.32516
+EPL,25/26,2025-08-17,Manchester United,Arsenal,0,1,1.37653,1.3304
+EPL,25/26,2025-08-18,Leeds,Everton,1,0,2.3812,0.674338
+EPL,25/26,2025-08-22,West Ham,Chelsea,1,5,0.978572,3.94997
+EPL,25/26,2025-08-23,Manchester City,Tottenham,0,2,1.2475,1.28015
+EPL,25/26,2025-08-23,Brentford,Aston Villa,1,0,1.12964,0.976852
+EPL,25/26,2025-08-23,Burnley,Sunderland,2,0,1.00381,1.12127
+EPL,25/26,2025-08-23,Bournemouth,Wolverhampton Wanderers,1,0,1.78462,0.373367
+EPL,25/26,2025-08-23,Arsenal,Leeds,5,0,2.73761,0.156761
+EPL,25/26,2025-08-24,Crystal Palace,Nottingham Forest,1,1,1.10188,1.32987
+EPL,25/26,2025-08-24,Everton,Brighton,2,0,1.80116,2.08487
+EPL,25/26,2025-08-24,Fulham,Manchester United,1,1,1.65333,1.54603
+EPL,25/26,2025-08-25,Newcastle United,Liverpool,2,3,1.96342,0.646559
+EPL,25/26,2025-08-30,Chelsea,Fulham,2,0,2.4324,0.736228
+EPL,25/26,2025-08-30,Tottenham,Bournemouth,0,1,0.17067,2.1201
+EPL,25/26,2025-08-30,Wolverhampton Wanderers,Everton,2,3,0.943257,2.03791
+EPL,25/26,2025-08-30,Sunderland,Brentford,2,1,1.57127,1.44604
+EPL,25/26,2025-08-30,Manchester United,Burnley,3,2,4.02237,1.32618
+EPL,25/26,2025-08-30,Leeds,Newcastle United,0,0,0.6773,0.303635
+EPL,25/26,2025-08-31,Nottingham Forest,West Ham,0,3,0.716018,2.236
+EPL,25/26,2025-08-31,Brighton,Manchester City,2,1,2.20864,2.13418
+EPL,25/26,2025-08-31,Liverpool,Arsenal,1,0,0.481404,0.485679
+EPL,25/26,2025-08-31,Aston Villa,Crystal Palace,0,3,1.20586,2.59713
+EPL,25/26,2025-09-13,Arsenal,Nottingham Forest,3,0,2.8817,0.293681
+EPL,25/26,2025-09-13,Newcastle United,Wolverhampton Wanderers,1,0,1.19186,0.375942
+EPL,25/26,2025-09-13,Bournemouth,Brighton,2,1,1.44187,0.624923
+EPL,25/26,2025-09-13,Crystal Palace,Sunderland,0,0,1.75805,0.354129
+EPL,25/26,2025-09-13,Everton,Aston Villa,0,0,1.8927,0.354327
+EPL,25/26,2025-09-13,Fulham,Leeds,1,0,1.13979,0.830398
+EPL,25/26,2025-09-13,West Ham,Tottenham,0,3,0.793248,1.51402
+EPL,25/26,2025-09-13,Brentford,Chelsea,2,2,1.17533,0.755999
+EPL,25/26,2025-09-14,Burnley,Liverpool,0,1,0.168041,2.79492
+EPL,25/26,2025-09-14,Manchester City,Manchester United,3,0,1.99725,1.51915
+EPL,25/26,2025-09-20,Liverpool,Everton,2,1,1.06166,0.721371
+EPL,25/26,2025-09-20,West Ham,Crystal Palace,1,2,0.466365,2.33565
+EPL,25/26,2025-09-20,Wolverhampton Wanderers,Leeds,1,3,1.5661,0.456988
+EPL,25/26,2025-09-20,Brighton,Tottenham,2,2,1.40466,1.19181
+EPL,25/26,2025-09-20,Burnley,Nottingham Forest,1,1,1.14159,0.830779
+EPL,25/26,2025-09-20,Manchester United,Chelsea,2,1,1.34458,0.469843
+EPL,25/26,2025-09-20,Fulham,Brentford,3,1,1.52431,0.826556
+EPL,25/26,2025-09-21,Bournemouth,Newcastle United,0,0,0.55066,0.153629
+EPL,25/26,2025-09-21,Sunderland,Aston Villa,1,1,0.938312,0.939354
+EPL,25/26,2025-09-21,Arsenal,Manchester City,1,1,0.718575,1.1227
+EPL,25/26,2025-09-27,Brentford,Manchester United,3,1,2.78726,2.23609
+EPL,25/26,2025-09-27,Chelsea,Brighton,1,3,2.02653,2.4751
+EPL,25/26,2025-09-27,Crystal Palace,Liverpool,2,1,3.53323,3.10176
+EPL,25/26,2025-09-27,Leeds,Bournemouth,2,2,2.04728,1.06033
+EPL,25/26,2025-09-27,Manchester City,Burnley,5,1,3.22133,0.509491
+EPL,25/26,2025-09-27,Nottingham Forest,Sunderland,0,1,1.4203,1.94154
+EPL,25/26,2025-09-27,Tottenham,Wolverhampton Wanderers,1,1,0.818711,1.15951
+EPL,25/26,2025-09-28,Aston Villa,Fulham,3,1,1.36575,0.952612
+EPL,25/26,2025-09-28,Newcastle United,Arsenal,1,2,0.739851,2.07048
+EPL,25/26,2025-09-29,Everton,West Ham,1,1,0.909703,0.775766
+EPL,25/26,2025-10-03,Bournemouth,Fulham,3,1,1.33458,0.84335
+EPL,25/26,2025-10-04,Leeds,Tottenham,1,2,1.48051,0.688198
+EPL,25/26,2025-10-04,Arsenal,West Ham,2,0,3.0585,0.864549
+EPL,25/26,2025-10-04,Manchester United,Sunderland,2,0,1.9298,0.807119
+EPL,25/26,2025-10-04,Chelsea,Liverpool,2,1,1.23721,2.05981
+EPL,25/26,2025-10-05,Aston Villa,Burnley,2,1,1.73572,0.502292
+EPL,25/26,2025-10-05,Everton,Crystal Palace,2,1,2.13876,2.17789
+EPL,25/26,2025-10-05,Newcastle United,Nottingham Forest,2,0,3.81662,0.337689
+EPL,25/26,2025-10-05,Wolverhampton Wanderers,Brighton,1,1,0.369404,1.39158
+EPL,25/26,2025-10-05,Brentford,Manchester City,0,1,0.693758,1.09647
+EPL,25/26,2025-10-18,Nottingham Forest,Chelsea,0,3,2.0555,2.5583
+EPL,25/26,2025-10-18,Brighton,Newcastle United,2,1,0.857104,1.28313
+EPL,25/26,2025-10-18,Burnley,Leeds,2,0,0.509647,2.33152
+EPL,25/26,2025-10-18,Crystal Palace,Bournemouth,3,3,4.56284,2.0471
+EPL,25/26,2025-10-18,Manchester City,Everton,2,0,2.4799,0.794622
+EPL,25/26,2025-10-18,Sunderland,Wolverhampton Wanderers,2,0,1.02481,0.676323
+EPL,25/26,2025-10-18,Fulham,Arsenal,0,1,0.502332,2.07823
+EPL,25/26,2025-10-19,Tottenham,Aston Villa,1,2,1.51461,0.352231
+EPL,25/26,2025-10-19,Liverpool,Manchester United,1,2,2.60972,2.53117
+EPL,25/26,2025-10-20,West Ham,Brentford,0,2,0.260251,3.46635
+EPL,25/26,2025-10-24,Leeds,West Ham,2,1,2.2214,0.498653
+EPL,25/26,2025-10-25,Chelsea,Sunderland,1,2,1.21332,1.5506
+EPL,25/26,2025-10-25,Newcastle United,Fulham,2,1,2.76806,1.52001
+EPL,25/26,2025-10-25,Manchester United,Brighton,4,2,1.96231,0.947154
+EPL,25/26,2025-10-25,Brentford,Liverpool,3,2,3.27126,2.11838
+EPL,25/26,2025-10-26,Bournemouth,Nottingham Forest,2,0,0.656601,0.305493
+EPL,25/26,2025-10-26,Arsenal,Crystal Palace,1,0,0.856175,0.350534
+EPL,25/26,2025-10-26,Aston Villa,Manchester City,1,0,0.843906,1.36914
+EPL,25/26,2025-10-26,Wolverhampton Wanderers,Burnley,2,3,2.58132,1.54544
+EPL,25/26,2025-10-26,Everton,Tottenham,0,3,1.4032,2.09327
+EPL,25/26,2025-11-01,Brighton,Leeds,3,0,2.64127,0.35919
+EPL,25/26,2025-11-01,Burnley,Arsenal,0,2,0.679177,2.51649
+EPL,25/26,2025-11-01,Crystal Palace,Brentford,2,0,0.734558,0.820498
+EPL,25/26,2025-11-01,Fulham,Wolverhampton Wanderers,3,0,1.91207,0.209934
+EPL,25/26,2025-11-01,Nottingham Forest,Manchester United,2,2,1.55066,0.91622
+EPL,25/26,2025-11-01,Tottenham,Chelsea,0,1,0.146954,3.34251
+EPL,25/26,2025-11-01,Liverpool,Aston Villa,2,0,1.47021,0.43502
+EPL,25/26,2025-11-02,West Ham,Newcastle United,3,1,1.41383,0.523615
+EPL,25/26,2025-11-02,Manchester City,Bournemouth,3,1,2.48999,0.899846
+EPL,25/26,2025-11-03,Sunderland,Everton,1,1,1.18068,1.00741
+EPL,25/26,2025-11-08,Tottenham,Manchester United,2,2,1.35532,0.820256
+EPL,25/26,2025-11-08,Everton,Fulham,2,0,2.30607,0.424478
+EPL,25/26,2025-11-08,West Ham,Burnley,3,2,2.96728,1.87478
+EPL,25/26,2025-11-08,Sunderland,Arsenal,2,2,1.20495,2.32943
+EPL,25/26,2025-11-08,Chelsea,Wolverhampton Wanderers,3,0,3.98342,0.111462
+EPL,25/26,2025-11-09,Aston Villa,Bournemouth,4,0,1.88282,2.00992
+EPL,25/26,2025-11-09,Brentford,Newcastle United,3,1,2.73729,0.432277
+EPL,25/26,2025-11-09,Crystal Palace,Brighton,0,0,0.839547,0.637037
+EPL,25/26,2025-11-09,Nottingham Forest,Leeds,3,1,2.49097,0.419461
+EPL,25/26,2025-11-09,Manchester City,Liverpool,3,0,1.59542,1.0281
+EPL,25/26,2025-11-22,Burnley,Chelsea,0,2,0.660943,1.72093
+EPL,25/26,2025-11-22,Bournemouth,West Ham,2,2,3.48299,0.390782
+EPL,25/26,2025-11-22,Brighton,Brentford,2,1,0.977488,2.19979
+EPL,25/26,2025-11-22,Fulham,Sunderland,1,0,2.83729,0.222768
+EPL,25/26,2025-11-22,Liverpool,Nottingham Forest,0,3,1.79273,1.19459
+EPL,25/26,2025-11-22,Wolverhampton Wanderers,Crystal Palace,0,2,1.66409,1.44933
+EPL,25/26,2025-11-22,Newcastle United,Manchester City,2,1,2.40555,2.45648
+EPL,25/26,2025-11-23,Leeds,Aston Villa,1,2,1.84668,1.35978
+EPL,25/26,2025-11-23,Arsenal,Tottenham,4,1,2.27827,0.0300672
+EPL,25/26,2025-11-24,Manchester United,Everton,0,1,2.2737,0.155063
+EPL,25/26,2025-11-29,Brentford,Burnley,3,1,3.72106,0.874025
+EPL,25/26,2025-11-29,Manchester City,Leeds,3,2,2.85292,1.75142
+EPL,25/26,2025-11-29,Sunderland,Bournemouth,3,2,1.16955,1.79274
+EPL,25/26,2025-11-29,Everton,Newcastle United,1,4,1.01125,2.45882
+EPL,25/26,2025-11-29,Tottenham,Fulham,1,2,1.04396,0.494736
+EPL,25/26,2025-11-30,Crystal Palace,Manchester United,1,2,2.13561,1.47768
+EPL,25/26,2025-11-30,Aston Villa,Wolverhampton Wanderers,1,0,1.15486,0.692588
+EPL,25/26,2025-11-30,Nottingham Forest,Brighton,0,2,0.960325,2.0572
+EPL,25/26,2025-11-30,West Ham,Liverpool,0,2,0.364152,1.56793
+EPL,25/26,2025-11-30,Chelsea,Arsenal,1,1,0.791914,1.22828
+EPL,25/26,2025-12-02,Bournemouth,Everton,0,1,0.635415,1.19573
+EPL,25/26,2025-12-02,Fulham,Manchester City,4,5,0.972635,1.96225
+EPL,25/26,2025-12-02,Newcastle United,Tottenham,2,2,1.88558,1.05205
+EPL,25/26,2025-12-03,Arsenal,Brentford,2,0,2.63126,0.588716
+EPL,25/26,2025-12-03,Brighton,Aston Villa,3,4,1.96298,3.15745
+EPL,25/26,2025-12-03,Burnley,Crystal Palace,0,1,1.16852,0.987797
+EPL,25/26,2025-12-03,Wolverhampton Wanderers,Nottingham Forest,0,1,1.02461,1.12389
+EPL,25/26,2025-12-03,Leeds,Chelsea,3,1,2.2047,0.964018
+EPL,25/26,2025-12-03,Liverpool,Sunderland,1,1,1.37633,0.712662
+EPL,25/26,2025-12-04,Manchester United,West Ham,1,1,2.27674,1.36584
+EPL,25/26,2025-12-06,Aston Villa,Arsenal,2,1,2.71986,1.85965
+EPL,25/26,2025-12-06,Bournemouth,Chelsea,0,0,1.41931,0.672602
+EPL,25/26,2025-12-06,Everton,Nottingham Forest,3,0,1.25348,0.31234
+EPL,25/26,2025-12-06,Manchester City,Sunderland,3,0,2.41605,0.626486
+EPL,25/26,2025-12-06,Newcastle United,Burnley,2,1,1.80708,1.58375
+EPL,25/26,2025-12-06,Tottenham,Brentford,2,0,2.42388,0.470563
+EPL,25/26,2025-12-06,Leeds,Liverpool,3,3,1.79333,2.04805
+EPL,25/26,2025-12-07,Brighton,West Ham,1,1,2.10077,1.7064
+EPL,25/26,2025-12-07,Fulham,Crystal Palace,1,2,0.766771,1.71109
+EPL,25/26,2025-12-08,Wolverhampton Wanderers,Manchester United,1,4,0.262147,4.04708
+EPL,25/26,2025-12-13,Chelsea,Everton,2,0,2.64457,1.34
+EPL,25/26,2025-12-13,Liverpool,Brighton,2,0,2.4127,1.69004
+EPL,25/26,2025-12-13,Burnley,Fulham,2,3,2.05486,1.65053
+EPL,25/26,2025-12-13,Arsenal,Wolverhampton Wanderers,2,1,1.61796,0.61997
+EPL,25/26,2025-12-14,Crystal Palace,Manchester City,0,3,1.30092,1.35317
+EPL,25/26,2025-12-14,Nottingham Forest,Tottenham,3,0,2.32658,0.380246
+EPL,25/26,2025-12-14,Sunderland,Newcastle United,1,0,0.630045,0.169329
+EPL,25/26,2025-12-14,West Ham,Aston Villa,2,3,1.27701,0.595093
+EPL,25/26,2025-12-14,Brentford,Leeds,1,1,0.697006,1.63409
+EPL,25/26,2025-12-15,Manchester United,Bournemouth,4,4,3.21204,2.35196
+EPL,25/26,2025-12-20,Newcastle United,Chelsea,2,2,2.87863,1.0261
+EPL,25/26,2025-12-20,Bournemouth,Burnley,1,1,1.81847,0.480528
+EPL,25/26,2025-12-20,Brighton,Sunderland,0,0,0.919272,1.31044
+EPL,25/26,2025-12-20,Manchester City,West Ham,3,0,3.58188,1.02143
+EPL,25/26,2025-12-20,Wolverhampton Wanderers,Brentford,0,2,1.26823,1.56309
+EPL,25/26,2025-12-20,Tottenham,Liverpool,1,2,1.34905,1.23164
+EPL,25/26,2025-12-20,Everton,Arsenal,0,1,0.213273,1.84723
+EPL,25/26,2025-12-20,Leeds,Crystal Palace,4,1,2.90786,1.53058
+EPL,25/26,2025-12-21,Aston Villa,Manchester United,2,1,1.86917,1.30455
+EPL,25/26,2025-12-22,Fulham,Nottingham Forest,1,0,1.70568,0.486296
+EPL,25/26,2025-12-26,Manchester United,Newcastle United,1,0,0.940811,1.12998
+EPL,25/26,2025-12-27,Nottingham Forest,Manchester City,1,2,0.600141,1.46468
+EPL,25/26,2025-12-27,Arsenal,Brighton,2,1,2.54318,0.710064
+EPL,25/26,2025-12-27,Brentford,Bournemouth,4,1,2.8513,2.56183
+EPL,25/26,2025-12-27,Burnley,Everton,0,0,1.24948,1.25204
+EPL,25/26,2025-12-27,Liverpool,Wolverhampton Wanderers,2,1,1.56502,0.780664
+EPL,25/26,2025-12-27,West Ham,Fulham,0,1,1.13719,1.11436
+EPL,25/26,2025-12-27,Chelsea,Aston Villa,1,2,1.97155,2.05918
+EPL,25/26,2025-12-28,Sunderland,Leeds,1,1,0.805957,2.60653
+EPL,25/26,2025-12-28,Crystal Palace,Tottenham,0,1,0.929681,0.870768
+EPL,25/26,2025-12-30,Burnley,Newcastle United,1,3,1.32551,2.49248
+EPL,25/26,2025-12-30,Chelsea,Bournemouth,2,2,2.33294,3.49142
+EPL,25/26,2025-12-30,Nottingham Forest,Everton,0,2,1.75445,1.69525
+EPL,25/26,2025-12-30,West Ham,Brighton,2,2,2.27644,3.08914
+EPL,25/26,2025-12-30,Arsenal,Aston Villa,4,1,4.41335,2.94195
+EPL,25/26,2025-12-30,Manchester United,Wolverhampton Wanderers,1,1,1.13306,1.21784
+EPL,25/26,2026-01-01,Crystal Palace,Fulham,1,1,2.35346,1.75434
+EPL,25/26,2026-01-01,Liverpool,Leeds,0,0,1.67833,0.15936
+EPL,25/26,2026-01-01,Brentford,Tottenham,0,0,0.556304,0.608309
+EPL,25/26,2026-01-01,Sunderland,Manchester City,0,0,0.962141,2.44247
+EPL,25/26,2026-01-03,Aston Villa,Nottingham Forest,3,1,1.42988,0.8982
+EPL,25/26,2026-01-03,Wolverhampton Wanderers,West Ham,3,0,2.23925,0.235678
+EPL,25/26,2026-01-03,Brighton,Burnley,2,0,1.4717,0.254551
+EPL,25/26,2026-01-03,Bournemouth,Arsenal,2,3,0.947846,1.28
+EPL,25/26,2026-01-04,Leeds,Manchester United,1,1,0.970138,1.94781
+EPL,25/26,2026-01-04,Newcastle United,Crystal Palace,2,0,2.72764,1.27825
+EPL,25/26,2026-01-04,Tottenham,Sunderland,1,1,1.4175,0.467481
+EPL,25/26,2026-01-04,Everton,Brentford,2,4,1.00566,3.05179
+EPL,25/26,2026-01-04,Fulham,Liverpool,2,2,0.609182,1.7188
+EPL,25/26,2026-01-04,Manchester City,Chelsea,1,1,1.03049,2.03726
+EPL,25/26,2026-01-06,West Ham,Nottingham Forest,1,2,1.73697,1.26683
+EPL,25/26,2026-01-07,Everton,Wolverhampton Wanderers,1,1,1.63321,0.71329
+EPL,25/26,2026-01-07,Bournemouth,Tottenham,3,2,1.19014,1.6261
+EPL,25/26,2026-01-07,Brentford,Sunderland,3,0,3.86096,1.50644
+EPL,25/26,2026-01-07,Crystal Palace,Aston Villa,0,0,1.32505,2.07015
+EPL,25/26,2026-01-07,Fulham,Chelsea,2,1,1.06013,2.45107
+EPL,25/26,2026-01-07,Manchester City,Brighton,1,1,2.95904,1.33162
+EPL,25/26,2026-01-07,Burnley,Manchester United,2,2,0.31971,2.52488
+EPL,25/26,2026-01-07,Newcastle United,Leeds,4,3,2.43495,2.35318
+EPL,25/26,2026-01-08,Arsenal,Liverpool,0,0,0.701832,0.318642
+EPL,25/26,2026-01-17,Manchester United,Manchester City,2,0,3.07278,0.387015
+EPL,25/26,2026-01-17,Chelsea,Brentford,2,0,1.62263,1.47521
+EPL,25/26,2026-01-17,Leeds,Fulham,1,0,2.16898,0.258796
+EPL,25/26,2026-01-17,Liverpool,Burnley,1,1,3.49045,0.546971
+EPL,25/26,2026-01-17,Sunderland,Crystal Palace,2,1,1.84601,1.15169
+EPL,25/26,2026-01-17,Tottenham,West Ham,1,2,1.65292,2.76761
+EPL,25/26,2026-01-17,Nottingham Forest,Arsenal,0,0,0.318481,2.86323
+EPL,25/26,2026-01-18,Wolverhampton Wanderers,Newcastle United,0,0,0.390216,0.813313
+EPL,25/26,2026-01-18,Aston Villa,Everton,0,1,0.905393,0.745859
+EPL,25/26,2026-01-19,Brighton,Bournemouth,1,1,0.995777,1.69737
+EPL,25/26,2026-01-24,West Ham,Sunderland,3,1,2.18675,0.713838
+EPL,25/26,2026-01-24,Burnley,Tottenham,2,2,1.54884,2.59093
+EPL,25/26,2026-01-24,Fulham,Brighton,2,1,1.13243,1.94652
+EPL,25/26,2026-01-24,Manchester City,Wolverhampton Wanderers,2,0,1.0654,0.542683
+EPL,25/26,2026-01-24,Bournemouth,Liverpool,3,2,3.31474,0.937335
+EPL,25/26,2026-01-25,Brentford,Nottingham Forest,0,2,2.00413,1.38958
+EPL,25/26,2026-01-25,Crystal Palace,Chelsea,1,3,2.41793,3.08817
+EPL,25/26,2026-01-25,Newcastle United,Aston Villa,0,2,1.95484,1.32143
+EPL,25/26,2026-01-25,Arsenal,Manchester United,2,3,1.42411,0.640902
+EPL,25/26,2026-01-26,Everton,Leeds,1,1,0.889916,1.6766
+EPL,25/26,2026-01-31,Brighton,Everton,1,1,1.42825,1.28126
+EPL,25/26,2026-01-31,Leeds,Arsenal,0,4,0.17871,3.54427
+EPL,25/26,2026-01-31,Wolverhampton Wanderers,Bournemouth,0,2,2.10353,1.59116
+EPL,25/26,2026-01-31,Chelsea,West Ham,3,2,2.66133,1.72585
+EPL,25/26,2026-01-31,Liverpool,Newcastle United,4,1,3.09973,0.284319
+EPL,25/26,2026-02-01,Aston Villa,Brentford,0,1,2.15316,0.314916
+EPL,25/26,2026-02-01,Manchester United,Fulham,3,2,1.84362,1.71998
+EPL,25/26,2026-02-01,Nottingham Forest,Crystal Palace,1,1,0.987254,1.648
+EPL,25/26,2026-02-01,Tottenham,Manchester City,2,2,1.49738,2.03614
+EPL,25/26,2026-02-02,Sunderland,Burnley,3,0,1.8865,0.126371
+EPL,25/26,2026-02-06,Leeds,Nottingham Forest,3,1,3.38179,1.6608
+EPL,25/26,2026-02-07,Manchester United,Tottenham,2,0,2.16576,0.593404
+EPL,25/26,2026-02-07,Bournemouth,Aston Villa,1,1,1.82646,0.646496
+EPL,25/26,2026-02-07,Arsenal,Sunderland,3,0,1.19401,0.427225
+EPL,25/26,2026-02-07,Burnley,West Ham,0,2,1.84644,1.1223
+EPL,25/26,2026-02-07,Fulham,Everton,1,2,2.20126,1.88778
+EPL,25/26,2026-02-07,Wolverhampton Wanderers,Chelsea,1,3,1.11372,3.76278
+EPL,25/26,2026-02-07,Newcastle United,Brentford,2,3,3.3215,1.65022
+EPL,25/26,2026-02-08,Brighton,Crystal Palace,0,1,0.737798,0.928404
+EPL,25/26,2026-02-08,Liverpool,Manchester City,1,2,1.26652,2.41476
+EPL,25/26,2026-02-10,Chelsea,Leeds,2,2,3.21176,1.28948
+EPL,25/26,2026-02-10,Everton,Bournemouth,1,2,2.33114,1.4121
+EPL,25/26,2026-02-10,Tottenham,Newcastle United,1,2,1.68925,2.46991
+EPL,25/26,2026-02-10,West Ham,Manchester United,1,1,1.30746,0.735767
+EPL,25/26,2026-02-11,Aston Villa,Brighton,1,0,0.576138,0.481306
+EPL,25/26,2026-02-11,Crystal Palace,Burnley,2,3,2.1276,0.691273
+EPL,25/26,2026-02-11,Manchester City,Fulham,3,0,1.67722,1.05283
+EPL,25/26,2026-02-11,Nottingham Forest,Wolverhampton Wanderers,0,0,3.69094,0.406959
+EPL,25/26,2026-02-11,Sunderland,Liverpool,0,1,0.693794,3.08172
+EPL,25/26,2026-02-12,Brentford,Arsenal,1,1,1.81154,0.78418
+EPL,25/26,2026-02-18,Wolverhampton Wanderers,Arsenal,2,2,0.173119,2.01018
+EPL,25/26,2026-02-21,Aston Villa,Leeds,1,1,1.25439,1.27855
+EPL,25/26,2026-02-21,Brentford,Brighton,0,2,1.69023,1.37203
+EPL,25/26,2026-02-21,Chelsea,Burnley,1,1,2.51534,1.01255
+EPL,25/26,2026-02-21,West Ham,Bournemouth,0,0,2.34412,0.522731
+EPL,25/26,2026-02-21,Manchester City,Newcastle United,2,1,2.22648,0.507954
+EPL,25/26,2026-02-22,Crystal Palace,Wolverhampton Wanderers,1,0,2.03559,1.67749
+EPL,25/26,2026-02-22,Nottingham Forest,Liverpool,0,1,0.934768,2.39634
+EPL,25/26,2026-02-22,Sunderland,Fulham,1,3,1.7609,2.16696
+EPL,25/26,2026-02-22,Tottenham,Arsenal,1,4,0.383264,3.31701
+EPL,25/26,2026-02-23,Everton,Manchester United,0,1,0.560924,1.4547
+LaLiga,23/24,2023-08-11,Almeria,Rayo Vallecano,0,2,1.1196,2.09532
+LaLiga,23/24,2023-08-11,Sevilla,Valencia,1,2,0.714148,1.06796
+LaLiga,23/24,2023-08-12,Real Sociedad,Girona,1,1,1.46019,1.27791
+LaLiga,23/24,2023-08-12,Las Palmas,Mallorca,1,1,0.871699,1.49411
+LaLiga,23/24,2023-08-12,Athletic Club,Real Madrid,0,2,0.700577,1.33266
+LaLiga,23/24,2023-08-13,Celta Vigo,Osasuna,0,2,0.783184,0.964645
+LaLiga,23/24,2023-08-13,Villarreal,Real Betis,1,2,0.737812,0.969349
+LaLiga,23/24,2023-08-13,Getafe,Barcelona,0,0,0.804505,1.67817
+LaLiga,23/24,2023-08-14,Cadiz,Alaves,1,0,0.822358,0.227442
+LaLiga,23/24,2023-08-14,Atletico Madrid,Granada,3,1,3.01246,1.13452
+LaLiga,23/24,2023-08-18,Mallorca,Villarreal,0,1,0.370077,2.12458
+LaLiga,23/24,2023-08-18,Valencia,Las Palmas,1,0,1.50324,0.741978
+LaLiga,23/24,2023-08-19,Real Sociedad,Celta Vigo,1,1,0.917678,1.77937
+LaLiga,23/24,2023-08-19,Almeria,Real Madrid,1,3,1.81328,2.8802
+LaLiga,23/24,2023-08-19,Osasuna,Athletic Club,0,2,1.33582,1.88906
+LaLiga,23/24,2023-08-20,Girona,Getafe,3,0,1.86612,0.754861
+LaLiga,23/24,2023-08-20,Barcelona,Cadiz,2,0,3.42524,1.11132
+LaLiga,23/24,2023-08-20,Real Betis,Atletico Madrid,0,0,1.02642,0.34492
+LaLiga,23/24,2023-08-21,Alaves,Sevilla,4,3,2.17962,0.958638
+LaLiga,23/24,2023-08-21,Granada,Rayo Vallecano,0,2,0.837141,2.7851
+LaLiga,23/24,2023-08-25,Las Palmas,Real Sociedad,0,0,1.56933,1.11751
+LaLiga,23/24,2023-08-25,Celta Vigo,Real Madrid,0,1,1.17827,1.6167
+LaLiga,23/24,2023-08-26,Cadiz,Almeria,1,1,1.56203,0.271622
+LaLiga,23/24,2023-08-26,Granada,Mallorca,3,2,1.81377,2.50232
+LaLiga,23/24,2023-08-26,Sevilla,Girona,1,2,1.93643,1.07498
+LaLiga,23/24,2023-08-27,Villarreal,Barcelona,3,4,1.87195,2.95807
+LaLiga,23/24,2023-08-27,Valencia,Osasuna,1,2,1.87647,1.45939
+LaLiga,23/24,2023-08-27,Athletic Club,Real Betis,4,2,2.86727,0.346198
+LaLiga,23/24,2023-08-28,Getafe,Alaves,1,0,2.67029,0.860623
+LaLiga,23/24,2023-08-28,Rayo Vallecano,Atletico Madrid,0,7,0.542939,3.29424
+LaLiga,23/24,2023-09-01,Cadiz,Villarreal,3,1,1.97214,0.494033
+LaLiga,23/24,2023-09-01,Almeria,Celta Vigo,2,3,3.16421,1.96028
+LaLiga,23/24,2023-09-02,Real Sociedad,Granada,5,3,2.08686,0.549509
+LaLiga,23/24,2023-09-02,Real Madrid,Getafe,2,1,2.64665,0.893748
+LaLiga,23/24,2023-09-02,Alaves,Valencia,1,0,1.90475,0.715753
+LaLiga,23/24,2023-09-02,Real Betis,Rayo Vallecano,1,0,0.91924,1.53554
+LaLiga,23/24,2023-09-03,Girona,Las Palmas,1,0,1.42397,1.18696
+LaLiga,23/24,2023-09-03,Mallorca,Athletic Club,0,0,0.403052,0.645541
+LaLiga,23/24,2023-09-03,Osasuna,Barcelona,1,2,0.801843,1.77255
+LaLiga,23/24,2023-09-15,Rayo Vallecano,Alaves,2,0,2.64605,0.556231
+LaLiga,23/24,2023-09-16,Athletic Club,Cadiz,3,0,4.05837,0.238836
+LaLiga,23/24,2023-09-16,Valencia,Atletico Madrid,3,0,2.22142,0.564083
+LaLiga,23/24,2023-09-16,Celta Vigo,Mallorca,0,1,2.06489,0.853213
+LaLiga,23/24,2023-09-16,Barcelona,Real Betis,5,0,2.54628,0.852869
+LaLiga,23/24,2023-09-17,Getafe,Osasuna,3,2,0.736469,1.29606
+LaLiga,23/24,2023-09-17,Villarreal,Almeria,2,1,1.43205,1.76794
+LaLiga,23/24,2023-09-17,Sevilla,Las Palmas,1,0,2.43059,1.03513
+LaLiga,23/24,2023-09-17,Real Madrid,Real Sociedad,2,1,2.56902,2.1546
+LaLiga,23/24,2023-09-18,Granada,Girona,2,4,1.97263,2.1418
+LaLiga,23/24,2023-09-22,Alaves,Athletic Club,0,2,1.97317,1.77623
+LaLiga,23/24,2023-09-23,Girona,Mallorca,5,3,4.19225,2.42602
+LaLiga,23/24,2023-09-23,Osasuna,Sevilla,0,0,1.57361,0.693906
+LaLiga,23/24,2023-09-23,Barcelona,Celta Vigo,3,2,1.82246,1.67938
+LaLiga,23/24,2023-09-23,Almeria,Valencia,2,2,2.46387,0.995742
+LaLiga,23/24,2023-09-24,Real Sociedad,Getafe,4,3,2.13384,1.59398
+LaLiga,23/24,2023-09-24,Rayo Vallecano,Villarreal,1,1,1.0345,1.0365
+LaLiga,23/24,2023-09-24,Real Betis,Cadiz,1,1,2.70742,0.570946
+LaLiga,23/24,2023-09-24,Las Palmas,Granada,1,0,0.701293,0.0378648
+LaLiga,23/24,2023-09-24,Atletico Madrid,Real Madrid,3,1,1.79578,0.847915
+LaLiga,23/24,2023-09-26,Sevilla,Almeria,5,1,2.90509,1.37069
+LaLiga,23/24,2023-09-26,Mallorca,Barcelona,2,2,1.21366,1.62815
+LaLiga,23/24,2023-09-27,Athletic Club,Getafe,2,2,0.60877,1.30782
+LaLiga,23/24,2023-09-27,Villarreal,Girona,1,2,1.89071,2.29941
+LaLiga,23/24,2023-09-27,Real Madrid,Las Palmas,2,0,2.71542,0.618032
+LaLiga,23/24,2023-09-27,Cadiz,Rayo Vallecano,0,0,0.35761,0.258447
+LaLiga,23/24,2023-09-27,Valencia,Real Sociedad,0,1,0.356756,0.29355
+LaLiga,23/24,2023-09-28,Granada,Real Betis,1,1,1.55108,0.870668
+LaLiga,23/24,2023-09-28,Celta Vigo,Alaves,1,1,0.497466,2.39712
+LaLiga,23/24,2023-09-28,Osasuna,Atletico Madrid,0,2,0.759357,1.22827
+LaLiga,23/24,2023-09-29,Barcelona,Sevilla,1,0,2.5598,1.07557
+LaLiga,23/24,2023-09-30,Getafe,Villarreal,0,0,0.768368,0.112227
+LaLiga,23/24,2023-09-30,Rayo Vallecano,Mallorca,2,2,1.78616,1.33689
+LaLiga,23/24,2023-09-30,Girona,Real Madrid,0,3,2.17781,2.78602
+LaLiga,23/24,2023-09-30,Real Sociedad,Athletic Club,3,0,1.38238,1.96039
+LaLiga,23/24,2023-10-01,Almeria,Granada,3,3,2.24188,3.51421
+LaLiga,23/24,2023-10-01,Alaves,Osasuna,0,2,1.5824,1.26744
+LaLiga,23/24,2023-10-01,Atletico Madrid,Cadiz,3,2,3.10102,0.677345
+LaLiga,23/24,2023-10-01,Real Betis,Valencia,3,0,2.53745,0.510459
+LaLiga,23/24,2023-10-02,Las Palmas,Celta Vigo,2,1,1.46382,1.54337
+LaLiga,23/24,2023-10-06,Athletic Club,Almeria,3,0,3.02889,0.0892217
+LaLiga,23/24,2023-10-07,Cadiz,Girona,0,1,0.653575,1.26462
+LaLiga,23/24,2023-10-07,Real Madrid,Osasuna,4,0,4.47802,0.164111
+LaLiga,23/24,2023-10-07,Mallorca,Valencia,1,1,0.919992,0.509313
+LaLiga,23/24,2023-10-07,Sevilla,Rayo Vallecano,2,2,0.807105,0.998714
+LaLiga,23/24,2023-10-08,Villarreal,Las Palmas,1,2,1.16305,1.1602
+LaLiga,23/24,2023-10-08,Atletico Madrid,Real Sociedad,2,1,2.94239,0.928071
+LaLiga,23/24,2023-10-08,Celta Vigo,Getafe,2,2,3.02859,1.00866
+LaLiga,23/24,2023-10-08,Alaves,Real Betis,1,1,1.89594,0.872851
+LaLiga,23/24,2023-10-08,Granada,Barcelona,2,2,0.611577,2.99552
+LaLiga,23/24,2023-10-20,Osasuna,Granada,2,0,1.79846,0.776224
+LaLiga,23/24,2023-10-21,Real Sociedad,Mallorca,1,0,2.0056,2.03914
+LaLiga,23/24,2023-10-21,Getafe,Real Betis,1,1,1.86677,1.42816
+LaLiga,23/24,2023-10-21,Sevilla,Real Madrid,1,1,1.8723,2.17904
+LaLiga,23/24,2023-10-21,Celta Vigo,Atletico Madrid,0,3,1.26757,2.39246
+LaLiga,23/24,2023-10-22,Las Palmas,Rayo Vallecano,0,1,1.18559,1.25598
+LaLiga,23/24,2023-10-22,Girona,Almeria,5,2,2.1972,0.878392
+LaLiga,23/24,2023-10-22,Villarreal,Alaves,1,1,1.71642,1.79896
+LaLiga,23/24,2023-10-22,Barcelona,Athletic Club,1,0,1.70266,0.453295
+LaLiga,23/24,2023-10-23,Valencia,Cadiz,2,0,1.6763,0.551967
+LaLiga,23/24,2023-10-27,Girona,Celta Vigo,1,0,0.619488,0.174681
+LaLiga,23/24,2023-10-28,Almeria,Las Palmas,1,2,0.275712,1.06446
+LaLiga,23/24,2023-10-28,Barcelona,Real Madrid,1,2,1.32038,0.959404
+LaLiga,23/24,2023-10-28,Mallorca,Getafe,0,0,0.722341,0.292202
+LaLiga,23/24,2023-10-28,Cadiz,Sevilla,2,2,1.42705,1.28392
+LaLiga,23/24,2023-10-29,Real Betis,Osasuna,2,1,1.43393,0.446425
+LaLiga,23/24,2023-10-29,Rayo Vallecano,Real Sociedad,2,2,0.844003,1.93178
+LaLiga,23/24,2023-10-29,Athletic Club,Valencia,2,2,1.63308,2.17868
+LaLiga,23/24,2023-10-29,Atletico Madrid,Alaves,2,1,1.94088,0.385398
+LaLiga,23/24,2023-10-30,Granada,Villarreal,2,3,2.80131,1.90197
+LaLiga,23/24,2023-11-03,Las Palmas,Atletico Madrid,2,1,0.452709,1.52768
+LaLiga,23/24,2023-11-04,Osasuna,Girona,2,4,2.18398,2.78694
+LaLiga,23/24,2023-11-04,Real Betis,Mallorca,2,0,2.84664,0.540374
+LaLiga,23/24,2023-11-04,Celta Vigo,Sevilla,1,1,3.01524,1.25089
+LaLiga,23/24,2023-11-04,Real Sociedad,Barcelona,0,1,0.84705,1.22041
+LaLiga,23/24,2023-11-05,Alaves,Almeria,1,0,2.57982,0.893084
+LaLiga,23/24,2023-11-05,Valencia,Granada,1,0,1.18921,0.344591
+LaLiga,23/24,2023-11-05,Villarreal,Athletic Club,2,3,1.78074,2.22797
+LaLiga,23/24,2023-11-05,Real Madrid,Rayo Vallecano,0,0,1.85349,0.134981
+LaLiga,23/24,2023-11-06,Getafe,Cadiz,1,0,1.21452,0.821864
+LaLiga,23/24,2023-11-10,Athletic Club,Celta Vigo,4,3,4.72334,2.25302
+LaLiga,23/24,2023-11-11,Rayo Vallecano,Girona,1,2,1.67584,4.2691
+LaLiga,23/24,2023-11-11,Almeria,Real Sociedad,1,3,0.637245,2.53693
+LaLiga,23/24,2023-11-11,Granada,Getafe,1,1,1.4404,2.30149
+LaLiga,23/24,2023-11-11,Osasuna,Las Palmas,1,1,1.44069,0.291858
+LaLiga,23/24,2023-11-11,Real Madrid,Valencia,5,1,1.90598,2.03068
+LaLiga,23/24,2023-11-12,Barcelona,Alaves,2,1,1.81139,1.83858
+LaLiga,23/24,2023-11-12,Sevilla,Real Betis,1,1,0.615603,2.17922
+LaLiga,23/24,2023-11-12,Atletico Madrid,Villarreal,3,1,3.93786,0.868854
+LaLiga,23/24,2023-11-24,Alaves,Granada,3,1,0.871813,1.13855
+LaLiga,23/24,2023-11-25,Rayo Vallecano,Barcelona,1,1,0.912299,1.30627
+LaLiga,23/24,2023-11-25,Valencia,Celta Vigo,0,0,0.247015,0.609862
+LaLiga,23/24,2023-11-25,Getafe,Almeria,2,1,1.39391,1.72918
+LaLiga,23/24,2023-11-25,Atletico Madrid,Mallorca,1,0,2.29683,0.945212
+LaLiga,23/24,2023-11-26,Villarreal,Osasuna,3,1,2.84591,1.26437
+LaLiga,23/24,2023-11-26,Real Sociedad,Sevilla,2,1,1.05204,0.374082
+LaLiga,23/24,2023-11-26,Cadiz,Real Madrid,0,3,1.13056,1.84054
+LaLiga,23/24,2023-11-26,Real Betis,Las Palmas,1,0,1.92649,0.751589
+LaLiga,23/24,2023-11-27,Girona,Athletic Club,1,1,1.36177,1.67266
+LaLiga,23/24,2023-11-29,Mallorca,Cadiz,1,1,0.8514,0.251799
+LaLiga,23/24,2023-12-01,Las Palmas,Getafe,2,0,1.8817,0.76355
+LaLiga,23/24,2023-12-02,Girona,Valencia,2,1,1.85396,1.00981
+LaLiga,23/24,2023-12-02,Athletic Club,Rayo Vallecano,4,0,1.6869,0.34629
+LaLiga,23/24,2023-12-02,Real Madrid,Granada,2,0,2.2606,0.110085
+LaLiga,23/24,2023-12-02,Osasuna,Real Sociedad,1,1,1.01822,1.69944
+LaLiga,23/24,2023-12-03,Mallorca,Alaves,0,0,0.909609,0.277842
+LaLiga,23/24,2023-12-03,Almeria,Real Betis,0,0,2.69938,0.769817
+LaLiga,23/24,2023-12-03,Sevilla,Villarreal,1,1,2.4784,1.47061
+LaLiga,23/24,2023-12-03,Barcelona,Atletico Madrid,1,0,3.18789,0.996297
+LaLiga,23/24,2023-12-04,Celta Vigo,Cadiz,1,1,2.73216,0.346727
+LaLiga,23/24,2023-12-08,Getafe,Valencia,1,0,0.841976,0.183916
+LaLiga,23/24,2023-12-09,Alaves,Las Palmas,0,1,2.20546,0.473883
+LaLiga,23/24,2023-12-09,Real Betis,Real Madrid,1,1,1.51575,0.803862
+LaLiga,23/24,2023-12-09,Villarreal,Real Sociedad,0,3,2.37019,2.19834
+LaLiga,23/24,2023-12-09,Mallorca,Sevilla,1,0,0.533315,0.554467
+LaLiga,23/24,2023-12-10,Atletico Madrid,Almeria,2,1,2.16876,1.6656
+LaLiga,23/24,2023-12-10,Cadiz,Osasuna,1,1,1.15321,1.81825
+LaLiga,23/24,2023-12-10,Barcelona,Girona,2,4,4.25448,2.93797
+LaLiga,23/24,2023-12-11,Rayo Vallecano,Celta Vigo,0,0,1.32415,0.126167
+LaLiga,23/24,2023-12-12,Granada,Athletic Club,1,1,0.543471,1.68816
+LaLiga,23/24,2023-12-15,Osasuna,Rayo Vallecano,1,0,1.77561,1.15316
+LaLiga,23/24,2023-12-16,Celta Vigo,Granada,1,0,1.33261,0.690175
+LaLiga,23/24,2023-12-16,Athletic Club,Atletico Madrid,2,0,2.73082,0.342126
+LaLiga,23/24,2023-12-16,Sevilla,Getafe,0,3,0.80788,2.83746
+LaLiga,23/24,2023-12-16,Valencia,Barcelona,1,1,0.78681,3.16129
+LaLiga,23/24,2023-12-17,Almeria,Mallorca,0,0,0.314828,1.51369
+LaLiga,23/24,2023-12-17,Real Sociedad,Real Betis,0,0,0.989954,1.37163
+LaLiga,23/24,2023-12-17,Las Palmas,Cadiz,1,1,0.826817,1.42619
+LaLiga,23/24,2023-12-17,Real Madrid,Villarreal,4,1,3.22478,0.421986
+LaLiga,23/24,2023-12-18,Girona,Alaves,3,0,1.92988,0.546438
+LaLiga,23/24,2023-12-19,Rayo Vallecano,Valencia,0,1,0.51265,0.33485
+LaLiga,23/24,2023-12-19,Atletico Madrid,Getafe,3,3,2.02936,2.53681
+LaLiga,23/24,2023-12-19,Granada,Sevilla,0,3,1.12822,0.514939
+LaLiga,23/24,2023-12-20,Barcelona,Almeria,3,2,4.04903,1.39703
+LaLiga,23/24,2023-12-20,Athletic Club,Las Palmas,1,0,3.53577,0.2514
+LaLiga,23/24,2023-12-20,Villarreal,Celta Vigo,3,2,2.59564,1.98503
+LaLiga,23/24,2023-12-21,Real Betis,Girona,1,1,1.61394,1.64551
+LaLiga,23/24,2023-12-21,Cadiz,Real Sociedad,0,0,0.856097,0.6603
+LaLiga,23/24,2023-12-21,Mallorca,Osasuna,3,2,1.68391,1.5871
+LaLiga,23/24,2023-12-21,Alaves,Real Madrid,0,1,0.388196,0.947483
+LaLiga,23/24,2023-12-23,Atletico Madrid,Sevilla,1,0,1.53277,0.279969
+LaLiga,23/24,2024-01-02,Getafe,Rayo Vallecano,0,2,0.651184,2.73568
+LaLiga,23/24,2024-01-02,Real Sociedad,Alaves,1,1,0.98082,0.969339
+LaLiga,23/24,2024-01-02,Valencia,Villarreal,3,1,2.78114,1.15004
+LaLiga,23/24,2024-01-03,Granada,Cadiz,2,0,3.87666,0.746073
+LaLiga,23/24,2024-01-03,Celta Vigo,Real Betis,2,1,2.54675,1.73674
+LaLiga,23/24,2024-01-03,Real Madrid,Mallorca,1,0,1.87575,0.840414
+LaLiga,23/24,2024-01-03,Girona,Atletico Madrid,4,3,2.32369,2.67389
+LaLiga,23/24,2024-01-04,Osasuna,Almeria,1,0,2.03356,0.239636
+LaLiga,23/24,2024-01-04,Sevilla,Athletic Club,0,2,0.54777,1.99704
+LaLiga,23/24,2024-01-04,Las Palmas,Barcelona,1,2,0.967341,2.3608
+LaLiga,23/24,2024-01-12,Sevilla,Alaves,2,3,2.49561,2.08895
+LaLiga,23/24,2024-01-13,Las Palmas,Villarreal,3,0,0.963955,1.71198
+LaLiga,23/24,2024-01-13,Mallorca,Celta Vigo,1,1,2.59976,0.711693
+LaLiga,23/24,2024-01-13,Athletic Club,Real Sociedad,2,1,1.73042,1.02381
+LaLiga,23/24,2024-01-13,Real Betis,Granada,1,0,2.00904,0.658067
+LaLiga,23/24,2024-01-14,Almeria,Girona,0,0,2.20551,0.246622
+LaLiga,23/24,2024-01-14,Cadiz,Valencia,1,4,1.55289,1.7596
+LaLiga,23/24,2024-01-19,Alaves,Cadiz,1,0,1.83115,0.670357
+LaLiga,23/24,2024-01-20,Rayo Vallecano,Las Palmas,0,2,2.16832,0.786109
+LaLiga,23/24,2024-01-20,Villarreal,Mallorca,1,1,1.7328,0.430539
+LaLiga,23/24,2024-01-20,Valencia,Athletic Club,1,0,0.7444,0.351363
+LaLiga,23/24,2024-01-20,Celta Vigo,Real Sociedad,0,1,0.257377,0.630224
+LaLiga,23/24,2024-01-21,Osasuna,Getafe,3,2,1.57055,1.50775
+LaLiga,23/24,2024-01-21,Real Madrid,Almeria,3,2,3.07258,0.928735
+LaLiga,23/24,2024-01-21,Real Betis,Barcelona,2,4,1.61122,2.71025
+LaLiga,23/24,2024-01-21,Girona,Sevilla,5,1,2.95279,0.947841
+LaLiga,23/24,2024-01-22,Granada,Atletico Madrid,0,1,0.684269,1.42876
+LaLiga,23/24,2024-01-26,Almeria,Alaves,0,3,1.80182,2.061
+LaLiga,23/24,2024-01-27,Real Sociedad,Rayo Vallecano,0,0,0.251108,0.129675
+LaLiga,23/24,2024-01-27,Las Palmas,Real Madrid,1,2,0.929969,2.05683
+LaLiga,23/24,2024-01-27,Barcelona,Villarreal,3,5,2.02779,2.36875
+LaLiga,23/24,2024-01-27,Mallorca,Real Betis,0,1,1.72961,0.400759
+LaLiga,23/24,2024-01-28,Celta Vigo,Girona,0,1,1.03961,1.60712
+LaLiga,23/24,2024-01-28,Cadiz,Athletic Club,0,0,0.367526,0.25604
+LaLiga,23/24,2024-01-28,Sevilla,Osasuna,1,1,1.42372,1.07779
+LaLiga,23/24,2024-01-28,Atletico Madrid,Valencia,2,0,2.80234,0.406631
+LaLiga,23/24,2024-01-29,Getafe,Granada,2,0,1.03385,1.504
+LaLiga,23/24,2024-01-31,Barcelona,Osasuna,1,0,2.21737,1.41966
+LaLiga,23/24,2024-01-31,Atletico Madrid,Rayo Vallecano,2,1,1.29884,0.426602
+LaLiga,23/24,2024-02-01,Getafe,Real Madrid,0,2,0.791039,2.72231
+LaLiga,23/24,2024-02-02,Athletic Club,Mallorca,4,0,1.95995,0.469702
+LaLiga,23/24,2024-02-03,Valencia,Almeria,2,1,1.38646,1.5882
+LaLiga,23/24,2024-02-03,Granada,Las Palmas,1,1,0.155607,1.27614
+LaLiga,23/24,2024-02-03,Alaves,Barcelona,1,3,1.04716,1.55781
+LaLiga,23/24,2024-02-03,Girona,Real Sociedad,0,0,1.04543,0.583723
+LaLiga,23/24,2024-02-04,Villarreal,Cadiz,0,0,1.00089,0.686978
+LaLiga,23/24,2024-02-04,Osasuna,Celta Vigo,0,3,1.00524,1.37845
+LaLiga,23/24,2024-02-04,Real Betis,Getafe,1,1,1.54414,1.9002
+LaLiga,23/24,2024-02-04,Real Madrid,Atletico Madrid,1,1,2.36334,1.35012
+LaLiga,23/24,2024-02-05,Rayo Vallecano,Sevilla,1,2,2.1306,1.77647
+LaLiga,23/24,2024-02-09,Cadiz,Real Betis,0,2,0.755069,1.43872
+LaLiga,23/24,2024-02-10,Alaves,Villarreal,1,1,2.09111,1.29002
+LaLiga,23/24,2024-02-10,Real Sociedad,Osasuna,0,1,2.50503,0.704714
+LaLiga,23/24,2024-02-10,Real Madrid,Girona,4,0,3.32636,0.180194
+LaLiga,23/24,2024-02-10,Las Palmas,Valencia,2,0,1.41954,0.251178
+LaLiga,23/24,2024-02-11,Getafe,Celta Vigo,3,2,2.22295,1.2733
+LaLiga,23/24,2024-02-11,Mallorca,Rayo Vallecano,2,1,0.82898,1.40787
+LaLiga,23/24,2024-02-11,Sevilla,Atletico Madrid,1,0,2.15338,1.67549
+LaLiga,23/24,2024-02-11,Barcelona,Granada,3,3,2.5229,1.20453
+LaLiga,23/24,2024-02-12,Almeria,Athletic Club,0,0,0.900611,0.621857
+LaLiga,23/24,2024-02-16,Villarreal,Getafe,1,1,1.61961,0.976893
+LaLiga,23/24,2024-02-17,Atletico Madrid,Las Palmas,5,0,2.79269,0.660284
+LaLiga,23/24,2024-02-17,Osasuna,Cadiz,2,0,1.37854,0.919753
+LaLiga,23/24,2024-02-17,Celta Vigo,Barcelona,1,2,0.636492,1.5046
+LaLiga,23/24,2024-02-17,Valencia,Sevilla,0,0,1.11987,0.0457854
+LaLiga,23/24,2024-02-18,Rayo Vallecano,Real Madrid,1,1,1.1431,1.0219
+LaLiga,23/24,2024-02-18,Granada,Almeria,1,1,1.79616,0.693843
+LaLiga,23/24,2024-02-18,Mallorca,Real Sociedad,1,2,0.188904,1.20859
+LaLiga,23/24,2024-02-18,Real Betis,Alaves,0,0,1.18267,0.490778
+LaLiga,23/24,2024-02-19,Athletic Club,Girona,3,2,2.7904,1.80583
+LaLiga,23/24,2024-02-23,Real Sociedad,Villarreal,1,3,1.48985,1.6421
+LaLiga,23/24,2024-02-24,Barcelona,Getafe,4,0,2.65095,0.316762
+LaLiga,23/24,2024-02-24,Alaves,Mallorca,1,1,0.501891,1.80166
+LaLiga,23/24,2024-02-24,Almeria,Atletico Madrid,2,2,0.352281,1.87638
+LaLiga,23/24,2024-02-25,Cadiz,Celta Vigo,2,2,1.87476,0.680213
+LaLiga,23/24,2024-02-25,Real Betis,Athletic Club,3,1,0.921277,0.137757
+LaLiga,23/24,2024-02-25,Las Palmas,Osasuna,1,1,0.942659,0.387933
+LaLiga,23/24,2024-02-25,Real Madrid,Sevilla,1,0,1.01644,0.967099
+LaLiga,23/24,2024-02-26,Girona,Rayo Vallecano,3,0,2.81311,0.564655
+LaLiga,23/24,2024-03-01,Celta Vigo,Almeria,1,0,1.82317,0.3259
+LaLiga,23/24,2024-03-02,Sevilla,Real Sociedad,3,2,2.15506,1.27238
+LaLiga,23/24,2024-03-02,Rayo Vallecano,Cadiz,1,1,0.688061,1.21648
+LaLiga,23/24,2024-03-02,Getafe,Las Palmas,3,3,2.38804,1.37145
+LaLiga,23/24,2024-03-02,Valencia,Real Madrid,2,2,1.33185,1.45798
+LaLiga,23/24,2024-03-03,Villarreal,Granada,5,1,3.02991,0.276758
+LaLiga,23/24,2024-03-03,Atletico Madrid,Real Betis,2,1,3.54138,0.588581
+LaLiga,23/24,2024-03-03,Mallorca,Girona,1,0,0.943297,1.08616
+LaLiga,23/24,2024-03-03,Athletic Club,Barcelona,0,0,0.468397,0.714592
+LaLiga,23/24,2024-03-04,Osasuna,Alaves,1,0,1.71646,1.14533
+LaLiga,23/24,2024-03-08,Barcelona,Mallorca,1,0,2.06225,0.504754
+LaLiga,23/24,2024-03-09,Valencia,Getafe,1,0,1.27245,1.17773
+LaLiga,23/24,2024-03-09,Cadiz,Atletico Madrid,2,0,1.18033,0.895711
+LaLiga,23/24,2024-03-09,Granada,Real Sociedad,2,3,2.0551,1.88323
+LaLiga,23/24,2024-03-09,Girona,Osasuna,2,0,2.1772,0.185235
+LaLiga,23/24,2024-03-10,Alaves,Rayo Vallecano,1,0,0.640241,0.579451
+LaLiga,23/24,2024-03-10,Las Palmas,Athletic Club,0,2,0.834663,1.27321
+LaLiga,23/24,2024-03-10,Real Madrid,Celta Vigo,4,0,3.6885,0.53726
+LaLiga,23/24,2024-03-10,Real Betis,Villarreal,2,3,1.39975,1.30814
+LaLiga,23/24,2024-03-11,Almeria,Sevilla,2,2,1.81235,2.6495
+LaLiga,23/24,2024-03-15,Real Sociedad,Cadiz,2,0,2.34962,0.695705
+LaLiga,23/24,2024-03-16,Mallorca,Granada,1,0,1.65502,0.295993
+LaLiga,23/24,2024-03-16,Osasuna,Real Madrid,2,4,0.669756,3.05767
+LaLiga,23/24,2024-03-16,Getafe,Girona,1,0,1.10963,1.70185
+LaLiga,23/24,2024-03-16,Athletic Club,Alaves,2,0,2.31129,1.38702
+LaLiga,23/24,2024-03-17,Sevilla,Celta Vigo,1,2,1.75591,2.23423
+LaLiga,23/24,2024-03-17,Villarreal,Valencia,1,0,2.1872,1.07722
+LaLiga,23/24,2024-03-17,Las Palmas,Almeria,0,1,0.793707,0.688106
+LaLiga,23/24,2024-03-17,Rayo Vallecano,Real Betis,2,0,0.790186,0.69375
+LaLiga,23/24,2024-03-17,Atletico Madrid,Barcelona,0,3,0.570805,1.94966
+LaLiga,23/24,2024-03-29,Cadiz,Granada,1,0,1.19169,0.412637
+LaLiga,23/24,2024-03-30,Getafe,Sevilla,0,1,1.57791,0.901033
+LaLiga,23/24,2024-03-30,Almeria,Osasuna,0,3,0.745696,1.00888
+LaLiga,23/24,2024-03-30,Valencia,Mallorca,0,0,1.33845,0.673736
+LaLiga,23/24,2024-03-30,Barcelona,Las Palmas,1,0,1.72947,0.314295
+LaLiga,23/24,2024-03-31,Celta Vigo,Rayo Vallecano,0,0,0.838396,0.515128
+LaLiga,23/24,2024-03-31,Girona,Real Betis,3,2,2.43161,0.524961
+LaLiga,23/24,2024-03-31,Alaves,Real Sociedad,0,1,0.142958,1.29248
+LaLiga,23/24,2024-03-31,Real Madrid,Athletic Club,2,0,1.1877,0.304704
+LaLiga,23/24,2024-04-01,Villarreal,Atletico Madrid,1,2,0.681964,1.2402
+LaLiga,23/24,2024-04-04,Granada,Valencia,0,1,0.729135,0.718558
+LaLiga,23/24,2024-04-12,Real Betis,Celta Vigo,2,1,1.22903,1.58129
+LaLiga,23/24,2024-04-13,Atletico Madrid,Girona,3,1,2.58629,2.20992
+LaLiga,23/24,2024-04-13,Rayo Vallecano,Getafe,0,0,0.777828,0.25153
+LaLiga,23/24,2024-04-13,Mallorca,Real Madrid,0,1,0.592998,1.81161
+LaLiga,23/24,2024-04-13,Cadiz,Barcelona,0,1,0.79048,0.833415
+LaLiga,23/24,2024-04-14,Las Palmas,Sevilla,0,2,0.0909476,2.06406
+LaLiga,23/24,2024-04-14,Granada,Alaves,2,0,1.86823,0.279326
+LaLiga,23/24,2024-04-14,Athletic Club,Villarreal,1,1,0.823044,2.1913
+LaLiga,23/24,2024-04-14,Real Sociedad,Almeria,2,2,1.68743,1.77546
+LaLiga,23/24,2024-04-15,Osasuna,Valencia,0,1,2.26875,0.235711
+LaLiga,23/24,2024-04-19,Athletic Club,Granada,1,1,1.64137,0.150973
+LaLiga,23/24,2024-04-20,Celta Vigo,Las Palmas,4,1,3.58931,0.90843
+LaLiga,23/24,2024-04-20,Rayo Vallecano,Osasuna,2,1,0.560289,0.930714
+LaLiga,23/24,2024-04-20,Valencia,Real Betis,1,2,0.951475,1.82123
+LaLiga,23/24,2024-04-20,Girona,Cadiz,4,1,2.30941,1.82433
+LaLiga,23/24,2024-04-21,Getafe,Real Sociedad,1,1,1.19821,1.03517
+LaLiga,23/24,2024-04-21,Almeria,Villarreal,1,2,2.14538,1.60008
+LaLiga,23/24,2024-04-21,Alaves,Atletico Madrid,2,0,0.521018,0.715212
+LaLiga,23/24,2024-04-21,Real Madrid,Barcelona,3,2,2.7698,1.34666
+LaLiga,23/24,2024-04-22,Sevilla,Mallorca,2,1,1.72842,0.879845
+LaLiga,23/24,2024-04-26,Real Sociedad,Real Madrid,0,1,0.380904,0.462672
+LaLiga,23/24,2024-04-27,Las Palmas,Girona,0,2,1.41676,2.0472
+LaLiga,23/24,2024-04-27,Almeria,Getafe,1,3,2.748,1.67485
+LaLiga,23/24,2024-04-27,Alaves,Celta Vigo,3,0,3.41094,0.188273
+LaLiga,23/24,2024-04-27,Atletico Madrid,Athletic Club,3,1,0.62028,0.894572
+LaLiga,23/24,2024-04-28,Cadiz,Mallorca,1,1,0.441837,0.827497
+LaLiga,23/24,2024-04-28,Granada,Osasuna,3,0,2.31468,0.989028
+LaLiga,23/24,2024-04-28,Villarreal,Rayo Vallecano,3,0,1.98091,0.896929
+LaLiga,23/24,2024-04-28,Real Betis,Sevilla,1,1,2.39465,1.26484
+LaLiga,23/24,2024-04-29,Barcelona,Valencia,4,2,2.59636,1.49346
+LaLiga,23/24,2024-05-03,Getafe,Athletic Club,0,2,4.41644,0.925588
+LaLiga,23/24,2024-05-04,Real Sociedad,Las Palmas,2,0,0.899129,0.56693
+LaLiga,23/24,2024-05-04,Real Madrid,Cadiz,3,0,2.63447,0.998827
+LaLiga,23/24,2024-05-04,Girona,Barcelona,4,2,2.31519,2.6053
+LaLiga,23/24,2024-05-04,Mallorca,Atletico Madrid,0,1,0.328479,0.874778
+LaLiga,23/24,2024-05-05,Osasuna,Real Betis,0,2,1.02463,1.44688
+LaLiga,23/24,2024-05-05,Celta Vigo,Villarreal,3,2,4.41257,0.544766
+LaLiga,23/24,2024-05-05,Valencia,Alaves,0,1,1.40821,1.16915
+LaLiga,23/24,2024-05-05,Rayo Vallecano,Almeria,0,1,2.09609,0.555982
+LaLiga,23/24,2024-05-05,Sevilla,Granada,3,0,2.45224,0.227083
+LaLiga,23/24,2024-05-10,Alaves,Girona,2,2,2.40148,1.53657
+LaLiga,23/24,2024-05-11,Mallorca,Las Palmas,1,0,0.45718,0.313172
+LaLiga,23/24,2024-05-11,Villarreal,Sevilla,3,2,3.10775,1.95835
+LaLiga,23/24,2024-05-11,Granada,Real Madrid,0,4,0.699759,2.7909
+LaLiga,23/24,2024-05-11,Athletic Club,Osasuna,2,2,2.17034,1.05326
+LaLiga,23/24,2024-05-12,Cadiz,Getafe,1,0,1.42818,0.310309
+LaLiga,23/24,2024-05-12,Atletico Madrid,Celta Vigo,1,0,1.81009,0.370026
+LaLiga,23/24,2024-05-12,Valencia,Rayo Vallecano,0,0,1.1633,0.785651
+LaLiga,23/24,2024-05-12,Real Betis,Almeria,3,2,1.69343,1.08304
+LaLiga,23/24,2024-05-13,Barcelona,Real Sociedad,2,0,1.66029,0.799193
+LaLiga,23/24,2024-05-14,Osasuna,Mallorca,1,1,0.428998,0.919263
+LaLiga,23/24,2024-05-14,Real Madrid,Alaves,5,0,2.88216,1.50657
+LaLiga,23/24,2024-05-14,Girona,Villarreal,0,1,2.28453,0.776468
+LaLiga,23/24,2024-05-15,Sevilla,Cadiz,0,1,1.43788,2.85137
+LaLiga,23/24,2024-05-15,Rayo Vallecano,Granada,2,1,3.00296,0.933417
+LaLiga,23/24,2024-05-15,Celta Vigo,Athletic Club,2,1,0.758179,0.377111
+LaLiga,23/24,2024-05-15,Getafe,Atletico Madrid,0,3,0.446969,1.67036
+LaLiga,23/24,2024-05-16,Las Palmas,Real Betis,2,2,2.61533,1.3277
+LaLiga,23/24,2024-05-16,Almeria,Barcelona,0,2,1.03949,2.13122
+LaLiga,23/24,2024-05-16,Real Sociedad,Valencia,1,0,1.13192,0.774644
+LaLiga,23/24,2024-05-18,Alaves,Getafe,1,0,1.57753,0.658124
+LaLiga,23/24,2024-05-19,Athletic Club,Sevilla,2,0,1.78593,1.29208
+LaLiga,23/24,2024-05-19,Atletico Madrid,Osasuna,1,4,1.76117,1.88434
+LaLiga,23/24,2024-05-19,Barcelona,Rayo Vallecano,3,0,1.69959,1.68527
+LaLiga,23/24,2024-05-19,Real Betis,Real Sociedad,0,2,1.60754,0.792849
+LaLiga,23/24,2024-05-19,Cadiz,Las Palmas,0,0,1.36112,0.966249
+LaLiga,23/24,2024-05-19,Mallorca,Almeria,2,2,2.45608,0.238391
+LaLiga,23/24,2024-05-19,Granada,Celta Vigo,1,2,1.75765,2.02078
+LaLiga,23/24,2024-05-19,Valencia,Girona,1,3,3.35606,2.90299
+LaLiga,23/24,2024-05-19,Villarreal,Real Madrid,4,4,2.21178,1.59129
+LaLiga,23/24,2024-05-24,Girona,Granada,7,0,4.75092,0.987219
+LaLiga,23/24,2024-05-25,Osasuna,Villarreal,1,1,1.09355,0.835313
+LaLiga,23/24,2024-05-25,Real Sociedad,Atletico Madrid,0,2,0.570544,2.19824
+LaLiga,23/24,2024-05-25,Almeria,Cadiz,6,1,3.23442,0.494605
+LaLiga,23/24,2024-05-25,Rayo Vallecano,Athletic Club,0,1,1.47462,0.930597
+LaLiga,23/24,2024-05-25,Real Madrid,Real Betis,0,0,1.24417,1.15552
+LaLiga,23/24,2024-05-26,Getafe,Mallorca,1,2,1.07908,1.34437
+LaLiga,23/24,2024-05-26,Celta Vigo,Valencia,2,2,1.50162,2.16042
+LaLiga,23/24,2024-05-26,Las Palmas,Alaves,1,1,1.15618,2.23542
+LaLiga,23/24,2024-05-26,Sevilla,Barcelona,1,2,1.96266,1.4772
+LaLiga,24/25,2024-08-15,Athletic Club,Getafe,1,1,0.290195,0.537517
+LaLiga,24/25,2024-08-15,Real Betis,Girona,1,1,1.80582,1.54726
+LaLiga,24/25,2024-08-16,Celta Vigo,Alaves,2,1,0.793797,1.9391
+LaLiga,24/25,2024-08-16,Las Palmas,Sevilla,2,2,1.3187,2.09987
+LaLiga,24/25,2024-08-17,Osasuna,Leganes,1,1,1.7631,1.33949
+LaLiga,24/25,2024-08-17,Valencia,Barcelona,1,2,1.55206,3.48824
+LaLiga,24/25,2024-08-18,Real Sociedad,Rayo Vallecano,1,2,1.56608,1.60148
+LaLiga,24/25,2024-08-18,Mallorca,Real Madrid,1,1,1.30561,0.608052
+LaLiga,24/25,2024-08-19,Real Valladolid,Espanyol,1,0,1.17753,0.515586
+LaLiga,24/25,2024-08-19,Villarreal,Atletico Madrid,2,2,0.68684,1.13868
+LaLiga,24/25,2024-08-23,Celta Vigo,Valencia,3,1,1.30571,1.1544
+LaLiga,24/25,2024-08-23,Sevilla,Villarreal,1,2,1.23826,1.39825
+LaLiga,24/25,2024-08-24,Osasuna,Mallorca,1,0,0.887678,0.427602
+LaLiga,24/25,2024-08-24,Barcelona,Athletic Club,2,1,2.41577,1.09985
+LaLiga,24/25,2024-08-24,Getafe,Rayo Vallecano,0,0,0.512723,0.161076
+LaLiga,24/25,2024-08-24,Espanyol,Real Sociedad,0,1,1.79566,0.796104
+LaLiga,24/25,2024-08-25,Real Madrid,Real Valladolid,3,0,2.17954,0.378528
+LaLiga,24/25,2024-08-25,Leganes,Las Palmas,2,1,1.58998,1.23438
+LaLiga,24/25,2024-08-25,Alaves,Real Betis,0,0,0.172545,1.36012
+LaLiga,24/25,2024-08-25,Atletico Madrid,Girona,3,0,1.42393,0.596524
+LaLiga,24/25,2024-08-26,Villarreal,Celta Vigo,4,3,4.3817,3.79183
+LaLiga,24/25,2024-08-27,Mallorca,Sevilla,0,0,0.940858,0.60976
+LaLiga,24/25,2024-08-27,Rayo Vallecano,Barcelona,1,2,0.392473,1.51872
+LaLiga,24/25,2024-08-28,Real Valladolid,Leganes,0,0,0.773785,0.184577
+LaLiga,24/25,2024-08-28,Athletic Club,Valencia,1,0,1.51595,0.0996371
+LaLiga,24/25,2024-08-28,Real Sociedad,Alaves,1,2,0.951647,2.62561
+LaLiga,24/25,2024-08-28,Atletico Madrid,Espanyol,0,0,3.88587,0.855829
+LaLiga,24/25,2024-08-29,Girona,Osasuna,4,0,2.6015,0.0199618
+LaLiga,24/25,2024-08-29,Las Palmas,Real Madrid,1,1,0.809213,3.28322
+LaLiga,24/25,2024-08-31,Barcelona,Real Valladolid,7,0,4.94022,0.422493
+LaLiga,24/25,2024-08-31,Athletic Club,Atletico Madrid,0,1,0.252231,1.58613
+LaLiga,24/25,2024-08-31,Espanyol,Rayo Vallecano,2,1,1.84679,1.0088
+LaLiga,24/25,2024-08-31,Valencia,Villarreal,1,1,1.14322,0.885369
+LaLiga,24/25,2024-08-31,Leganes,Mallorca,0,1,0.52078,1.48758
+LaLiga,24/25,2024-09-01,Alaves,Las Palmas,2,0,2.01026,0.547308
+LaLiga,24/25,2024-09-01,Osasuna,Celta Vigo,3,2,0.779621,1.72329
+LaLiga,24/25,2024-09-01,Sevilla,Girona,0,2,0.812687,2.36355
+LaLiga,24/25,2024-09-01,Getafe,Real Sociedad,0,0,0.547095,0.0209183
+LaLiga,24/25,2024-09-01,Real Madrid,Real Betis,2,0,2.37168,0.831429
+LaLiga,24/25,2024-09-13,Real Betis,Leganes,2,0,1.72201,0.107021
+LaLiga,24/25,2024-09-14,Mallorca,Villarreal,1,2,0.345425,2.41884
+LaLiga,24/25,2024-09-14,Espanyol,Alaves,3,2,1.95102,2.3693
+LaLiga,24/25,2024-09-14,Sevilla,Getafe,1,0,1.64801,0.971555
+LaLiga,24/25,2024-09-14,Real Sociedad,Real Madrid,0,2,1.41828,2.2759
+LaLiga,24/25,2024-09-15,Celta Vigo,Real Valladolid,3,1,1.99273,0.382657
+LaLiga,24/25,2024-09-15,Girona,Barcelona,1,4,1.09568,2.5936
+LaLiga,24/25,2024-09-15,Las Palmas,Athletic Club,2,3,1.5194,1.80432
+LaLiga,24/25,2024-09-15,Atletico Madrid,Valencia,3,0,3.22965,0.18311
+LaLiga,24/25,2024-09-16,Rayo Vallecano,Osasuna,3,1,1.48433,0.530311
+LaLiga,24/25,2024-09-17,Mallorca,Real Sociedad,1,0,1.56932,0.499139
+LaLiga,24/25,2024-09-18,Real Betis,Getafe,2,1,3.06176,0.864309
+LaLiga,24/25,2024-09-19,Leganes,Athletic Club,0,2,0.666594,1.32325
+LaLiga,24/25,2024-09-20,Alaves,Sevilla,2,1,1.40641,0.623937
+LaLiga,24/25,2024-09-21,Real Valladolid,Real Sociedad,0,0,0.952589,1.3906
+LaLiga,24/25,2024-09-21,Osasuna,Las Palmas,2,1,1.97167,1.28282
+LaLiga,24/25,2024-09-21,Valencia,Girona,2,0,0.350785,0.387698
+LaLiga,24/25,2024-09-21,Real Madrid,Espanyol,4,1,4.89487,0.318831
+LaLiga,24/25,2024-09-22,Getafe,Leganes,1,1,1.24276,0.783211
+LaLiga,24/25,2024-09-22,Athletic Club,Celta Vigo,3,1,0.864304,1.21547
+LaLiga,24/25,2024-09-22,Villarreal,Barcelona,1,5,2.39605,4.1937
+LaLiga,24/25,2024-09-22,Rayo Vallecano,Atletico Madrid,1,1,1.68952,0.554066
+LaLiga,24/25,2024-09-23,Real Betis,Mallorca,1,2,1.37084,1.4369
+LaLiga,24/25,2024-09-24,Sevilla,Real Valladolid,2,1,1.67099,0.411515
+LaLiga,24/25,2024-09-24,Valencia,Osasuna,0,0,1.17527,0.377552
+LaLiga,24/25,2024-09-24,Real Madrid,Alaves,3,2,1.79791,0.853455
+LaLiga,24/25,2024-09-25,Girona,Rayo Vallecano,0,0,2.1579,0.377734
+LaLiga,24/25,2024-09-25,Barcelona,Getafe,1,0,2.20799,0.929851
+LaLiga,24/25,2024-09-26,Espanyol,Villarreal,1,2,0.355072,1.96233
+LaLiga,24/25,2024-09-26,Las Palmas,Real Betis,1,1,1.10799,2.66646
+LaLiga,24/25,2024-09-26,Celta Vigo,Atletico Madrid,0,1,1.76126,0.778357
+LaLiga,24/25,2024-09-27,Real Valladolid,Mallorca,1,2,1.31551,2.49026
+LaLiga,24/25,2024-09-28,Getafe,Alaves,2,0,2.55847,0.415348
+LaLiga,24/25,2024-09-28,Rayo Vallecano,Leganes,1,1,1.15229,0.852356
+LaLiga,24/25,2024-09-28,Real Sociedad,Valencia,3,0,3.6853,0.805963
+LaLiga,24/25,2024-09-28,Osasuna,Barcelona,4,2,2.50067,0.751814
+LaLiga,24/25,2024-09-29,Celta Vigo,Girona,1,1,0.52399,1.41269
+LaLiga,24/25,2024-09-29,Athletic Club,Sevilla,1,1,1.82961,1.24147
+LaLiga,24/25,2024-09-29,Real Betis,Espanyol,1,0,1.97922,0.569387
+LaLiga,24/25,2024-09-29,Atletico Madrid,Real Madrid,1,1,1.05477,0.660987
+LaLiga,24/25,2024-09-30,Villarreal,Las Palmas,3,1,4.07869,0.802357
+LaLiga,24/25,2024-10-04,Leganes,Valencia,0,0,0.913168,0.703751
+LaLiga,24/25,2024-10-05,Espanyol,Mallorca,2,1,0.948554,1.79839
+LaLiga,24/25,2024-10-05,Getafe,Osasuna,1,1,1.34832,0.247706
+LaLiga,24/25,2024-10-05,Las Palmas,Celta Vigo,0,1,0.964894,0.814163
+LaLiga,24/25,2024-10-05,Real Valladolid,Rayo Vallecano,1,2,1.65842,1.64746
+LaLiga,24/25,2024-10-05,Real Madrid,Villarreal,2,0,0.459582,1.4618
+LaLiga,24/25,2024-10-06,Girona,Athletic Club,2,1,2.17393,3.15974
+LaLiga,24/25,2024-10-06,Alaves,Barcelona,0,3,0.794829,2.49367
+LaLiga,24/25,2024-10-06,Sevilla,Real Betis,1,0,1.8284,0.436615
+LaLiga,24/25,2024-10-06,Real Sociedad,Atletico Madrid,1,1,1.08517,0.561748
+LaLiga,24/25,2024-10-18,Alaves,Real Valladolid,2,3,0.433035,2.33646
+LaLiga,24/25,2024-10-19,Athletic Club,Espanyol,4,1,1.46517,0.500795
+LaLiga,24/25,2024-10-19,Osasuna,Real Betis,1,2,2.21025,2.79181
+LaLiga,24/25,2024-10-19,Girona,Real Sociedad,0,1,0.446152,1.86082
+LaLiga,24/25,2024-10-19,Celta Vigo,Real Madrid,1,2,1.79112,1.19816
+LaLiga,24/25,2024-10-20,Mallorca,Rayo Vallecano,1,0,2.72076,0.464955
+LaLiga,24/25,2024-10-20,Atletico Madrid,Leganes,3,1,5.21397,0.271901
+LaLiga,24/25,2024-10-20,Villarreal,Getafe,1,1,1.14683,2.02638
+LaLiga,24/25,2024-10-20,Barcelona,Sevilla,5,1,4.08528,0.599652
+LaLiga,24/25,2024-10-21,Valencia,Las Palmas,2,3,1.94417,1.56861
+LaLiga,24/25,2024-10-25,Espanyol,Sevilla,0,2,1.0292,0.813306
+LaLiga,24/25,2024-10-26,Real Valladolid,Villarreal,1,2,0.97802,2.68435
+LaLiga,24/25,2024-10-26,Rayo Vallecano,Alaves,1,0,2.89009,0.871439
+LaLiga,24/25,2024-10-26,Las Palmas,Girona,1,0,1.24451,1.04715
+LaLiga,24/25,2024-10-26,Real Madrid,Barcelona,0,4,1.40359,2.51566
+LaLiga,24/25,2024-10-27,Leganes,Celta Vigo,3,0,1.54881,0.767239
+LaLiga,24/25,2024-10-27,Getafe,Valencia,1,1,2.97825,0.63831
+LaLiga,24/25,2024-10-27,Real Betis,Atletico Madrid,1,0,2.20384,0.555217
+LaLiga,24/25,2024-10-27,Real Sociedad,Osasuna,0,2,1.6767,1.06487
+LaLiga,24/25,2024-10-28,Mallorca,Athletic Club,0,0,0.542356,0.755466
+LaLiga,24/25,2024-11-01,Alaves,Mallorca,1,0,1.43582,0.708287
+LaLiga,24/25,2024-11-02,Osasuna,Real Valladolid,1,0,3.21695,0.204092
+LaLiga,24/25,2024-11-02,Girona,Leganes,4,3,1.81274,0.320545
+LaLiga,24/25,2024-11-03,Atletico Madrid,Las Palmas,2,0,1.73469,0.0329044
+LaLiga,24/25,2024-11-03,Barcelona,Espanyol,3,1,1.94398,0.787359
+LaLiga,24/25,2024-11-03,Sevilla,Real Sociedad,0,2,0.629505,1.21835
+LaLiga,24/25,2024-11-03,Athletic Club,Real Betis,1,1,4.2033,1.54499
+LaLiga,24/25,2024-11-04,Celta Vigo,Getafe,1,0,2.12477,0.424746
+LaLiga,24/25,2024-11-08,Rayo Vallecano,Las Palmas,1,3,2.63982,1.25211
+LaLiga,24/25,2024-11-09,Real Madrid,Osasuna,4,0,3.27315,0.0678926
+LaLiga,24/25,2024-11-09,Villarreal,Alaves,3,0,1.44293,0.608571
+LaLiga,24/25,2024-11-09,Leganes,Sevilla,1,0,1.09319,0.539924
+LaLiga,24/25,2024-11-10,Real Betis,Celta Vigo,2,2,1.65065,0.941675
+LaLiga,24/25,2024-11-10,Mallorca,Atletico Madrid,0,1,0.735147,0.93863
+LaLiga,24/25,2024-11-10,Getafe,Girona,0,1,0.220796,0.521025
+LaLiga,24/25,2024-11-10,Real Valladolid,Athletic Club,1,1,0.887674,1.487
+LaLiga,24/25,2024-11-10,Real Sociedad,Barcelona,1,0,1.88518,0.514102
+LaLiga,24/25,2024-11-22,Getafe,Real Valladolid,2,0,0.658487,0.729169
+LaLiga,24/25,2024-11-23,Valencia,Real Betis,4,2,1.67338,1.05242
+LaLiga,24/25,2024-11-23,Atletico Madrid,Alaves,2,1,2.05318,0.785902
+LaLiga,24/25,2024-11-23,Las Palmas,Mallorca,2,3,1.15972,1.45816
+LaLiga,24/25,2024-11-23,Girona,Espanyol,4,1,3.28521,0.488285
+LaLiga,24/25,2024-11-23,Celta Vigo,Barcelona,2,2,2.75981,1.93782
+LaLiga,24/25,2024-11-24,Osasuna,Villarreal,2,2,1.3273,2.68193
+LaLiga,24/25,2024-11-24,Sevilla,Rayo Vallecano,1,0,1.57063,0.862262
+LaLiga,24/25,2024-11-24,Leganes,Real Madrid,0,3,0.108948,2.73014
+LaLiga,24/25,2024-11-24,Athletic Club,Real Sociedad,1,0,1.65075,0.799084
+LaLiga,24/25,2024-11-29,Mallorca,Valencia,2,1,0.721435,1.33443
+LaLiga,24/25,2024-11-30,Barcelona,Las Palmas,1,2,2.18354,0.599185
+LaLiga,24/25,2024-11-30,Alaves,Leganes,1,1,1.28884,1.3688
+LaLiga,24/25,2024-11-30,Espanyol,Celta Vigo,3,1,1.50136,1.55998
+LaLiga,24/25,2024-11-30,Real Valladolid,Atletico Madrid,0,5,0.437294,3.40487
+LaLiga,24/25,2024-12-01,Villarreal,Girona,2,2,1.96842,0.516301
+LaLiga,24/25,2024-12-01,Real Madrid,Getafe,2,0,3.23626,0.34657
+LaLiga,24/25,2024-12-01,Rayo Vallecano,Athletic Club,1,2,0.590024,0.556919
+LaLiga,24/25,2024-12-01,Real Sociedad,Real Betis,2,0,0.818081,0.366137
+LaLiga,24/25,2024-12-02,Sevilla,Osasuna,1,1,1.09081,1.04839
+LaLiga,24/25,2024-12-03,Mallorca,Barcelona,1,5,0.921728,5.38074
+LaLiga,24/25,2024-12-04,Athletic Club,Real Madrid,2,1,2.08134,1.97732
+LaLiga,24/25,2024-12-06,Celta Vigo,Mallorca,2,0,1.19949,1.09038
+LaLiga,24/25,2024-12-07,Las Palmas,Real Valladolid,2,1,1.27625,1.30835
+LaLiga,24/25,2024-12-07,Real Betis,Barcelona,2,2,2.76257,1.54117
+LaLiga,24/25,2024-12-07,Valencia,Rayo Vallecano,0,1,1.0002,1.02294
+LaLiga,24/25,2024-12-07,Girona,Real Madrid,0,3,0.351337,1.16034
+LaLiga,24/25,2024-12-08,Leganes,Real Sociedad,0,3,0.463722,1.74462
+LaLiga,24/25,2024-12-08,Athletic Club,Villarreal,2,0,1.31484,0.796459
+LaLiga,24/25,2024-12-08,Osasuna,Alaves,2,2,2.31345,1.50067
+LaLiga,24/25,2024-12-08,Atletico Madrid,Sevilla,4,3,2.32183,0.635773
+LaLiga,24/25,2024-12-09,Getafe,Espanyol,1,0,0.530268,1.17303
+LaLiga,24/25,2024-12-13,Real Valladolid,Valencia,1,0,0.531831,0.657242
+LaLiga,24/25,2024-12-14,Espanyol,Osasuna,0,0,0.298744,0.213917
+LaLiga,24/25,2024-12-14,Mallorca,Girona,2,1,1.65091,0.939735
+LaLiga,24/25,2024-12-14,Sevilla,Celta Vigo,1,0,0.487466,0.928845
+LaLiga,24/25,2024-12-14,Rayo Vallecano,Real Madrid,3,3,1.60769,1.15429
+LaLiga,24/25,2024-12-15,Atletico Madrid,Getafe,1,0,1.85376,0.238672
+LaLiga,24/25,2024-12-15,Alaves,Athletic Club,1,1,0.803776,0.843706
+LaLiga,24/25,2024-12-15,Villarreal,Real Betis,1,2,1.60957,1.6735
+LaLiga,24/25,2024-12-15,Real Sociedad,Las Palmas,0,0,1.24562,0.840973
+LaLiga,24/25,2024-12-15,Barcelona,Leganes,0,1,2.16597,0.77236
+LaLiga,24/25,2024-12-18,Villarreal,Rayo Vallecano,1,1,2.52908,1.85712
+LaLiga,24/25,2024-12-18,Espanyol,Valencia,1,1,1.87851,1.78128
+LaLiga,24/25,2024-12-20,Girona,Real Valladolid,3,0,2.16439,0.0119855
+LaLiga,24/25,2024-12-21,Getafe,Mallorca,0,1,0.735241,2.06274
+LaLiga,24/25,2024-12-21,Celta Vigo,Real Sociedad,2,0,1.22165,0.314488
+LaLiga,24/25,2024-12-21,Osasuna,Athletic Club,1,2,0.417557,1.18093
+LaLiga,24/25,2024-12-21,Barcelona,Atletico Madrid,1,2,3.37424,0.710716
+LaLiga,24/25,2024-12-22,Valencia,Alaves,2,2,1.34762,1.54294
+LaLiga,24/25,2024-12-22,Real Madrid,Sevilla,4,2,2.90098,1.41183
+LaLiga,24/25,2024-12-22,Las Palmas,Espanyol,1,0,0.956162,0.878983
+LaLiga,24/25,2024-12-22,Leganes,Villarreal,2,5,1.47457,4.01011
+LaLiga,24/25,2024-12-22,Real Betis,Rayo Vallecano,1,1,1.93031,0.878426
+LaLiga,24/25,2025-01-03,Valencia,Real Madrid,1,2,1.35313,2.69157
+LaLiga,24/25,2025-01-10,Rayo Vallecano,Celta Vigo,2,1,1.00439,3.25801
+LaLiga,24/25,2025-01-11,Alaves,Girona,0,1,1.72201,0.625652
+LaLiga,24/25,2025-01-11,Real Valladolid,Real Betis,1,0,1.62446,1.03813
+LaLiga,24/25,2025-01-11,Espanyol,Leganes,1,1,1.05544,1.92496
+LaLiga,24/25,2025-01-11,Sevilla,Valencia,1,1,0.734356,1.08107
+LaLiga,24/25,2025-01-12,Las Palmas,Getafe,1,2,1.62636,1.39575
+LaLiga,24/25,2025-01-12,Atletico Madrid,Osasuna,1,0,2.28719,0.391974
+LaLiga,24/25,2025-01-13,Real Sociedad,Villarreal,1,0,0.805968,1.22527
+LaLiga,24/25,2025-01-17,Espanyol,Real Valladolid,2,1,1.28839,1.72021
+LaLiga,24/25,2025-01-18,Girona,Sevilla,1,2,1.14329,3.09224
+LaLiga,24/25,2025-01-18,Leganes,Atletico Madrid,1,0,0.770342,3.0563
+LaLiga,24/25,2025-01-18,Real Betis,Alaves,1,3,0.501492,1.6539
+LaLiga,24/25,2025-01-18,Getafe,Barcelona,1,1,1.16921,3.50383
+LaLiga,24/25,2025-01-19,Celta Vigo,Athletic Club,1,2,0.40033,2.49675
+LaLiga,24/25,2025-01-19,Real Madrid,Las Palmas,4,1,6.40549,1.06201
+LaLiga,24/25,2025-01-19,Osasuna,Rayo Vallecano,1,1,0.660386,0.797534
+LaLiga,24/25,2025-01-19,Valencia,Real Sociedad,1,0,1.77248,0.758224
+LaLiga,24/25,2025-01-20,Villarreal,Mallorca,4,0,2.35437,0.390989
+LaLiga,24/25,2025-01-24,Las Palmas,Osasuna,1,1,0.833212,2.53692
+LaLiga,24/25,2025-01-25,Mallorca,Real Betis,0,1,0.789384,0.59491
+LaLiga,24/25,2025-01-25,Atletico Madrid,Villarreal,1,1,1.72274,1.78456
+LaLiga,24/25,2025-01-25,Sevilla,Espanyol,1,1,1.15013,1.27943
+LaLiga,24/25,2025-01-25,Real Valladolid,Real Madrid,0,3,0.234653,2.45677
+LaLiga,24/25,2025-01-26,Rayo Vallecano,Girona,2,1,3.01055,1.56182
+LaLiga,24/25,2025-01-26,Real Sociedad,Getafe,0,3,1.26074,2.01027
+LaLiga,24/25,2025-01-26,Athletic Club,Leganes,0,0,2.27277,1.57401
+LaLiga,24/25,2025-01-26,Barcelona,Valencia,7,1,4.35875,1.30328
+LaLiga,24/25,2025-01-27,Alaves,Celta Vigo,1,1,0.891741,0.155093
+LaLiga,24/25,2025-01-31,Leganes,Rayo Vallecano,0,1,1.00009,2.39088
+LaLiga,24/25,2025-02-01,Getafe,Sevilla,0,0,0.922731,0.871043
+LaLiga,24/25,2025-02-01,Villarreal,Real Valladolid,5,1,3.89354,0.747261
+LaLiga,24/25,2025-02-01,Atletico Madrid,Mallorca,2,0,1.59869,0.421783
+LaLiga,24/25,2025-02-01,Espanyol,Real Madrid,1,0,0.52719,1.52796
+LaLiga,24/25,2025-02-02,Barcelona,Alaves,1,0,1.18526,0.126278
+LaLiga,24/25,2025-02-02,Valencia,Celta Vigo,2,1,1.93065,0.51501
+LaLiga,24/25,2025-02-02,Osasuna,Real Sociedad,2,1,1.11088,2.35115
+LaLiga,24/25,2025-02-02,Real Betis,Athletic Club,2,2,1.31717,1.75905
+LaLiga,24/25,2025-02-03,Girona,Las Palmas,2,1,2.19186,1.31791
+LaLiga,24/25,2025-02-07,Rayo Vallecano,Real Valladolid,1,0,2.87261,0.610157
+LaLiga,24/25,2025-02-08,Celta Vigo,Real Betis,3,2,1.75134,1.51159
+LaLiga,24/25,2025-02-08,Athletic Club,Girona,3,0,3.81937,0.0558089
+LaLiga,24/25,2025-02-08,Las Palmas,Villarreal,1,2,1.90619,1.26021
+LaLiga,24/25,2025-02-08,Real Madrid,Atletico Madrid,1,1,2.55575,1.62463
+LaLiga,24/25,2025-02-09,Alaves,Getafe,0,1,1.25855,0.825065
+LaLiga,24/25,2025-02-09,Valencia,Leganes,2,0,2.03187,0.417562
+LaLiga,24/25,2025-02-09,Real Sociedad,Espanyol,2,1,1.67839,0.872507
+LaLiga,24/25,2025-02-09,Sevilla,Barcelona,1,4,0.921429,1.93199
+LaLiga,24/25,2025-02-10,Mallorca,Osasuna,1,1,1.17321,1.81967
+LaLiga,24/25,2025-02-14,Girona,Getafe,1,2,1.287,0.95535
+LaLiga,24/25,2025-02-15,Leganes,Alaves,3,3,1.76328,1.4212
+LaLiga,24/25,2025-02-15,Osasuna,Real Madrid,1,1,1.64382,2.73344
+LaLiga,24/25,2025-02-15,Atletico Madrid,Celta Vigo,1,1,0.689105,1.45388
+LaLiga,24/25,2025-02-15,Villarreal,Valencia,1,1,1.04228,0.740954
+LaLiga,24/25,2025-02-16,Espanyol,Athletic Club,1,1,1.19577,0.896815
+LaLiga,24/25,2025-02-16,Real Valladolid,Sevilla,0,4,0.532481,1.4827
+LaLiga,24/25,2025-02-16,Mallorca,Las Palmas,3,1,2.33414,1.04401
+LaLiga,24/25,2025-02-16,Real Betis,Real Sociedad,3,0,2.49445,0.20529
+LaLiga,24/25,2025-02-17,Barcelona,Rayo Vallecano,1,0,2.82775,1.30941
+LaLiga,24/25,2025-02-21,Celta Vigo,Osasuna,1,0,2.31891,0.838476
+LaLiga,24/25,2025-02-22,Alaves,Espanyol,0,1,1.54627,0.495881
+LaLiga,24/25,2025-02-22,Rayo Vallecano,Villarreal,0,1,0.514336,0.79404
+LaLiga,24/25,2025-02-22,Valencia,Atletico Madrid,0,3,1.35435,2.31785
+LaLiga,24/25,2025-02-22,Las Palmas,Barcelona,0,2,0.431009,1.66486
+LaLiga,24/25,2025-02-23,Athletic Club,Real Valladolid,7,1,5.3162,0.598765
+LaLiga,24/25,2025-02-23,Real Madrid,Girona,2,0,2.36313,0.325619
+LaLiga,24/25,2025-02-23,Getafe,Real Betis,1,2,0.86267,2.34571
+LaLiga,24/25,2025-02-23,Real Sociedad,Leganes,3,0,1.0679,0.256673
+LaLiga,24/25,2025-02-24,Sevilla,Mallorca,1,1,1.5822,1.64957
+LaLiga,24/25,2025-02-28,Real Valladolid,Las Palmas,1,1,2.17386,0.163235
+LaLiga,24/25,2025-03-01,Girona,Celta Vigo,2,2,0.89503,1.64758
+LaLiga,24/25,2025-03-01,Rayo Vallecano,Sevilla,1,1,2.59009,0.807803
+LaLiga,24/25,2025-03-01,Real Betis,Real Madrid,2,1,2.23957,1.05072
+LaLiga,24/25,2025-03-01,Atletico Madrid,Athletic Club,1,0,2.01612,1.54329
+LaLiga,24/25,2025-03-02,Leganes,Getafe,1,0,0.554524,0.585024
+LaLiga,24/25,2025-03-02,Barcelona,Real Sociedad,4,0,3.63697,0.0
+LaLiga,24/25,2025-03-02,Mallorca,Alaves,1,1,1.83195,1.63763
+LaLiga,24/25,2025-03-02,Osasuna,Valencia,3,3,1.26777,1.54983
+LaLiga,24/25,2025-03-08,Celta Vigo,Leganes,2,1,1.07104,0.99815
+LaLiga,24/25,2025-03-08,Alaves,Villarreal,1,0,1.21479,2.63287
+LaLiga,24/25,2025-03-08,Valencia,Real Valladolid,2,1,2.37105,0.645621
+LaLiga,24/25,2025-03-09,Getafe,Atletico Madrid,2,1,1.39814,1.02142
+LaLiga,24/25,2025-03-09,Real Madrid,Rayo Vallecano,2,1,1.59439,1.21003
+LaLiga,24/25,2025-03-09,Athletic Club,Mallorca,1,1,0.938663,1.02509
+LaLiga,24/25,2025-03-09,Real Betis,Las Palmas,1,0,2.31412,0.426529
+LaLiga,24/25,2025-03-09,Real Sociedad,Sevilla,0,1,0.803868,1.01162
+LaLiga,24/25,2025-03-10,Espanyol,Girona,1,1,0.325296,1.58787
+LaLiga,24/25,2025-03-14,Las Palmas,Alaves,2,2,1.94387,1.49888
+LaLiga,24/25,2025-03-15,Real Valladolid,Celta Vigo,0,1,0.839415,1.81654
+LaLiga,24/25,2025-03-15,Mallorca,Espanyol,2,1,2.57036,0.184342
+LaLiga,24/25,2025-03-15,Villarreal,Real Madrid,1,2,2.00539,1.10001
+LaLiga,24/25,2025-03-15,Girona,Valencia,1,1,1.17978,1.21975
+LaLiga,24/25,2025-03-16,Leganes,Real Betis,2,3,1.57329,2.92809
+LaLiga,24/25,2025-03-16,Sevilla,Athletic Club,0,1,0.459323,1.64488
+LaLiga,24/25,2025-03-16,Rayo Vallecano,Real Sociedad,2,2,0.536859,0.905535
+LaLiga,24/25,2025-03-16,Osasuna,Getafe,1,2,2.08486,0.900928
+LaLiga,24/25,2025-03-16,Atletico Madrid,Barcelona,2,4,1.09435,2.16215
+LaLiga,24/25,2025-03-27,Barcelona,Osasuna,3,0,4.63707,0.53356
+LaLiga,24/25,2025-03-29,Real Sociedad,Real Valladolid,2,1,1.32811,1.29525
+LaLiga,24/25,2025-03-29,Espanyol,Atletico Madrid,1,1,0.985043,0.994468
+LaLiga,24/25,2025-03-29,Alaves,Rayo Vallecano,0,2,1.60064,0.681703
+LaLiga,24/25,2025-03-29,Real Madrid,Leganes,3,2,3.59257,2.38359
+LaLiga,24/25,2025-03-30,Getafe,Villarreal,1,2,0.940085,1.38471
+LaLiga,24/25,2025-03-30,Barcelona,Girona,4,1,2.75333,0.490847
+LaLiga,24/25,2025-03-30,Valencia,Mallorca,1,0,0.731544,0.657805
+LaLiga,24/25,2025-03-30,Athletic Club,Osasuna,0,0,0.759463,0.564979
+LaLiga,24/25,2025-03-30,Real Betis,Sevilla,2,1,0.894203,0.867589
+LaLiga,24/25,2025-03-31,Celta Vigo,Las Palmas,1,1,1.07663,0.52734
+LaLiga,24/25,2025-04-04,Rayo Vallecano,Espanyol,0,4,0.501253,3.48741
+LaLiga,24/25,2025-04-05,Girona,Alaves,0,1,1.73306,0.805674
+LaLiga,24/25,2025-04-05,Real Madrid,Valencia,1,2,3.36121,1.08997
+LaLiga,24/25,2025-04-05,Mallorca,Celta Vigo,1,2,0.670008,1.12056
+LaLiga,24/25,2025-04-05,Barcelona,Real Betis,1,1,1.46844,0.249939
+LaLiga,24/25,2025-04-06,Las Palmas,Real Sociedad,1,3,1.75387,2.81501
+LaLiga,24/25,2025-04-06,Sevilla,Atletico Madrid,1,2,0.818692,1.23653
+LaLiga,24/25,2025-04-06,Real Valladolid,Getafe,0,4,0.300994,2.80288
+LaLiga,24/25,2025-04-06,Villarreal,Athletic Club,0,0,1.59491,0.998653
+LaLiga,24/25,2025-04-07,Leganes,Osasuna,1,1,2.22334,2.07408
+LaLiga,24/25,2025-04-11,Valencia,Sevilla,1,0,1.42634,0.910522
+LaLiga,24/25,2025-04-12,Real Sociedad,Mallorca,0,2,0.616782,0.801126
+LaLiga,24/25,2025-04-12,Getafe,Las Palmas,1,3,1.61783,1.54225
+LaLiga,24/25,2025-04-12,Celta Vigo,Espanyol,0,2,0.824366,0.780846
+LaLiga,24/25,2025-04-12,Leganes,Barcelona,0,1,0.5988,1.10105
+LaLiga,24/25,2025-04-13,Osasuna,Girona,2,1,1.68846,0.57428
+LaLiga,24/25,2025-04-13,Alaves,Real Madrid,0,1,0.607781,1.26541
+LaLiga,24/25,2025-04-13,Real Betis,Villarreal,1,2,2.04046,1.32607
+LaLiga,24/25,2025-04-13,Athletic Club,Rayo Vallecano,3,1,1.97654,1.81883
+LaLiga,24/25,2025-04-14,Atletico Madrid,Real Valladolid,4,2,4.06291,1.38016
+LaLiga,24/25,2025-04-18,Espanyol,Getafe,1,0,0.367268,0.736613
+LaLiga,24/25,2025-04-19,Rayo Vallecano,Valencia,1,1,0.722317,2.06284
+LaLiga,24/25,2025-04-19,Barcelona,Celta Vigo,4,3,2.56587,2.50499
+LaLiga,24/25,2025-04-19,Mallorca,Leganes,0,0,1.06921,0.951824
+LaLiga,24/25,2025-04-19,Las Palmas,Atletico Madrid,1,0,0.768437,0.757145
+LaLiga,24/25,2025-04-20,Real Valladolid,Osasuna,2,3,1.45455,2.36202
+LaLiga,24/25,2025-04-20,Villarreal,Real Sociedad,2,2,2.14498,2.29777
+LaLiga,24/25,2025-04-20,Sevilla,Alaves,1,1,1.89613,1.30312
+LaLiga,24/25,2025-04-20,Real Madrid,Athletic Club,1,0,2.40667,0.132511
+LaLiga,24/25,2025-04-21,Girona,Real Betis,1,3,1.10326,2.28252
+LaLiga,24/25,2025-04-22,Valencia,Espanyol,1,1,1.07897,0.344156
+LaLiga,24/25,2025-04-22,Barcelona,Mallorca,1,0,3.43457,0.326579
+LaLiga,24/25,2025-04-23,Athletic Club,Las Palmas,1,0,2.63805,1.01774
+LaLiga,24/25,2025-04-23,Celta Vigo,Villarreal,3,0,3.19678,0.5946
+LaLiga,24/25,2025-04-23,Getafe,Real Madrid,0,1,2.53565,1.74803
+LaLiga,24/25,2025-04-23,Alaves,Real Sociedad,1,0,0.815479,0.472083
+LaLiga,24/25,2025-04-24,Osasuna,Sevilla,1,0,0.373711,0.934425
+LaLiga,24/25,2025-04-24,Leganes,Girona,1,1,0.330809,0.764098
+LaLiga,24/25,2025-04-24,Atletico Madrid,Rayo Vallecano,3,0,3.34529,1.13186
+LaLiga,24/25,2025-04-24,Real Betis,Real Valladolid,5,1,2.26702,0.839722
+LaLiga,24/25,2025-04-27,Villarreal,Espanyol,1,0,1.35413,1.53522
+LaLiga,24/25,2025-05-02,Rayo Vallecano,Getafe,1,0,1.2162,0.8041
+LaLiga,24/25,2025-05-03,Alaves,Atletico Madrid,0,0,0.908148,0.391409
+LaLiga,24/25,2025-05-03,Villarreal,Osasuna,4,2,2.30041,1.41412
+LaLiga,24/25,2025-05-03,Las Palmas,Valencia,2,3,1.80995,1.6731
+LaLiga,24/25,2025-05-03,Real Valladolid,Barcelona,1,2,0.745612,2.21168
+LaLiga,24/25,2025-05-04,Real Madrid,Celta Vigo,3,2,3.07408,2.13071
+LaLiga,24/25,2025-05-04,Sevilla,Leganes,2,2,2.33742,0.804853
+LaLiga,24/25,2025-05-04,Espanyol,Real Betis,1,2,0.873167,1.05631
+LaLiga,24/25,2025-05-04,Real Sociedad,Athletic Club,0,0,0.893155,0.232928
+LaLiga,24/25,2025-05-05,Girona,Mallorca,1,0,1.77813,0.488126
+LaLiga,24/25,2025-05-09,Las Palmas,Rayo Vallecano,0,1,0.721442,1.00781
+LaLiga,24/25,2025-05-10,Valencia,Getafe,3,0,2.97396,0.590071
+LaLiga,24/25,2025-05-10,Celta Vigo,Sevilla,3,2,0.959531,2.61391
+LaLiga,24/25,2025-05-10,Girona,Villarreal,0,1,0.280235,2.28245
+LaLiga,24/25,2025-05-10,Mallorca,Real Valladolid,2,1,1.75638,2.76393
+LaLiga,24/25,2025-05-10,Atletico Madrid,Real Sociedad,4,0,1.71528,0.298675
+LaLiga,24/25,2025-05-11,Leganes,Espanyol,3,2,2.05779,1.57739
+LaLiga,24/25,2025-05-11,Barcelona,Real Madrid,4,3,4.10632,2.5616
+LaLiga,24/25,2025-05-11,Athletic Club,Alaves,1,0,1.35049,0.642793
+LaLiga,24/25,2025-05-11,Real Betis,Osasuna,1,1,0.359348,2.2272
+LaLiga,24/25,2025-05-13,Real Valladolid,Girona,0,1,1.30694,1.56752
+LaLiga,24/25,2025-05-13,Real Sociedad,Celta Vigo,0,1,3.31324,1.29945
+LaLiga,24/25,2025-05-13,Sevilla,Las Palmas,1,0,0.93125,0.399067
+LaLiga,24/25,2025-05-14,Alaves,Valencia,1,0,2.06262,0.584778
+LaLiga,24/25,2025-05-14,Villarreal,Leganes,3,0,2.28885,1.19032
+LaLiga,24/25,2025-05-14,Real Madrid,Mallorca,2,1,3.46174,0.475193
+LaLiga,24/25,2025-05-15,Osasuna,Atletico Madrid,2,0,1.07473,1.34093
+LaLiga,24/25,2025-05-15,Rayo Vallecano,Real Betis,2,2,1.30199,1.17134
+LaLiga,24/25,2025-05-15,Espanyol,Barcelona,0,2,1.51531,0.735877
+LaLiga,24/25,2025-05-15,Getafe,Athletic Club,0,2,0.73382,1.33336
+LaLiga,24/25,2025-05-18,Atletico Madrid,Real Betis,4,1,4.94276,0.821908
+LaLiga,24/25,2025-05-18,Barcelona,Villarreal,2,3,1.569,1.96183
+LaLiga,24/25,2025-05-18,Celta Vigo,Rayo Vallecano,1,2,2.4242,0.906857
+LaLiga,24/25,2025-05-18,Valencia,Athletic Club,0,1,0.388682,1.16214
+LaLiga,24/25,2025-05-18,Mallorca,Getafe,1,2,0.809089,1.55977
+LaLiga,24/25,2025-05-18,Real Sociedad,Girona,3,2,1.87253,1.64512
+LaLiga,24/25,2025-05-18,Sevilla,Real Madrid,0,2,0.484891,1.95992
+LaLiga,24/25,2025-05-18,Real Valladolid,Alaves,0,1,0.890453,1.22692
+LaLiga,24/25,2025-05-18,Las Palmas,Leganes,0,1,0.513718,1.06274
+LaLiga,24/25,2025-05-18,Osasuna,Espanyol,2,0,1.92502,0.572332
+LaLiga,24/25,2025-05-23,Real Betis,Valencia,1,1,1.15286,0.647724
+LaLiga,24/25,2025-05-24,Real Madrid,Real Sociedad,2,0,2.61915,1.18496
+LaLiga,24/25,2025-05-24,Espanyol,Las Palmas,2,0,1.72167,0.735505
+LaLiga,24/25,2025-05-24,Leganes,Real Valladolid,3,0,1.74736,0.479375
+LaLiga,24/25,2025-05-24,Alaves,Osasuna,1,1,1.57466,1.88098
+LaLiga,24/25,2025-05-24,Getafe,Celta Vigo,1,2,0.35897,1.30818
+LaLiga,24/25,2025-05-24,Rayo Vallecano,Mallorca,0,0,2.11982,0.747939
+LaLiga,24/25,2025-05-25,Girona,Atletico Madrid,0,4,0.0503369,3.10637
+LaLiga,24/25,2025-05-25,Villarreal,Sevilla,4,2,1.28805,1.64829
+LaLiga,24/25,2025-05-25,Athletic Club,Barcelona,0,3,0.750806,3.36402
+LaLiga,25/26,2025-08-15,Girona,Rayo Vallecano,1,3,0.795304,3.25355
+LaLiga,25/26,2025-08-15,Villarreal,Real Oviedo,2,0,2.60739,0.85578
+LaLiga,25/26,2025-08-16,Mallorca,Barcelona,0,3,0.529217,2.0243
+LaLiga,25/26,2025-08-16,Alaves,Levante,2,1,1.72315,0.74203
+LaLiga,25/26,2025-08-16,Valencia,Real Sociedad,1,1,1.58599,1.04897
+LaLiga,25/26,2025-08-17,Celta Vigo,Getafe,0,2,0.744247,1.50131
+LaLiga,25/26,2025-08-17,Athletic Club,Sevilla,3,2,2.67586,0.901645
+LaLiga,25/26,2025-08-17,Espanyol,Atletico Madrid,2,1,1.41508,1.29319
+LaLiga,25/26,2025-08-18,Elche,Real Betis,1,1,0.981494,1.59562
+LaLiga,25/26,2025-08-19,Real Madrid,Osasuna,1,0,1.4294,0.201044
+LaLiga,25/26,2025-08-22,Real Betis,Alaves,1,0,2.13985,1.43838
+LaLiga,25/26,2025-08-23,Mallorca,Celta Vigo,1,1,0.664974,0.917413
+LaLiga,25/26,2025-08-23,Atletico Madrid,Elche,1,1,1.68159,0.313268
+LaLiga,25/26,2025-08-23,Levante,Barcelona,2,3,2.68812,2.48128
+LaLiga,25/26,2025-08-24,Osasuna,Valencia,1,0,0.946758,0.589594
+LaLiga,25/26,2025-08-24,Villarreal,Girona,5,0,2.97707,0.140267
+LaLiga,25/26,2025-08-24,Real Sociedad,Espanyol,2,2,1.43366,1.87234
+LaLiga,25/26,2025-08-24,Real Oviedo,Real Madrid,0,3,0.33749,1.82072
+LaLiga,25/26,2025-08-25,Athletic Club,Rayo Vallecano,1,0,1.68759,0.493587
+LaLiga,25/26,2025-08-25,Sevilla,Getafe,1,2,0.833075,1.32944
+LaLiga,25/26,2025-08-27,Celta Vigo,Real Betis,1,1,0.905201,0.714458
+LaLiga,25/26,2025-08-29,Elche,Levante,2,0,1.44309,0.969663
+LaLiga,25/26,2025-08-29,Valencia,Getafe,3,0,1.54336,0.757418
+LaLiga,25/26,2025-08-30,Alaves,Atletico Madrid,1,1,0.855094,0.960547
+LaLiga,25/26,2025-08-30,Real Oviedo,Real Sociedad,1,0,0.45706,0.92221
+LaLiga,25/26,2025-08-30,Girona,Sevilla,0,2,2.00908,1.62032
+LaLiga,25/26,2025-08-30,Real Madrid,Mallorca,2,1,1.84116,0.549872
+LaLiga,25/26,2025-08-31,Celta Vigo,Villarreal,1,1,0.876041,0.96978
+LaLiga,25/26,2025-08-31,Real Betis,Athletic Club,1,2,0.716186,1.11141
+LaLiga,25/26,2025-08-31,Espanyol,Osasuna,1,0,1.36886,1.38167
+LaLiga,25/26,2025-08-31,Rayo Vallecano,Barcelona,1,1,1.87124,2.35774
+LaLiga,25/26,2025-09-12,Sevilla,Elche,2,2,0.346397,0.781151
+LaLiga,25/26,2025-09-13,Getafe,Real Oviedo,2,0,0.954087,0.369812
+LaLiga,25/26,2025-09-13,Real Sociedad,Real Madrid,1,2,3.14772,2.54171
+LaLiga,25/26,2025-09-13,Athletic Club,Alaves,0,1,0.866662,0.090756
+LaLiga,25/26,2025-09-13,Atletico Madrid,Villarreal,2,0,1.5106,0.668177
+LaLiga,25/26,2025-09-14,Celta Vigo,Girona,1,1,1.80278,1.41213
+LaLiga,25/26,2025-09-14,Levante,Real Betis,2,2,1.02425,2.19546
+LaLiga,25/26,2025-09-14,Osasuna,Rayo Vallecano,2,0,1.4012,0.979149
+LaLiga,25/26,2025-09-14,Barcelona,Valencia,6,0,3.46022,0.12495
+LaLiga,25/26,2025-09-15,Espanyol,Mallorca,3,2,2.67405,2.03185
+LaLiga,25/26,2025-09-19,Real Betis,Real Sociedad,3,1,2.53579,0.606673
+LaLiga,25/26,2025-09-20,Girona,Levante,0,4,0.423855,4.50183
+LaLiga,25/26,2025-09-20,Real Madrid,Espanyol,2,0,2.06136,0.969443
+LaLiga,25/26,2025-09-20,Villarreal,Osasuna,2,1,3.56395,1.95599
+LaLiga,25/26,2025-09-20,Alaves,Sevilla,1,2,0.910257,0.891992
+LaLiga,25/26,2025-09-20,Valencia,Athletic Club,2,0,2.01007,0.499198
+LaLiga,25/26,2025-09-21,Rayo Vallecano,Celta Vigo,1,1,1.3145,1.28175
+LaLiga,25/26,2025-09-21,Mallorca,Atletico Madrid,1,1,0.530939,2.08772
+LaLiga,25/26,2025-09-21,Elche,Real Oviedo,1,0,1.57497,1.10565
+LaLiga,25/26,2025-09-21,Barcelona,Getafe,3,0,2.96429,0.215949
+LaLiga,25/26,2025-09-23,Espanyol,Valencia,2,2,3.31313,1.00785
+LaLiga,25/26,2025-09-23,Athletic Club,Girona,1,1,2.02629,0.856618
+LaLiga,25/26,2025-09-23,Levante,Real Madrid,1,4,1.70121,4.06315
+LaLiga,25/26,2025-09-23,Sevilla,Villarreal,1,2,0.83617,2.40523
+LaLiga,25/26,2025-09-24,Getafe,Alaves,1,1,0.576203,1.21176
+LaLiga,25/26,2025-09-24,Real Sociedad,Mallorca,1,0,2.82857,0.641137
+LaLiga,25/26,2025-09-24,Atletico Madrid,Rayo Vallecano,3,2,4.95017,1.61988
+LaLiga,25/26,2025-09-25,Osasuna,Elche,1,1,1.17524,1.05089
+LaLiga,25/26,2025-09-25,Real Oviedo,Barcelona,1,3,1.45014,2.07001
+LaLiga,25/26,2025-09-26,Girona,Espanyol,0,0,1.07661,0.949116
+LaLiga,25/26,2025-09-27,Getafe,Levante,1,1,0.830967,1.27833
+LaLiga,25/26,2025-09-27,Atletico Madrid,Real Madrid,5,2,2.79075,1.02797
+LaLiga,25/26,2025-09-27,Mallorca,Alaves,1,0,1.04267,0.566415
+LaLiga,25/26,2025-09-27,Villarreal,Athletic Club,1,0,1.86396,1.56287
+LaLiga,25/26,2025-09-28,Rayo Vallecano,Sevilla,0,1,1.89093,0.579597
+LaLiga,25/26,2025-09-28,Elche,Celta Vigo,2,1,4.03596,0.821768
+LaLiga,25/26,2025-09-28,Barcelona,Real Sociedad,2,1,3.00954,0.957079
+LaLiga,25/26,2025-09-28,Real Betis,Osasuna,2,0,1.18955,0.578485
+LaLiga,25/26,2025-09-29,Valencia,Real Oviedo,1,2,1.72261,0.997143
+LaLiga,25/26,2025-10-03,Osasuna,Getafe,2,1,0.692026,0.856515
+LaLiga,25/26,2025-10-04,Real Oviedo,Levante,0,2,1.08551,1.62121
+LaLiga,25/26,2025-10-04,Girona,Valencia,2,1,1.16415,2.22808
+LaLiga,25/26,2025-10-04,Athletic Club,Mallorca,2,1,1.73351,0.213773
+LaLiga,25/26,2025-10-04,Real Madrid,Villarreal,3,1,4.32336,0.956644
+LaLiga,25/26,2025-10-05,Alaves,Elche,3,1,2.85063,0.661537
+LaLiga,25/26,2025-10-05,Sevilla,Barcelona,4,1,2.89414,2.4823
+LaLiga,25/26,2025-10-05,Espanyol,Real Betis,1,2,2.0699,1.43721
+LaLiga,25/26,2025-10-05,Real Sociedad,Rayo Vallecano,0,1,0.768998,0.684504
+LaLiga,25/26,2025-10-05,Celta Vigo,Atletico Madrid,1,1,2.27285,0.710823
+LaLiga,25/26,2025-10-17,Real Oviedo,Espanyol,0,2,1.21155,4.46256
+LaLiga,25/26,2025-10-18,Sevilla,Mallorca,1,3,1.25884,1.95555
+LaLiga,25/26,2025-10-18,Barcelona,Girona,2,1,2.41958,1.69375
+LaLiga,25/26,2025-10-18,Villarreal,Real Betis,2,2,0.980598,0.895532
+LaLiga,25/26,2025-10-18,Atletico Madrid,Osasuna,1,0,2.24415,0.981492
+LaLiga,25/26,2025-10-19,Elche,Athletic Club,0,0,0.823916,0.240214
+LaLiga,25/26,2025-10-19,Celta Vigo,Real Sociedad,1,1,0.717367,2.13562
+LaLiga,25/26,2025-10-19,Levante,Rayo Vallecano,0,3,0.940509,2.53118
+LaLiga,25/26,2025-10-19,Getafe,Real Madrid,0,1,0.530119,2.14595
+LaLiga,25/26,2025-10-20,Alaves,Valencia,0,0,1.05624,0.318076
+LaLiga,25/26,2025-10-24,Real Sociedad,Sevilla,2,1,1.64382,0.247146
+LaLiga,25/26,2025-10-25,Girona,Real Oviedo,3,3,2.24132,2.22406
+LaLiga,25/26,2025-10-25,Espanyol,Elche,1,0,1.70342,1.11414
+LaLiga,25/26,2025-10-25,Athletic Club,Getafe,0,1,0.358524,1.00378
+LaLiga,25/26,2025-10-25,Valencia,Villarreal,0,2,0.641435,2.62387
+LaLiga,25/26,2025-10-26,Mallorca,Levante,1,1,1.86979,2.3579
+LaLiga,25/26,2025-10-26,Real Madrid,Barcelona,2,1,3.41322,1.12434
+LaLiga,25/26,2025-10-26,Osasuna,Celta Vigo,2,3,2.318,1.54054
+LaLiga,25/26,2025-10-26,Rayo Vallecano,Alaves,1,0,1.54971,1.41466
+LaLiga,25/26,2025-10-27,Real Betis,Atletico Madrid,0,2,1.33792,0.876554
+LaLiga,25/26,2025-10-31,Getafe,Girona,2,1,1.40213,1.54366
+LaLiga,25/26,2025-11-01,Villarreal,Rayo Vallecano,4,0,2.7136,1.08632
+LaLiga,25/26,2025-11-01,Atletico Madrid,Sevilla,3,0,2.98632,0.376887
+LaLiga,25/26,2025-11-01,Real Sociedad,Athletic Club,3,2,1.8412,1.13112
+LaLiga,25/26,2025-11-01,Real Madrid,Valencia,4,0,2.89965,0.292177
+LaLiga,25/26,2025-11-02,Levante,Celta Vigo,1,2,1.23651,1.92474
+LaLiga,25/26,2025-11-02,Alaves,Espanyol,2,1,2.18038,1.04283
+LaLiga,25/26,2025-11-02,Barcelona,Elche,3,1,2.8073,0.549079
+LaLiga,25/26,2025-11-02,Real Betis,Mallorca,3,0,2.82134,0.749852
+LaLiga,25/26,2025-11-03,Real Oviedo,Osasuna,0,0,0.717473,0.626317
+LaLiga,25/26,2025-11-07,Elche,Real Sociedad,1,1,0.808307,1.47221
+LaLiga,25/26,2025-11-08,Girona,Alaves,1,0,1.26365,2.00772
+LaLiga,25/26,2025-11-08,Sevilla,Osasuna,1,0,1.22271,0.967352
+LaLiga,25/26,2025-11-08,Atletico Madrid,Levante,3,1,3.03599,1.29112
+LaLiga,25/26,2025-11-08,Espanyol,Villarreal,0,2,0.476157,1.47118
+LaLiga,25/26,2025-11-09,Athletic Club,Real Oviedo,1,0,2.65219,0.182696
+LaLiga,25/26,2025-11-09,Rayo Vallecano,Real Madrid,0,0,1.60641,0.841463
+LaLiga,25/26,2025-11-09,Valencia,Real Betis,1,1,1.95148,1.58932
+LaLiga,25/26,2025-11-09,Mallorca,Getafe,1,0,1.30353,0.539674
+LaLiga,25/26,2025-11-09,Celta Vigo,Barcelona,2,4,0.512253,3.42936
+LaLiga,25/26,2025-11-21,Valencia,Levante,1,0,1.65038,0.67426
+LaLiga,25/26,2025-11-22,Alaves,Celta Vigo,0,1,0.3056,1.32351
+LaLiga,25/26,2025-11-22,Barcelona,Athletic Club,4,0,2.32922,1.04615
+LaLiga,25/26,2025-11-22,Osasuna,Real Sociedad,1,3,1.27964,1.76546
+LaLiga,25/26,2025-11-22,Villarreal,Mallorca,2,1,2.6371,1.38464
+LaLiga,25/26,2025-11-23,Real Oviedo,Rayo Vallecano,0,0,0.499406,0.922998
+LaLiga,25/26,2025-11-23,Real Betis,Girona,1,1,1.5784,1.48903
+LaLiga,25/26,2025-11-23,Getafe,Atletico Madrid,0,1,0.578828,1.47677
+LaLiga,25/26,2025-11-23,Elche,Real Madrid,2,2,1.59518,3.88258
+LaLiga,25/26,2025-11-24,Espanyol,Sevilla,2,1,1.16625,1.80002
+LaLiga,25/26,2025-11-28,Getafe,Elche,1,0,1.34046,0.448894
+LaLiga,25/26,2025-11-29,Mallorca,Osasuna,2,2,1.10581,1.11108
+LaLiga,25/26,2025-11-29,Barcelona,Alaves,3,1,2.51096,2.09256
+LaLiga,25/26,2025-11-29,Levante,Athletic Club,0,2,1.20253,2.80864
+LaLiga,25/26,2025-11-29,Atletico Madrid,Real Oviedo,2,0,2.40693,0.921985
+LaLiga,25/26,2025-11-30,Real Sociedad,Villarreal,2,3,1.3715,1.63038
+LaLiga,25/26,2025-11-30,Sevilla,Real Betis,0,2,0.735196,1.17861
+LaLiga,25/26,2025-11-30,Celta Vigo,Espanyol,0,1,0.635572,0.599243
+LaLiga,25/26,2025-11-30,Girona,Real Madrid,1,1,1.05171,2.21359
+LaLiga,25/26,2025-12-01,Rayo Vallecano,Valencia,1,1,2.13298,0.897663
+LaLiga,25/26,2025-12-02,Barcelona,Atletico Madrid,3,1,3.46121,1.35018
+LaLiga,25/26,2025-12-03,Athletic Club,Real Madrid,0,3,0.917315,2.36743
+LaLiga,25/26,2025-12-05,Real Oviedo,Mallorca,0,0,1.60009,0.617185
+LaLiga,25/26,2025-12-06,Villarreal,Getafe,2,0,0.816941,0.282254
+LaLiga,25/26,2025-12-06,Alaves,Real Sociedad,1,0,1.88765,1.09935
+LaLiga,25/26,2025-12-06,Real Betis,Barcelona,3,5,2.74214,3.30288
+LaLiga,25/26,2025-12-06,Athletic Club,Atletico Madrid,1,0,1.18636,0.771885
+LaLiga,25/26,2025-12-07,Elche,Girona,3,0,1.59513,0.781043
+LaLiga,25/26,2025-12-07,Valencia,Sevilla,1,1,1.23901,0.635478
+LaLiga,25/26,2025-12-07,Espanyol,Rayo Vallecano,1,0,1.57985,0.285545
+LaLiga,25/26,2025-12-07,Real Madrid,Celta Vigo,0,2,2.41681,1.60908
+LaLiga,25/26,2025-12-08,Osasuna,Levante,2,0,1.74988,0.544977
+LaLiga,25/26,2025-12-12,Real Sociedad,Girona,1,2,1.02349,1.16894
+LaLiga,25/26,2025-12-13,Atletico Madrid,Valencia,2,1,2.07076,1.26068
+LaLiga,25/26,2025-12-13,Mallorca,Elche,3,1,2.581,0.311674
+LaLiga,25/26,2025-12-13,Barcelona,Osasuna,2,0,2.14468,0.228217
+LaLiga,25/26,2025-12-13,Getafe,Espanyol,0,1,0.305925,0.75472
+LaLiga,25/26,2025-12-14,Sevilla,Real Oviedo,4,0,2.31899,0.416975
+LaLiga,25/26,2025-12-14,Celta Vigo,Athletic Club,2,0,1.97074,1.66561
+LaLiga,25/26,2025-12-14,Alaves,Real Madrid,1,2,1.313,1.90656
+LaLiga,25/26,2025-12-15,Rayo Vallecano,Real Betis,0,0,2.1848,0.788766
+LaLiga,25/26,2025-12-19,Valencia,Mallorca,1,1,2.16012,0.199412
+LaLiga,25/26,2025-12-20,Real Oviedo,Celta Vigo,0,0,0.517531,0.600009
+LaLiga,25/26,2025-12-20,Levante,Real Sociedad,1,1,1.22005,1.62986
+LaLiga,25/26,2025-12-20,Osasuna,Alaves,3,0,2.39145,0.718671
+LaLiga,25/26,2025-12-20,Real Madrid,Sevilla,2,0,4.00139,1.51418
+LaLiga,25/26,2025-12-21,Girona,Atletico Madrid,0,3,1.11565,1.26201
+LaLiga,25/26,2025-12-21,Villarreal,Barcelona,0,2,2.16466,3.27381
+LaLiga,25/26,2025-12-21,Elche,Rayo Vallecano,4,0,3.66996,1.14923
+LaLiga,25/26,2025-12-21,Real Betis,Getafe,4,0,3.46022,1.24726
+LaLiga,25/26,2025-12-22,Athletic Club,Espanyol,1,2,1.72282,0.908988
+LaLiga,25/26,2026-01-02,Rayo Vallecano,Getafe,1,1,0.662324,0.663898
+LaLiga,25/26,2026-01-03,Celta Vigo,Valencia,4,1,2.59029,1.79296
+LaLiga,25/26,2026-01-03,Osasuna,Athletic Club,1,1,0.868051,1.554
+LaLiga,25/26,2026-01-03,Elche,Villarreal,1,3,1.52119,2.635
+LaLiga,25/26,2026-01-03,Espanyol,Barcelona,0,2,1.79661,2.94252
+LaLiga,25/26,2026-01-04,Sevilla,Levante,0,3,1.66562,1.65102
+LaLiga,25/26,2026-01-04,Real Madrid,Real Betis,5,1,3.0073,0.974623
+LaLiga,25/26,2026-01-04,Alaves,Real Oviedo,1,1,1.56756,3.21906
+LaLiga,25/26,2026-01-04,Mallorca,Girona,1,2,1.48338,1.45714
+LaLiga,25/26,2026-01-04,Real Sociedad,Atletico Madrid,1,1,1.70649,1.37325
+LaLiga,25/26,2026-01-09,Getafe,Real Sociedad,1,2,0.240168,1.25801
+LaLiga,25/26,2026-01-10,Real Oviedo,Real Betis,1,1,1.01026,2.70809
+LaLiga,25/26,2026-01-10,Villarreal,Alaves,3,1,1.38322,0.844572
+LaLiga,25/26,2026-01-10,Girona,Osasuna,1,0,0.984024,1.22674
+LaLiga,25/26,2026-01-10,Valencia,Elche,1,1,2.04147,0.244413
+LaLiga,25/26,2026-01-11,Rayo Vallecano,Mallorca,2,1,2.05105,1.05743
+LaLiga,25/26,2026-01-11,Levante,Espanyol,1,1,1.18232,1.58922
+LaLiga,25/26,2026-01-12,Sevilla,Celta Vigo,0,1,0.262521,2.07629
+LaLiga,25/26,2026-01-16,Espanyol,Girona,0,2,1.26738,1.82377
+LaLiga,25/26,2026-01-17,Real Madrid,Levante,2,0,2.54865,0.787501
+LaLiga,25/26,2026-01-17,Mallorca,Athletic Club,3,2,3.11432,2.28242
+LaLiga,25/26,2026-01-17,Osasuna,Real Oviedo,3,2,2.03551,1.36173
+LaLiga,25/26,2026-01-17,Real Betis,Villarreal,2,0,1.34951,1.17907
+LaLiga,25/26,2026-01-18,Getafe,Valencia,0,1,0.584591,0.746856
+LaLiga,25/26,2026-01-18,Atletico Madrid,Alaves,1,0,1.7743,1.21004
+LaLiga,25/26,2026-01-18,Celta Vigo,Rayo Vallecano,3,0,1.90274,1.31932
+LaLiga,25/26,2026-01-18,Real Sociedad,Barcelona,2,1,1.55875,3.92031
+LaLiga,25/26,2026-01-19,Elche,Sevilla,2,2,1.48075,2.4961
+LaLiga,25/26,2026-01-23,Levante,Elche,3,2,3.24455,0.632971
+LaLiga,25/26,2026-01-24,Rayo Vallecano,Osasuna,1,3,0.669564,1.36861
+LaLiga,25/26,2026-01-24,Valencia,Espanyol,3,2,2.76956,1.75941
+LaLiga,25/26,2026-01-24,Sevilla,Athletic Club,2,1,1.43055,1.91259
+LaLiga,25/26,2026-01-24,Villarreal,Real Madrid,0,2,0.952831,1.62206
+LaLiga,25/26,2026-01-25,Atletico Madrid,Mallorca,3,0,1.42501,0.367893
+LaLiga,25/26,2026-01-25,Barcelona,Real Oviedo,3,0,2.59917,0.486404
+LaLiga,25/26,2026-01-25,Real Sociedad,Celta Vigo,3,1,2.15496,1.63115
+LaLiga,25/26,2026-01-25,Alaves,Real Betis,2,1,1.67102,1.78662
+LaLiga,25/26,2026-01-26,Girona,Getafe,1,1,1.01571,1.1089
+LaLiga,25/26,2026-01-30,Espanyol,Alaves,1,2,1.20096,1.32248
+LaLiga,25/26,2026-01-31,Real Oviedo,Girona,1,0,1.26601,0.664225
+LaLiga,25/26,2026-01-31,Osasuna,Villarreal,2,2,2.13467,0.911128
+LaLiga,25/26,2026-01-31,Levante,Atletico Madrid,0,0,0.41109,0.615283
+LaLiga,25/26,2026-01-31,Elche,Barcelona,1,3,0.839,7.11049
+LaLiga,25/26,2026-02-01,Real Madrid,Rayo Vallecano,2,1,2.30208,1.06935
+LaLiga,25/26,2026-02-01,Real Betis,Valencia,2,1,2.16883,1.88674
+LaLiga,25/26,2026-02-01,Getafe,Celta Vigo,0,0,0.499866,0.256881
+LaLiga,25/26,2026-02-01,Athletic Club,Real Sociedad,1,1,0.893754,1.58578
+LaLiga,25/26,2026-02-02,Mallorca,Sevilla,4,1,3.04346,1.24318
+LaLiga,25/26,2026-02-06,Celta Vigo,Osasuna,1,2,2.0351,1.00253
+LaLiga,25/26,2026-02-07,Barcelona,Mallorca,3,0,2.48168,1.01087
+LaLiga,25/26,2026-02-07,Real Sociedad,Elche,3,1,1.7719,1.08664
+LaLiga,25/26,2026-02-08,Alaves,Getafe,0,2,3.01162,1.7859
+LaLiga,25/26,2026-02-08,Athletic Club,Levante,4,2,2.77377,0.615311
+LaLiga,25/26,2026-02-08,Sevilla,Girona,1,1,0.958247,2.60199
+LaLiga,25/26,2026-02-08,Atletico Madrid,Real Betis,0,1,0.625525,0.839838
+LaLiga,25/26,2026-02-08,Valencia,Real Madrid,0,2,0.571838,1.04576
+LaLiga,25/26,2026-02-09,Villarreal,Espanyol,4,1,1.53925,0.744747
+LaLiga,25/26,2026-02-13,Elche,Osasuna,0,0,2.33332,0.81264
+LaLiga,25/26,2026-02-14,Espanyol,Celta Vigo,2,2,1.16112,2.81494
+LaLiga,25/26,2026-02-14,Getafe,Villarreal,2,1,1.61761,0.969388
+LaLiga,25/26,2026-02-14,Sevilla,Alaves,1,1,0.354256,1.38983
+LaLiga,25/26,2026-02-14,Real Madrid,Real Sociedad,4,1,3.05918,1.66018
+LaLiga,25/26,2026-02-15,Real Oviedo,Athletic Club,1,2,0.861013,1.20566
+LaLiga,25/26,2026-02-15,Rayo Vallecano,Atletico Madrid,3,0,2.75329,0.752854
+LaLiga,25/26,2026-02-15,Levante,Valencia,0,2,1.45737,0.743814
+LaLiga,25/26,2026-02-15,Mallorca,Real Betis,1,2,0.731317,2.04841
+LaLiga,25/26,2026-02-16,Girona,Barcelona,2,1,2.8897,2.69655
+LaLiga,25/26,2026-02-18,Levante,Villarreal,0,1,0.774339,2.40024
+LaLiga,25/26,2026-02-20,Athletic Club,Elche,2,1,3.38352,0.783583
+LaLiga,25/26,2026-02-21,Real Sociedad,Real Oviedo,3,3,2.77486,1.75088
+LaLiga,25/26,2026-02-21,Real Betis,Rayo Vallecano,1,1,2.13548,1.30345
+LaLiga,25/26,2026-02-21,Osasuna,Real Madrid,2,1,2.31248,2.02307
+LaLiga,25/26,2026-02-21,Atletico Madrid,Espanyol,4,2,3.28587,1.04114
+LaLiga,25/26,2026-02-22,Getafe,Sevilla,0,1,0.250539,0.283172
+LaLiga,25/26,2026-02-22,Barcelona,Levante,3,0,4.24402,0.602552
+LaLiga,25/26,2026-02-22,Celta Vigo,Mallorca,2,0,2.93904,0.0207331
+LaLiga,25/26,2026-02-22,Villarreal,Valencia,2,1,2.38144,1.91256
+LaLiga,25/26,2026-02-23,Alaves,Girona,2,2,2.1366,2.05717

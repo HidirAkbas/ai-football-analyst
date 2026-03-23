@@ -1,0 +1,850 @@
+Date,League,Season,HomeTeam,AwayTeam,prediction,p_home,p_draw,p_away,expected_home_goals,expected_away_goals,expected_total_goals,elo_diff,home_last5_points,away_last5_points,venue_ppg_diff,ai_analysis
+2026-03-03,EPL,25/26,Bournemouth,Brentford,D,0.3752501051201361,0.4005560731352993,0.22419382174456462,1.4079753559011066,1.9280429715212324,3.336018327422339,-7.980117058460337,8.0,7.0,0.5,"Model leans Draw (H:0.38, D:0.40, A:0.22) with low confidence. Projected goals: Home 1.41 vs Away 1.93 (Total 3.34).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Away side carries genuine attacking threat.
+• Draw probability is material; game may stay level for long spells."
+2026-03-03,EPL,25/26,Everton,Burnley,H,0.5453167649434422,0.27849614791104105,0.17618708714551645,1.3128418859077884,0.8205128205128205,2.133354706420609,78.89491043951125,9.0,2.0,0.375,"Model leans Home (H:0.55, D:0.28, A:0.18) with medium confidence. Projected goals: Home 1.31 vs Away 0.82 (Total 2.13)."
+2026-03-03,EPL,25/26,Leeds,Sunderland,A,0.3084323959058245,0.24513870048835482,0.44642890360582094,0.7877051315446731,1.6308539944903584,2.4185591260350314,-16.08575481497178,6.0,8.0,0.25,"Model leans Away (H:0.31, D:0.25, A:0.45) with low confidence. Projected goals: Home 0.79 vs Away 1.63 (Total 2.42).
+• Away side carries genuine attacking threat."
+2026-03-03,EPL,25/26,Wolverhampton Wanderers,Liverpool,D,0.26781239476471763,0.3804603164269942,0.35172728880828846,0.05,0.05,0.1,-27.386889621489217,0.0,8.0,-1.375,"Model leans Draw (H:0.27, D:0.38, A:0.35) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-03,EPL,25/26,Aston Villa,Chelsea,A,0.3498422867405258,0.22169551214126063,0.4284622011182138,1.062666990527083,1.6435399321615785,2.7062069226886614,26.698223976982717,6.0,11.0,0.875,"Model leans Away (H:0.35, D:0.22, A:0.43) with low confidence. Projected goals: Home 1.06 vs Away 1.64 (Total 2.71).
+• Away side carries genuine attacking threat."
+2026-04-03,EPL,25/26,Brighton & Hove Albion,Arsenal,D,0.23491357347502478,0.40349648008133954,0.3615899464436356,0.05,0.05,0.1,-103.51951684943265,0.0,10.0,-1.0,"Model leans Draw (H:0.23, D:0.40, A:0.36) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-03,EPL,25/26,Fulham,West Ham United,H,0.6419227385496377,0.21080226362394128,0.14727499782642134,0.05,0.05,0.1,-8.601868815376974,5.0,0.0,0.625,"Model leans Home (H:0.64, D:0.21, A:0.15) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-04-03,EPL,25/26,Manchester City,Nottingham Forest,H,0.6832885161139794,0.22968784144725,0.08702364243877062,0.05,0.05,0.1,0.0,0.0,0.0,-1.0,"Model leans Home (H:0.68, D:0.23, A:0.09) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-04-03,EPL,25/26,Newcastle United,Manchester United,H,0.6832885161139794,0.22968784144725,0.08702364243877062,0.05,0.05,0.1,0.0,0.0,0.0,-1.0,"Model leans Home (H:0.68, D:0.23, A:0.09) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-03,EPL,25/26,Tottenham,Crystal Palace,D,0.37572704069983853,0.39632763479356103,0.22794532450660052,1.1622540684964782,1.156336725254394,2.318590793750872,-11.955427072726707,4.0,2.0,-0.25,"Model leans Draw (H:0.38, D:0.40, A:0.23) with low confidence. Projected goals: Home 1.16 vs Away 1.16 (Total 2.32).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-03-14,EPL,25/26,Arsenal,Everton,H,0.7006377963493237,0.20769511651277434,0.09166708713790178,1.2836676217765044,0.634032634032634,1.9177002558091383,106.33493771388657,10.0,9.0,1.625,"Model leans Home (H:0.70, D:0.21, A:0.09) with high confidence. Projected goals: Home 1.28 vs Away 0.63 (Total 1.92).
+• Low-scoring profile: Under 2.5 goals lean."
+2026-03-14,EPL,25/26,Burnley,Bournemouth,A,0.11098184399169887,0.13566513963144564,0.7533530163768556,1.1441385324529711,2.5825214483059473,3.7266599807589182,-102.8608297717908,2.0,8.0,-0.375,"Model leans Away (H:0.11, D:0.14, A:0.75) with high confidence. Projected goals: Home 1.14 vs Away 2.58 (Total 3.73).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Away side carries genuine attacking threat."
+2026-03-14,EPL,25/26,Chelsea,Newcastle United,H,0.6649635038580619,0.2164861186229161,0.11855037751902231,0.05,0.05,0.1,39.95543195792061,10.0,0.0,0.75,"Model leans Home (H:0.66, D:0.22, A:0.12) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-14,EPL,25/26,Sunderland,Brighton & Hove Albion,H,0.6955866251493406,0.16473667721360805,0.1396766976370512,0.05,0.05,0.1,2.531637792708807,8.0,0.0,1.0,"Model leans Home (H:0.70, D:0.16, A:0.14) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-14,EPL,25/26,West Ham United,Manchester City,H,0.6826520390414674,0.23120908330180778,0.08613887765672489,0.05,0.05,0.1,0.0,0.0,0.0,-1.0,"Model leans Home (H:0.68, D:0.23, A:0.09) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-15,EPL,25/26,Crystal Palace,Leeds,H,0.3734243096776925,0.3041803647660484,0.3223953255562594,1.2266451964289946,1.2358550540368725,2.462500250465867,-16.998054486540013,2.0,6.0,-0.25,"Model leans Home (H:0.37, D:0.30, A:0.32) with low confidence. Projected goals: Home 1.23 vs Away 1.24 (Total 2.46).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-15,EPL,25/26,Liverpool,Tottenham,D,0.3335343878943418,0.4010334860228641,0.26543212608279426,1.4229084278576334,1.6817122271667728,3.104620655024406,69.89448820301891,8.0,6.0,0.625,"Model leans Draw (H:0.33, D:0.40, A:0.27) with low confidence. Projected goals: Home 1.42 vs Away 1.68 (Total 3.10).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Away side carries genuine attacking threat.
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-03-15,EPL,25/26,Manchester United,Aston Villa,A,0.23089386374506443,0.3776070043650809,0.39149913188985475,0.05,0.05,0.1,-66.65365593490333,0.0,6.0,-1.0,"Model leans Away (H:0.23, D:0.38, A:0.39) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-03-15,EPL,25/26,Nottingham Forest,Fulham,D,0.376495110775125,0.41552650690393933,0.20797838232093602,0.05,0.05,0.1,8.601868815376974,0.0,7.0,-1.0,"Model leans Draw (H:0.38, D:0.42, A:0.21) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-03-16,EPL,25/26,Brentford,Wolverhampton Wanderers,H,0.6654728711287967,0.1977789833117287,0.13674814555947434,0.05,0.05,0.1,29.130615526285965,7.0,0.0,0.75,"Model leans Home (H:0.67, D:0.20, A:0.14) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-20,EPL,25/26,Bournemouth,Manchester United,H,0.6467443897032238,0.21214234635582419,0.1411132639409524,0.05,0.05,0.1,21.150498467825628,8.0,0.0,0.5,"Model leans Home (H:0.65, D:0.21, A:0.14) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-21,EPL,25/26,Brighton & Hove Albion,Liverpool,D,0.26781239476471763,0.3804603164269942,0.35172728880828846,0.05,0.05,0.1,-27.386889621489217,0.0,8.0,-1.375,"Model leans Draw (H:0.27, D:0.38, A:0.35) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-03-21,EPL,25/26,Everton,Chelsea,A,0.2668528319191924,0.35019568193422995,0.38295148614657804,0.7320088091122214,1.4918414918414917,2.223850300953713,-42.770852822374536,9.0,10.0,0.0,"Model leans Away (H:0.27, D:0.35, A:0.38) with low confidence. Projected goals: Home 0.73 vs Away 1.49 (Total 2.22).
+• Draw probability is material; game may stay level for long spells."
+2026-03-21,EPL,25/26,Fulham,Burnley,D,0.3794078131926089,0.44547945969031405,0.17511272711707712,1.712402459879724,1.1934731934731935,2.9058756533529175,73.1084624885882,7.0,2.0,0.875,"Model leans Draw (H:0.38, D:0.45, A:0.18) with low confidence. Projected goals: Home 1.71 vs Away 1.19 (Total 2.91).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Home side projects to create multiple clear chances.
+• Draw probability is material; game may stay level for long spells."
+2026-03-21,EPL,25/26,Leeds,Brentford,A,0.30808174918270276,0.27184065014406605,0.42007760067323113,1.0741433611972815,1.819029455393092,2.8931728165903734,-42.684732548548936,6.0,7.0,0.625,"Model leans Away (H:0.31, D:0.27, A:0.42) with low confidence. Projected goals: Home 1.07 vs Away 1.82 (Total 2.89).
+• Away side carries genuine attacking threat."
+2026-03-22,EPL,25/26,Aston Villa,West Ham United,H,0.7528630068557124,0.1579780187585998,0.08915897438568808,0.05,0.05,0.1,66.65365593490333,6.0,0.0,1.25,"Model leans Home (H:0.75, D:0.16, A:0.09) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-22,EPL,25/26,Newcastle United,Sunderland,D,0.30937323055984606,0.3565020028607891,0.3341247665793649,0.05,0.05,0.1,-2.531637792708807,0.0,8.0,-1.375,"Model leans Draw (H:0.31, D:0.36, A:0.33) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-03-22,EPL,25/26,Tottenham,Nottingham Forest,H,0.5760242824914702,0.18183595338582886,0.2421397641227014,0.05,0.05,0.1,-42.50759858152969,6.0,0.0,-0.375,"Model leans Home (H:0.58, D:0.18, A:0.24) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-11-04,EPL,25/26,Arsenal,Bournemouth,H,0.7898725146307713,0.15708811294586467,0.05303937242336361,2.196519230769231,0.910235576923077,3.106754807692308,82.36901838160702,8.0,11.0,0.625,"Model leans Home (H:0.79, D:0.16, A:0.05) with high confidence. Projected goals: Home 2.20 vs Away 0.91 (Total 3.11).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Home side projects to create multiple clear chances."
+2026-11-04,EPL,25/26,Brentford,Everton,H,0.35789605776904027,0.34443009184680023,0.2976738503841596,1.1655,1.2277596153846155,2.3932596153846157,31.94603639073989,9.0,8.0,0.625,"Model leans Home (H:0.36, D:0.34, A:0.30) with low confidence. Projected goals: Home 1.17 vs Away 1.23 (Total 2.39).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-11-04,EPL,25/26,Burnley,Brighton & Hove Albion,H,0.44924022658160845,0.228241767764009,0.32251800565438254,0.05,0.05,0.1,-81.71033130396518,5.0,0.0,-1.375,"Model leans Home (H:0.45, D:0.23, A:0.32) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-11-04,EPL,25/26,Chelsea,Manchester City,H,0.6195507951021715,0.2614741276545291,0.11897507724329985,0.05,0.05,0.1,39.95543195792061,13.0,0.0,0.125,"Model leans Home (H:0.62, D:0.26, A:0.12) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-11-04,EPL,25/26,Crystal Palace,Newcastle United,H,0.5283466349381216,0.21335373565882504,0.2582996294030534,0.05,0.05,0.1,-30.552171508802985,4.0,0.0,-1.375,"Model leans Home (H:0.53, D:0.21, A:0.26) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-11-04,EPL,25/26,Liverpool,Fulham,H,0.4214846825513257,0.290021160727635,0.2884941567210393,1.5708579881656801,1.4666928624260358,3.0375508505917157,35.98875843686619,7.0,3.0,-0.25,"Model leans Home (H:0.42, D:0.29, A:0.29) with low confidence. Projected goals: Home 1.57 vs Away 1.47 (Total 3.04).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-11-04,EPL,25/26,Manchester United,Leeds,D,0.34118560235583484,0.3510218992097759,0.30779249843438916,0.05,0.05,0.1,13.554117022262972,0.0,8.0,-1.75,"Model leans Draw (H:0.34, D:0.35, A:0.31) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-11-04,EPL,25/26,Nottingham Forest,Aston Villa,A,0.24603054048478834,0.3545326119726835,0.3994368475425281,0.05,0.05,0.1,-66.65365593490333,0.0,7.0,-1.875,"Model leans Away (H:0.25, D:0.35, A:0.40) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-11-04,EPL,25/26,Sunderland,Tottenham,D,0.3149211078260888,0.48169800411282154,0.20338088806109006,0.9568823964497043,1.2930843195266268,2.2499667159763312,45.0392363742385,6.0,2.0,0.375,"Model leans Draw (H:0.31, D:0.48, A:0.20) with low confidence. Projected goals: Home 0.96 vs Away 1.29 (Total 2.25).
+• Draw probability is material; game may stay level for long spells."
+2026-11-04,EPL,25/26,West Ham United,Wolverhampton Wanderers,H,0.6401253256210372,0.21474693418478702,0.14512774019417554,0.05,0.05,0.1,0.0,0.0,0.0,-1.75,"Model leans Home (H:0.64, D:0.21, A:0.15) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-04-18,EPL,25/26,Aston Villa,Sunderland,H,0.5291587316584021,0.24133071361203862,0.22951055472955886,0.9776536312849163,1.0823311748381128,2.0599848061230293,64.12201814219452,6.0,8.0,0.875,"Model leans Home (H:0.53, D:0.24, A:0.23) with medium confidence. Projected goals: Home 0.98 vs Away 1.08 (Total 2.06).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-04-18,EPL,25/26,Brentford,Fulham,D,0.31423574934070986,0.3610938331801591,0.32467041747913095,1.3626427009958708,1.5787850755473325,2.941427776543203,37.73248434166294,7.0,5.0,0.75,"Model leans Draw (H:0.31, D:0.36, A:0.32) with low confidence. Projected goals: Home 1.36 vs Away 1.58 (Total 2.94).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Away side carries genuine attacking threat.
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-18,EPL,25/26,Chelsea,Manchester United,H,0.6707530588065423,0.20952131254495507,0.11972562864850264,0.05,0.05,0.1,39.95543195792061,11.0,0.0,0.75,"Model leans Home (H:0.67, D:0.21, A:0.12) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-04-18,EPL,25/26,Crystal Palace,West Ham United,H,0.575777369588297,0.19495207895574956,0.22927055145595363,0.05,0.05,0.1,-30.552171508802985,2.0,0.0,-0.25,"Model leans Home (H:0.58, D:0.19, A:0.23) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-04-18,EPL,25/26,Everton,Liverpool,D,0.3119180452893373,0.36170371007901986,0.3263782446316431,1.0019431624969637,1.5633672525439406,2.565310415040904,-30.202310485943144,8.0,6.0,-0.125,"Model leans Draw (H:0.31, D:0.36, A:0.33) with low confidence. Projected goals: Home 1.00 vs Away 1.56 (Total 2.57).
+• Away side carries genuine attacking threat.
+• Draw probability is material; game may stay level for long spells."
+2026-04-18,EPL,25/26,Leeds,Wolverhampton Wanderers,H,0.6306959885805755,0.1941951981345675,0.17510881328485708,0.05,0.05,0.1,-13.554117022262972,6.0,0.0,0.75,"Model leans Home (H:0.63, D:0.19, A:0.18) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-04-18,EPL,25/26,Manchester City,Arsenal,D,0.23491357347502478,0.40349648008133954,0.3615899464436356,0.05,0.05,0.1,-103.51951684943265,0.0,10.0,-1.0,"Model leans Draw (H:0.23, D:0.40, A:0.36) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-18,EPL,25/26,Newcastle United,Bournemouth,D,0.29677852724904424,0.43807775090056816,0.26514372185038765,0.05,0.05,0.1,-21.150498467825628,0.0,8.0,-1.0,"Model leans Draw (H:0.30, D:0.44, A:0.27) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-18,EPL,25/26,Nottingham Forest,Burnley,H,0.49565056300127763,0.3542945202287531,0.150054916769969,0.05,0.05,0.1,81.71033130396518,0.0,2.0,-1.0,"Model leans Home (H:0.50, D:0.35, A:0.15) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-18,EPL,25/26,Tottenham,Brighton & Hove Albion,H,0.5728356882841579,0.18958898167980412,0.2375753300360386,0.05,0.05,0.1,-42.50759858152969,4.0,0.0,-0.25,"Model leans Home (H:0.57, D:0.19, A:0.24) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-04-25,EPL,25/26,Arsenal,Newcastle United,H,0.8209758433904936,0.11251320509258485,0.06651095151692202,0.05,0.05,0.1,103.51951684943265,10.0,0.0,1.625,"Model leans Home (H:0.82, D:0.11, A:0.07) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-04-25,EPL,25/26,Bournemouth,Leeds,H,0.45071951754207445,0.3679002984234246,0.18138018403450093,1.707554044206947,1.7699660807893927,3.4775201249963397,34.7046154900886,8.0,6.0,0.5,"Model leans Home (H:0.45, D:0.37, A:0.18) with low confidence. Projected goals: Home 1.71 vs Away 1.77 (Total 3.48).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Home side projects to create multiple clear chances.
+• Away side carries genuine attacking threat.
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-25,EPL,25/26,Brighton & Hove Albion,Chelsea,A,0.26306327359569065,0.3534273873495753,0.38350933905473417,0.05,0.05,0.1,-39.95543195792061,0.0,11.0,-1.375,"Model leans Away (H:0.26, D:0.35, A:0.38) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-25,EPL,25/26,Burnley,Manchester City,H,0.4837224581358997,0.24097549668177026,0.2753020451823302,0.05,0.05,0.1,-81.71033130396518,2.0,0.0,-0.375,"Model leans Home (H:0.48, D:0.24, A:0.28) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-04-25,EPL,25/26,Fulham,Aston Villa,A,0.22946472300981136,0.3028143056346176,0.46772097135557145,1.0104444984211804,1.8347209374036386,2.845165435824819,-75.2555247502803,5.0,6.0,0.625,"Model leans Away (H:0.23, D:0.30, A:0.47) with low confidence. Projected goals: Home 1.01 vs Away 1.83 (Total 2.85).
+• Away side carries genuine attacking threat."
+2026-04-25,EPL,25/26,Liverpool,Crystal Palace,D,0.29368477661113795,0.533859658584414,0.1724555648044477,1.3735729900412923,1.2719703977798333,2.6455433878211254,57.9390611302922,6.0,2.0,0.875,"Model leans Draw (H:0.29, D:0.53, A:0.17) with medium confidence. Projected goals: Home 1.37 vs Away 1.27 (Total 2.65).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-25,EPL,25/26,Manchester United,Brentford,D,0.3022235994697743,0.40267244663501806,0.2951039538952079,0.05,0.05,0.1,-29.130615526285965,0.0,7.0,-1.0,"Model leans Draw (H:0.30, D:0.40, A:0.30) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-25,EPL,25/26,Sunderland,Nottingham Forest,H,0.6971642811467198,0.1640717021092114,0.13876401674406855,0.05,0.05,0.1,2.531637792708807,8.0,0.0,1.0,"Model leans Home (H:0.70, D:0.16, A:0.14) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-04-25,EPL,25/26,West Ham United,Everton,D,0.33008063441170615,0.43385078319448,0.23606858239381376,0.05,0.05,0.1,2.8154208644539267,0.0,8.0,-1.0,"Model leans Draw (H:0.33, D:0.43, A:0.24) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-25,EPL,25/26,Wolverhampton Wanderers,Tottenham,D,0.34336938272882905,0.40414746077665825,0.25248315649451286,0.05,0.05,0.1,42.50759858152969,0.0,4.0,-1.25,"Model leans Draw (H:0.34, D:0.40, A:0.25) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-02-05,EPL,25/26,Arsenal,Fulham,H,0.7833854355557435,0.17748234161851917,0.039132222825737084,1.8449986591579512,0.7603920243325447,2.605390683490496,112.12138566480962,10.0,7.0,1.625,"Model leans Home (H:0.78, D:0.18, A:0.04) with high confidence. Projected goals: Home 1.84 vs Away 0.76 (Total 2.61).
+• Home side projects to create multiple clear chances."
+2026-02-05,EPL,25/26,Aston Villa,Tottenham,H,0.5042278191555414,0.29396636816229643,0.2018058126821623,1.2443014212925718,1.3518080432578576,2.5961094645504295,109.16125451643302,6.0,6.0,1.0,"Model leans Home (H:0.50, D:0.29, A:0.20) with medium confidence. Projected goals: Home 1.24 vs Away 1.35 (Total 2.60).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-02-05,EPL,25/26,Bournemouth,Crystal Palace,H,0.4358376453085416,0.3718173469555621,0.19234500773589633,1.2670957361222848,1.605272051368706,2.8723677874909908,51.70266997662861,8.0,2.0,0.625,"Model leans Home (H:0.44, D:0.37, A:0.19) with low confidence. Projected goals: Home 1.27 vs Away 1.61 (Total 2.87).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Away side carries genuine attacking threat.
+• Draw probability is material; game may stay level for long spells."
+2026-02-05,EPL,25/26,Brentford,West Ham United,H,0.6679180250414848,0.19556722460973044,0.13651475034878444,0.05,0.05,0.1,29.130615526285965,7.0,0.0,0.75,"Model leans Home (H:0.67, D:0.20, A:0.14) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-02-05,EPL,25/26,Chelsea,Nottingham Forest,H,0.6667989864036126,0.21595245540073704,0.11724855819565062,0.05,0.05,0.1,39.95543195792061,10.0,0.0,0.75,"Model leans Home (H:0.67, D:0.22, A:0.12) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-02-05,EPL,25/26,Everton,Manchester City,H,0.6533748379278916,0.16028697291170999,0.18633818916039852,0.05,0.05,0.1,-2.8154208644539267,9.0,0.0,0.375,"Model leans Home (H:0.65, D:0.16, A:0.19) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-02-05,EPL,25/26,Leeds,Burnley,H,0.5182236851999256,0.3855508202681229,0.09622549453195106,1.5567176186645213,1.437985806015546,2.9947034246800674,68.1562142817022,6.0,3.0,0.625,"Model leans Home (H:0.52, D:0.39, A:0.10) with medium confidence. Projected goals: Home 1.56 vs Away 1.44 (Total 2.99).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-02-05,EPL,25/26,Manchester United,Liverpool,D,0.26899454373595105,0.3785154044110226,0.3524900518530267,0.05,0.05,0.1,-27.386889621489217,0.0,8.0,-1.375,"Model leans Draw (H:0.27, D:0.38, A:0.35) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-02-05,EPL,25/26,Newcastle United,Brighton & Hove Albion,H,0.6723597191762501,0.22445603044575968,0.10318425037799017,0.05,0.05,0.1,0.0,0.0,0.0,-1.0,"Model leans Home (H:0.67, D:0.22, A:0.10) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-02-05,EPL,25/26,Wolverhampton Wanderers,Sunderland,D,0.3088790737717515,0.3547828441527298,0.33633808207551874,0.05,0.05,0.1,-2.531637792708807,0.0,8.0,-1.375,"Model leans Draw (H:0.31, D:0.35, A:0.34) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-09-05,EPL,25/26,Brighton & Hove Albion,Wolverhampton Wanderers,H,0.6406199214450435,0.22525920331441787,0.13412087524053862,0.05,0.05,0.1,0.0,0.0,0.0,-2.375,"Model leans Home (H:0.64, D:0.23, A:0.13) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-09-05,EPL,25/26,Burnley,Aston Villa,A,0.11030613615918024,0.24801253984175625,0.6416813239990639,0.6940874035989717,2.283495145631068,2.9775825492300396,-148.3639872388685,3.0,5.0,-2.0,"Model leans Away (H:0.11, D:0.25, A:0.64) with high confidence. Projected goals: Home 0.69 vs Away 2.28 (Total 2.98).
+• Away side carries genuine attacking threat."
+2026-09-05,EPL,25/26,Crystal Palace,Everton,D,0.30364955621488204,0.4083207367569458,0.2880297070281723,0.748586118251928,1.0511326860841423,1.7997188043360703,-27.73675064434906,5.0,9.0,-1.625,"Model leans Draw (H:0.30, D:0.41, A:0.29) with low confidence. Projected goals: Home 0.75 vs Away 1.05 (Total 1.80).
+• Low-scoring profile: Under 2.5 goals lean.
+• Draw probability is material; game may stay level for long spells."
+2026-09-05,EPL,25/26,Fulham,Bournemouth,H,0.4188970082467518,0.22252028639150914,0.35858270536173903,1.583547557840617,1.9637540453074431,3.5473016031480604,-29.752367283202602,6.0,11.0,-0.625,"Model leans Home (H:0.42, D:0.22, A:0.36) with low confidence. Projected goals: Home 1.58 vs Away 1.96 (Total 3.55).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Away side carries genuine attacking threat."
+2026-09-05,EPL,25/26,Liverpool,Chelsea,A,0.3885162179668591,0.19266507471680175,0.4188187073163395,1.1516709511568122,2.0388349514563107,3.190505902613123,-12.568542336431392,5.0,12.0,-0.875,"Model leans Away (H:0.39, D:0.19, A:0.42) with low confidence. Projected goals: Home 1.15 vs Away 2.04 (Total 3.19).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Away side carries genuine attacking threat."
+2026-09-05,EPL,25/26,Manchester City,Brentford,D,0.28179817563360776,0.36885500235713997,0.3493468220092523,0.05,0.05,0.1,-29.130615526285965,0.0,9.0,-2.375,"Model leans Draw (H:0.28, D:0.37, A:0.35) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-09-05,EPL,25/26,Nottingham Forest,Newcastle United,H,0.6406199214450435,0.22525920331441787,0.13412087524053862,0.05,0.05,0.1,0.0,0.0,0.0,-2.375,"Model leans Home (H:0.64, D:0.23, A:0.13) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-09-05,EPL,25/26,Sunderland,Manchester United,H,0.5696552570525563,0.24735595741238459,0.18298878553505923,0.05,0.05,0.1,2.531637792708807,6.0,0.0,-0.375,"Model leans Home (H:0.57, D:0.25, A:0.18) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-09-05,EPL,25/26,Tottenham,Leeds,A,0.35875978149353205,0.24533555883113697,0.3959046596753311,1.5475578406169666,1.5404530744336569,3.0880109150506234,-28.95348155926672,2.0,7.0,-1.625,"Model leans Away (H:0.36, D:0.25, A:0.40) with low confidence. Projected goals: Home 1.55 vs Away 1.54 (Total 3.09).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Away side carries genuine attacking threat.
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-09-05,EPL,25/26,West Ham United,Arsenal,D,0.2113836180112403,0.4132627427888297,0.3753536391999301,0.05,0.05,0.1,-103.51951684943265,0.0,8.0,-2.375,"Model leans Draw (H:0.21, D:0.41, A:0.38) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-05-17,EPL,25/26,Arsenal,Burnley,H,0.8144581406838309,0.13979282566683357,0.045749033649336336,2.5139664804469275,0.6028368794326241,3.1168033598795515,185.22984815339782,10.0,2.0,1.625,"Model leans Home (H:0.81, D:0.14, A:0.05) with high confidence. Projected goals: Home 2.51 vs Away 0.60 (Total 3.12).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Home side projects to create multiple clear chances."
+2026-05-17,EPL,25/26,Aston Villa,Liverpool,H,0.5347305673425394,0.2513123864993416,0.21395704615811875,1.4027204274957494,1.5633672525439406,2.9660876800396903,39.26676631341411,6.0,6.0,0.875,"Model leans Home (H:0.53, D:0.25, A:0.21) with medium confidence. Projected goals: Home 1.40 vs Away 1.56 (Total 2.97).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Away side carries genuine attacking threat.
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-17,EPL,25/26,Bournemouth,Manchester City,H,0.6465853760977817,0.21158707424698064,0.14182754965523808,0.05,0.05,0.1,21.150498467825628,8.0,0.0,0.5,"Model leans Home (H:0.65, D:0.21, A:0.14) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-17,EPL,25/26,Brentford,Crystal Palace,D,0.3206279512841026,0.507439012705986,0.17193303600991128,1.1622540684964782,1.2334258402713534,2.3956799087678315,59.68278703508895,7.0,2.0,0.75,"Model leans Draw (H:0.32, D:0.51, A:0.17) with medium confidence. Projected goals: Home 1.16 vs Away 1.23 (Total 2.40).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-05-17,EPL,25/26,Chelsea,Tottenham,H,0.4592676752816148,0.28474804928370023,0.2559842754346844,1.493806169540928,1.2719703977798336,2.7657765673207617,82.4630305394503,11.0,4.0,0.5,"Model leans Home (H:0.46, D:0.28, A:0.26) with low confidence. Projected goals: Home 1.49 vs Away 1.27 (Total 2.77).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-17,EPL,25/26,Everton,Sunderland,A,0.34520325390746,0.2895762470203162,0.3652204990722239,0.6983240223463687,1.0823311748381128,1.7806551971844815,-5.347058657162734,8.0,8.0,-0.125,"Model leans Away (H:0.35, D:0.29, A:0.37) with low confidence. Projected goals: Home 0.70 vs Away 1.08 (Total 1.78).
+• Low-scoring profile: Under 2.5 goals lean."
+2026-05-17,EPL,25/26,Leeds,Brighton & Hove Albion,H,0.6306959885805755,0.1941951981345675,0.17510881328485708,0.05,0.05,0.1,-13.554117022262972,6.0,0.0,0.75,"Model leans Home (H:0.63, D:0.19, A:0.18) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-17,EPL,25/26,Manchester United,Nottingham Forest,H,0.6832885161139794,0.22968784144725,0.08702364243877062,0.05,0.05,0.1,0.0,0.0,0.0,-1.0,"Model leans Home (H:0.68, D:0.23, A:0.09) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-17,EPL,25/26,Newcastle United,West Ham United,H,0.6832885161139794,0.22968784144725,0.08702364243877062,0.05,0.05,0.1,0.0,0.0,0.0,-1.0,"Model leans Home (H:0.68, D:0.23, A:0.09) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-17,EPL,25/26,Wolverhampton Wanderers,Fulham,D,0.36802518019598307,0.4237145319369101,0.20826028786710696,0.05,0.05,0.1,8.601868815376974,0.0,5.0,-1.0,"Model leans Draw (H:0.37, D:0.42, A:0.21) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-05-24,EPL,25/26,Brighton & Hove Albion,Manchester United,H,0.6832885161139794,0.22968784144725,0.08702364243877062,0.05,0.05,0.1,0.0,0.0,0.0,-1.0,"Model leans Home (H:0.68, D:0.23, A:0.09) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-24,EPL,25/26,Burnley,Wolverhampton Wanderers,H,0.4837224581358997,0.24097549668177026,0.2753020451823302,0.05,0.05,0.1,-81.71033130396518,2.0,0.0,-0.375,"Model leans Home (H:0.48, D:0.24, A:0.28) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-24,EPL,25/26,Crystal Palace,Arsenal,D,0.213009197536937,0.39396684185969677,0.3930239606033663,0.5161525382560116,2.0567375886524824,2.572890126908494,-134.07168835823563,2.0,10.0,-0.25,"Model leans Draw (H:0.21, D:0.39, A:0.39) with low confidence. Projected goals: Home 0.52 vs Away 2.06 (Total 2.57).
+• Away side carries genuine attacking threat.
+• Draw probability is material; game may stay level for long spells."
+2026-05-24,EPL,25/26,Fulham,Newcastle United,H,0.6419227385496377,0.21080226362394128,0.14727499782642134,0.05,0.05,0.1,-8.601868815376974,5.0,0.0,0.625,"Model leans Home (H:0.64, D:0.21, A:0.15) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-24,EPL,25/26,Liverpool,Brentford,H,0.3745586040859903,0.3375539149159951,0.2878874809980148,1.515666747631771,1.6790009250693805,3.1946676727011516,-1.7437259047967473,6.0,7.0,0.875,"Model leans Home (H:0.37, D:0.34, A:0.29) with low confidence. Projected goals: Home 1.52 vs Away 1.68 (Total 3.19).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Away side carries genuine attacking threat.
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-05-24,EPL,25/26,Manchester City,Aston Villa,A,0.23089386374506443,0.3776070043650809,0.39149913188985475,0.05,0.05,0.1,-66.65365593490333,0.0,6.0,-1.0,"Model leans Away (H:0.23, D:0.38, A:0.39) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-05-24,EPL,25/26,Nottingham Forest,Bournemouth,D,0.29677852724904424,0.43807775090056816,0.26514372185038765,0.05,0.05,0.1,-21.150498467825628,0.0,8.0,-1.0,"Model leans Draw (H:0.30, D:0.44, A:0.27) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-05-24,EPL,25/26,Sunderland,Chelsea,A,0.2597298734198725,0.24157406302826176,0.49869606355186574,0.8197716784066068,1.453900709219858,2.2736723876264646,-37.4237941652118,8.0,11.0,0.625,"Model leans Away (H:0.26, D:0.24, A:0.50) with low confidence. Projected goals: Home 0.82 vs Away 1.45 (Total 2.27)."
+2026-05-24,EPL,25/26,Tottenham,Everton,A,0.323832556454419,0.30965482688976,0.366512616655821,1.0420208889968423,1.156336725254394,2.198357614251236,-39.692177717075765,4.0,8.0,-0.25,"Model leans Away (H:0.32, D:0.31, A:0.37) with low confidence. Projected goals: Home 1.04 vs Away 1.16 (Total 2.20).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-24,EPL,25/26,West Ham United,Leeds,H,0.41437474062246993,0.39925505115081883,0.18637020822671144,0.05,0.05,0.1,13.554117022262972,0.0,6.0,-1.0,"Model leans Home (H:0.41, D:0.40, A:0.19) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-03,LaLiga,25/26,Rayo Vallecano,Oviedo,H,0.43457080773178525,0.3788938654869338,0.18653532678128085,0.05,0.05,0.1,71.72423586128457,0.0,4.0,-1.125,"Model leans Home (H:0.43, D:0.38, A:0.19) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-06-03,LaLiga,25/26,Celta,Real Madrid,A,0.1578794488203779,0.13496908507128333,0.7071514661083386,0.7345258584205626,2.3196307701689127,3.0541566285894755,-115.7461580226286,5.0,15.0,-0.125,"Model leans Away (H:0.16, D:0.13, A:0.71) with high confidence. Projected goals: Home 0.73 vs Away 2.32 (Total 3.05).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Away side carries genuine attacking threat."
+2026-07-03,LaLiga,25/26,Athletic Club,Barcelona,A,0.22361004602189097,0.38456245045866494,0.39182750351944395,0.05,0.05,0.1,-118.48393731193528,0.0,12.0,-1.375,"Model leans Away (H:0.22, D:0.38, A:0.39) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-07-03,LaLiga,25/26,Atletico Madrid,Real Sociedad,H,0.6266391482050184,0.21117580582162196,0.1621850459733595,0.05,0.05,0.1,0.0,0.0,0.0,-1.375,"Model leans Home (H:0.63, D:0.21, A:0.16) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-07-03,LaLiga,25/26,Levante,Girona,H,0.48348411782827544,0.20914050335149773,0.30737537882022664,1.2278412831408225,1.421559252884554,2.6494005360253765,-48.480407150513656,7.0,7.0,-0.75,"Model leans Home (H:0.48, D:0.21, A:0.31) with low confidence. Projected goals: Home 1.23 vs Away 1.42 (Total 2.65).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-07-03,LaLiga,25/26,Osasuna,Mallorca,D,0.3465988618656353,0.3783206731389066,0.27508046499545796,1.2807211082715688,1.2798870339581392,2.5606081422297082,31.52084329600484,11.0,6.0,0.625,"Model leans Draw (H:0.35, D:0.38, A:0.28) with low confidence. Projected goals: Home 1.28 vs Away 1.28 (Total 2.56).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-08-03,LaLiga,25/26,Getafe,Betis,A,0.15140252682335512,0.36507734037599904,0.4835201328006456,0.662696548182305,1.6569255551550903,2.3196221033373954,-70.70809750754347,8.0,12.0,-0.125,"Model leans Away (H:0.15, D:0.37, A:0.48) with low confidence. Projected goals: Home 0.66 vs Away 1.66 (Total 2.32).
+• Away side carries genuine attacking threat.
+• Draw probability is material; game may stay level for long spells."
+2026-08-03,LaLiga,25/26,Sevilla,Rayo Vallecano,H,0.5642967460590976,0.1923207529175056,0.2433825010233974,0.05,0.05,0.1,-50.2898702990376,6.0,0.0,0.0,"Model leans Home (H:0.56, D:0.19, A:0.24) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-08-03,LaLiga,25/26,Valencia,Alavés,H,0.5795270745576538,0.1811012035946868,0.23937172184765942,0.05,0.05,0.1,-23.537149719656554,9.0,0.0,-0.25,"Model leans Home (H:0.58, D:0.18, A:0.24) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-08-03,LaLiga,25/26,Villarreal,Elche,H,0.602143459857849,0.32201337576279493,0.07584316437935579,1.716296269701648,1.3224738381226284,3.038770107824276,97.63416726634159,4.0,2.0,0.625,"Model leans Home (H:0.60, D:0.32, A:0.08) with high confidence. Projected goals: Home 1.72 vs Away 1.32 (Total 3.04).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Home side projects to create multiple clear chances.
+• Draw probability is material; game may stay level for long spells."
+2026-09-03,LaLiga,25/26,Espanyol,Oviedo,H,0.43480136040954115,0.3787953855138115,0.1864032540766472,0.05,0.05,0.1,71.72423586128457,0.0,4.0,-1.125,"Model leans Home (H:0.43, D:0.38, A:0.19) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-03-13,LaLiga,25/26,Alavés,Villarreal,D,0.2756135649106073,0.3948723650875125,0.3295140700018805,0.05,0.05,0.1,-57.055227355243005,0.0,4.0,-1.375,"Model leans Draw (H:0.28, D:0.39, A:0.33) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-03-14,LaLiga,25/26,Atletico Madrid,Getafe,H,0.4050434498356392,0.3660883319526512,0.22886821821170986,0.05,0.05,0.1,21.25319706352957,0.0,6.0,-1.5,"Model leans Home (H:0.41, D:0.37, A:0.23) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-03-14,LaLiga,25/26,Girona,Athletic Club,H,0.6120645280704852,0.17624446070907127,0.21169101122044362,0.05,0.05,0.1,-13.355382153816663,7.0,0.0,-0.125,"Model leans Home (H:0.61, D:0.18, A:0.21) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-14,LaLiga,25/26,Oviedo,Valencia,A,0.30810667990738183,0.2657538993893669,0.42613942070325134,0.5338884019865616,1.5955473098330242,2.129435711819586,-48.187086141628015,4.0,9.0,-0.5,"Model leans Away (H:0.31, D:0.27, A:0.43) with low confidence. Projected goals: Home 0.53 vs Away 1.60 (Total 2.13).
+• Away side carries genuine attacking threat."
+2026-03-14,LaLiga,25/26,Real Madrid,Elche,H,0.7588728819849656,0.14466002131787484,0.0964670966971601,1.9430994270648483,0.9742864087783871,2.9173858358432354,168.989888923046,15.0,2.0,1.25,"Model leans Home (H:0.76, D:0.14, A:0.10) with high confidence. Projected goals: Home 1.94 vs Away 0.97 (Total 2.92).
+• Home side projects to create multiple clear chances."
+2026-03-15,LaLiga,25/26,Barcelona,Sevilla,H,0.6204651556179236,0.1322943177345962,0.24724052664748025,2.912118556290335,1.3491760340499834,4.261294590340318,168.77380761097288,12.0,5.0,1.625,"Model leans Home (H:0.62, D:0.13, A:0.25) with high confidence. Projected goals: Home 2.91 vs Away 1.35 (Total 4.26).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Home side projects to create multiple clear chances."
+2026-03-15,LaLiga,25/26,Betis,Celta,H,0.5266358256088418,0.29745894391501526,0.17590523047614293,1.2847581865986775,1.3491760340499837,2.633934220648661,36.790109454695084,12.0,8.0,0.625,"Model leans Home (H:0.53, D:0.30, A:0.18) with medium confidence. Projected goals: Home 1.28 vs Away 1.35 (Total 2.63).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-15,LaLiga,25/26,Mallorca,Espanyol,H,0.5832627231573587,0.20356105114424586,0.21317622569839614,0.05,0.05,0.1,-43.61216906436016,7.0,0.0,0.75,"Model leans Home (H:0.58, D:0.20, A:0.21) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-15,LaLiga,25/26,Real Sociedad,Osasuna,D,0.3696599529920493,0.3846207016519899,0.24571934535596077,0.05,0.05,0.1,12.091325768355318,0.0,9.0,-1.375,"Model leans Draw (H:0.37, D:0.38, A:0.25) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-03-16,LaLiga,25/26,Rayo Vallecano,Levante,H,0.4420403957137732,0.35689092261354477,0.20106868167268202,0.05,0.05,0.1,61.83578930433032,0.0,5.0,-1.125,"Model leans Home (H:0.44, D:0.36, A:0.20) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-03-20,LaLiga,25/26,Villarreal,Real Sociedad,H,0.6649177109068131,0.23208504961491222,0.10299723947827508,0.05,0.05,0.1,57.055227355243005,4.0,0.0,0.625,"Model leans Home (H:0.66, D:0.23, A:0.10) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-21,LaLiga,25/26,Elche,Mallorca,D,0.3079773480988478,0.3588319550116924,0.33319069688945996,1.3247284412928584,1.6366091891301977,2.9613376304230563,3.0332291532615727,2.0,7.0,0.125,"Model leans Draw (H:0.31, D:0.36, A:0.33) with low confidence. Projected goals: Home 1.32 vs Away 1.64 (Total 2.96).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Away side carries genuine attacking threat.
+• Draw probability is material; game may stay level for long spells."
+2026-03-21,LaLiga,25/26,Espanyol,Getafe,H,0.4050434498356392,0.3660883319526512,0.22886821821170986,0.05,0.05,0.1,21.25319706352957,0.0,6.0,-1.5,"Model leans Home (H:0.41, D:0.37, A:0.23) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-03-21,LaLiga,25/26,Levante,Oviedo,H,0.5184707455206439,0.34437495355132564,0.13715430092803044,1.067776803973123,0.8280812324929973,1.8958580364661204,9.88844655695425,5.0,4.0,-0.5,"Model leans Home (H:0.52, D:0.34, A:0.14) with medium confidence. Projected goals: Home 1.07 vs Away 0.83 (Total 1.90).
+• Low-scoring profile: Under 2.5 goals lean.
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-03-21,LaLiga,25/26,Osasuna,Girona,D,0.32485224921051953,0.36661391048527475,0.30853384030420566,1.3639849414389293,0.960847975553858,2.3248329169927873,1.2640563854613447,9.0,7.0,0.375,"Model leans Draw (H:0.32, D:0.37, A:0.31) with low confidence. Projected goals: Home 1.36 vs Away 0.96 (Total 2.32).
+• Draw probability is material; game may stay level for long spells."
+2026-03-21,LaLiga,25/26,Sevilla,Valencia,A,0.315315194302332,0.31672829943076064,0.3679565062669075,1.456059278145168,1.5955473098330242,3.051606587978192,-26.752720579381048,5.0,9.0,0.25,"Model leans Away (H:0.32, D:0.32, A:0.37) with low confidence. Projected goals: Home 1.46 vs Away 1.60 (Total 3.05).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Away side carries genuine attacking threat.
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-22,LaLiga,25/26,Athletic Club,Betis,A,0.273459711865329,0.3507819930736035,0.37575829506106767,0.05,0.05,0.1,-49.4549004440139,0.0,12.0,-1.375,"Model leans Away (H:0.27, D:0.35, A:0.38) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-03-22,LaLiga,25/26,Barcelona,Rayo Vallecano,H,0.8232417561004753,0.10219966856451099,0.07455857533501384,0.05,0.05,0.1,118.48393731193528,12.0,0.0,1.625,"Model leans Home (H:0.82, D:0.10, A:0.07) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-22,LaLiga,25/26,Celta,Alavés,H,0.6932462991381024,0.16886078618854397,0.1378929146733537,0.05,0.05,0.1,12.664790989318817,8.0,0.0,0.125,"Model leans Home (H:0.69, D:0.17, A:0.14) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-22,LaLiga,25/26,Real Madrid,Atletico Madrid,H,0.819795202898716,0.10719770623922849,0.07300709086205547,0.05,0.05,0.1,128.41094901194742,15.0,0.0,1.25,"Model leans Home (H:0.82, D:0.11, A:0.07) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-04,LaLiga,25/26,Alavés,Osasuna,D,0.3714773950155777,0.382457380387947,0.24606522459647542,0.05,0.05,0.1,12.091325768355318,0.0,9.0,-1.375,"Model leans Draw (H:0.37, D:0.38, A:0.25) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-05-04,LaLiga,25/26,Atletico Madrid,Barcelona,A,0.22349359352546333,0.38665254730498266,0.38985385916955384,0.05,0.05,0.1,-118.48393731193528,0.0,12.0,-1.375,"Model leans Away (H:0.22, D:0.39, A:0.39) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-05-04,LaLiga,25/26,Betis,Espanyol,H,0.660696004023543,0.2334463868391051,0.10585760913735241,0.05,0.05,0.1,49.4549004440139,9.0,0.0,0.625,"Model leans Home (H:0.66, D:0.23, A:0.11) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-04,LaLiga,25/26,Getafe,Athletic Club,H,0.5909720786514517,0.16738837055201045,0.241639550796538,0.05,0.05,0.1,-21.25319706352957,6.0,0.0,-0.125,"Model leans Home (H:0.59, D:0.17, A:0.24) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-04,LaLiga,25/26,Girona,Villarreal,A,0.23950031183465026,0.26685223747806686,0.493647450687283,0.7169334799788178,2.701178032188485,3.418111512167303,-70.41060950905967,7.0,4.0,-0.125,"Model leans Away (H:0.24, D:0.27, A:0.49) with low confidence. Projected goals: Home 0.72 vs Away 2.70 (Total 3.42).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Away side carries genuine attacking threat."
+2026-05-04,LaLiga,25/26,Mallorca,Real Madrid,A,0.08563690017991582,0.057100303547329916,0.8572627962727545,0.6925279875032545,3.0646871686108166,3.757215156114071,-172.02311807630758,6.0,15.0,0.25,"Model leans Away (H:0.09, D:0.06, A:0.86) with high confidence. Projected goals: Home 0.69 vs Away 3.06 (Total 3.76).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Away side carries genuine attacking threat."
+2026-05-04,LaLiga,25/26,Oviedo,Sevilla,A,0.3486031264885589,0.2816393438309756,0.3697575296804653,0.6042460533478499,1.940133037694013,2.5443790910418627,-21.434365562246967,4.0,5.0,-0.5,"Model leans Away (H:0.35, D:0.28, A:0.37) with low confidence. Projected goals: Home 0.60 vs Away 1.94 (Total 2.54).
+• Away side carries genuine attacking threat."
+2026-05-04,LaLiga,25/26,Rayo Vallecano,Elche,D,0.37910327048159714,0.40918239345527174,0.21171433606313086,0.05,0.05,0.1,40.57893991109859,0.0,2.0,-1.375,"Model leans Draw (H:0.38, D:0.41, A:0.21) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-05-04,LaLiga,25/26,Real Sociedad,Levante,D,0.3739673720176322,0.3879865049887527,0.23804612299361533,0.05,0.05,0.1,61.83578930433032,0.0,7.0,-1.125,"Model leans Draw (H:0.37, D:0.39, A:0.24) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-05-04,LaLiga,25/26,Valencia,Celta,D,0.24482429507801762,0.3929940231400518,0.362181681781931,0.8165487207403376,1.88470066518847,2.7012493859288074,-36.20194070897537,9.0,8.0,0.125,"Model leans Draw (H:0.24, D:0.39, A:0.36) with low confidence. Projected goals: Home 0.82 vs Away 1.88 (Total 2.70).
+• Away side carries genuine attacking threat.
+• Draw probability is material; game may stay level for long spells."
+2026-12-04,LaLiga,25/26,Athletic Club,Villarreal,D,0.2654747262926644,0.4049989635434503,0.3295263101638858,0.05,0.05,0.1,-57.055227355243005,0.0,4.0,-1.375,"Model leans Draw (H:0.27, D:0.40, A:0.33) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-12-04,LaLiga,25/26,Barcelona,Espanyol,H,0.8254093107740447,0.10103622662055672,0.07355446260539865,0.05,0.05,0.1,118.48393731193528,12.0,0.0,1.625,"Model leans Home (H:0.83, D:0.10, A:0.07) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-12-04,LaLiga,25/26,Celta,Oviedo,H,0.45591276963459765,0.3505615748758066,0.19352565548959555,1.373913043478261,0.5665454396861719,1.940458483164433,84.38902685060339,5.0,4.0,0.25,"Model leans Home (H:0.46, D:0.35, A:0.19) with low confidence. Projected goals: Home 1.37 vs Away 0.57 (Total 1.94).
+• Low-scoring profile: Under 2.5 goals lean.
+• Draw probability is material; game may stay level for long spells."
+2026-12-04,LaLiga,25/26,Elche,Valencia,H,0.355862863890558,0.31416923013699916,0.329967905972443,1.3109519675925925,1.3534813596491226,2.6644333272417153,-17.041790191442033,2.0,9.0,-0.125,"Model leans Home (H:0.36, D:0.31, A:0.33) with low confidence. Projected goals: Home 1.31 vs Away 1.35 (Total 2.66).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-12-04,LaLiga,25/26,Levante,Getafe,H,0.4321727228428285,0.25137505464355264,0.3164522225136183,0.8682367149758454,1.2912716574043803,2.159508372380226,-40.58259224080075,4.0,8.0,-0.75,"Model leans Home (H:0.43, D:0.25, A:0.32) with low confidence. Projected goals: Home 0.87 vs Away 1.29 (Total 2.16)."
+2026-12-04,LaLiga,25/26,Mallorca,Rayo Vallecano,H,0.5824446874445444,0.2089064993737914,0.2086488131816645,0.05,0.05,0.1,-43.61216906436016,6.0,0.0,0.375,"Model leans Home (H:0.58, D:0.21, A:0.21) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-12-04,LaLiga,25/26,Osasuna,Betis,A,0.21899702777294283,0.32795874829804195,0.4530442239290154,0.9280671296296296,1.6891447368421053,2.617211866471735,-61.54622621236922,11.0,12.0,0.375,"Model leans Away (H:0.22, D:0.33, A:0.45) with low confidence. Projected goals: Home 0.93 vs Away 1.69 (Total 2.62).
+• Away side carries genuine attacking threat.
+• Draw probability is material; game may stay level for long spells."
+2026-12-04,LaLiga,25/26,Real Madrid,Girona,H,0.8405490103759361,0.09680780923217983,0.06264318039188416,2.3387530193236716,0.6746894409937888,3.0134424603174605,141.7663311657641,15.0,8.0,1.25,"Model leans Home (H:0.84, D:0.10, A:0.06) with high confidence. Projected goals: Home 2.34 vs Away 0.67 (Total 3.01).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Home side projects to create multiple clear chances."
+2026-12-04,LaLiga,25/26,Real Sociedad,Alavés,H,0.6246413329365126,0.20999056540531394,0.16536810165817328,0.05,0.05,0.1,0.0,0.0,0.0,-1.375,"Model leans Home (H:0.62, D:0.21, A:0.17) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-12-04,LaLiga,25/26,Sevilla,Atletico Madrid,H,0.561430567657464,0.19808322135318382,0.2404862109893527,0.05,0.05,0.1,-50.2898702990376,6.0,0.0,0.0,"Model leans Home (H:0.56, D:0.20, A:0.24) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-04-22,LaLiga,25/26,Athletic Club,Osasuna,D,0.3714773950155777,0.382457380387947,0.24606522459647542,0.05,0.05,0.1,12.091325768355318,0.0,9.0,-1.375,"Model leans Draw (H:0.37, D:0.38, A:0.25) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-22,LaLiga,25/26,Barcelona,Celta,H,0.6293571434283212,0.24579206806223713,0.12485078850944198,2.0413718018508438,1.2749445676274944,3.316316369478338,105.81914632261646,12.0,8.0,1.625,"Model leans Home (H:0.63, D:0.25, A:0.12) with high confidence. Projected goals: Home 2.04 vs Away 1.27 (Total 3.32).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Home side projects to create multiple clear chances."
+2026-04-22,LaLiga,25/26,Elche,Atletico Madrid,H,0.5769021300205266,0.19271991966019622,0.23037795031927769,0.05,0.05,0.1,-40.57893991109859,2.0,0.0,-0.125,"Model leans Home (H:0.58, D:0.19, A:0.23) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-04-22,LaLiga,25/26,Girona,Betis,A,0.1768081193084998,0.241246915425277,0.5819449652662232,0.7984031936127745,2.5783972125435537,3.3768004061563284,-62.810282597830565,7.0,9.0,-0.125,"Model leans Away (H:0.18, D:0.24, A:0.58) with medium confidence. Projected goals: Home 0.80 vs Away 2.58 (Total 3.38).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Away side carries genuine attacking threat."
+2026-04-22,LaLiga,25/26,Levante,Sevilla,H,0.40043351102500585,0.33205798867370995,0.2675085003012843,1.2132877102936985,2.032520325203252,3.2458080354969505,-11.545919005292717,7.0,5.0,-0.75,"Model leans Home (H:0.40, D:0.33, A:0.27) with low confidence. Projected goals: Home 1.21 vs Away 2.03 (Total 3.25).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Away side carries genuine attacking threat.
+• Draw probability is material; game may stay level for long spells."
+2026-04-22,LaLiga,25/26,Mallorca,Valencia,D,0.3310052582927457,0.3759133543412538,0.2930813873660006,1.2955906369080021,1.5077605321507759,2.803351169058778,-20.075019344703605,6.0,9.0,0.375,"Model leans Draw (H:0.33, D:0.38, A:0.29) with low confidence. Projected goals: Home 1.30 vs Away 1.51 (Total 2.80).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Away side carries genuine attacking threat.
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-22,LaLiga,25/26,Oviedo,Villarreal,A,0.20632671980379375,0.20190126285851615,0.5917720173376899,0.4106073567151411,2.5067750677506773,2.9173824244658184,-128.77946321652757,4.0,4.0,-0.5,"Model leans Away (H:0.21, D:0.20, A:0.59) with medium confidence. Projected goals: Home 0.41 vs Away 2.51 (Total 2.92).
+• Away side carries genuine attacking threat."
+2026-04-22,LaLiga,25/26,Rayo Vallecano,Espanyol,H,0.6250800875140681,0.20692470272569574,0.16799520976023607,0.05,0.05,0.1,0.0,0.0,0.0,-1.375,"Model leans Home (H:0.63, D:0.21, A:0.17) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-04-22,LaLiga,25/26,Real Madrid,Alavés,H,0.8162382921223021,0.10592016946028605,0.07784153841741157,0.05,0.05,0.1,128.41094901194742,15.0,0.0,1.25,"Model leans Home (H:0.82, D:0.11, A:0.08) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-04-22,LaLiga,25/26,Real Sociedad,Getafe,H,0.40354400483010433,0.36621150218443876,0.2302444929854573,0.05,0.05,0.1,21.25319706352957,0.0,6.0,-1.5,"Model leans Home (H:0.40, D:0.37, A:0.23) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-26,LaLiga,25/26,Alavés,Mallorca,H,0.39731766290636067,0.3921425630525371,0.21053977404110205,0.05,0.05,0.1,43.61216906436016,0.0,6.0,-1.125,"Model leans Home (H:0.40, D:0.39, A:0.21) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-26,LaLiga,25/26,Atletico Madrid,Athletic Club,H,0.6250800875140681,0.20692470272569574,0.16799520976023607,0.05,0.05,0.1,0.0,0.0,0.0,-1.375,"Model leans Home (H:0.63, D:0.21, A:0.17) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-04-26,LaLiga,25/26,Betis,Real Madrid,A,0.17198999144816354,0.17702777878509116,0.6509822297667452,0.9151262692007291,2.523860021208908,3.438986290409637,-78.95604856793352,9.0,15.0,0.5,"Model leans Away (H:0.17, D:0.18, A:0.65) with high confidence. Projected goals: Home 0.92 vs Away 2.52 (Total 3.44).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Away side carries genuine attacking threat."
+2026-04-26,LaLiga,25/26,Espanyol,Levante,D,0.3739673720176322,0.3879865049887527,0.23804612299361533,0.05,0.05,0.1,61.83578930433032,0.0,7.0,-1.125,"Model leans Draw (H:0.37, D:0.39, A:0.24) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-26,LaLiga,25/26,Getafe,Barcelona,A,0.1297957013023452,0.17818710065576523,0.69201719804189,0.5321175830157866,2.882483370288248,3.414600953304035,-139.73713437546485,6.0,12.0,-0.125,"Model leans Away (H:0.13, D:0.18, A:0.69) with high confidence. Projected goals: Home 0.53 vs Away 2.88 (Total 3.41).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Away side carries genuine attacking threat."
+2026-04-26,LaLiga,25/26,Osasuna,Sevilla,H,0.3874619605201226,0.32982413386764,0.28271390561223736,1.3091997822536747,1.441241685144124,2.750441467397799,38.198544530682284,9.0,5.0,0.375,"Model leans Home (H:0.39, D:0.33, A:0.28) with low confidence. Projected goals: Home 1.31 vs Away 1.44 (Total 2.75).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-26,LaLiga,25/26,Oviedo,Elche,H,0.36119466359228075,0.28147184095728817,0.3573334954504309,0.5062602068590093,1.8754619364375456,2.381722143296555,-31.145295950185982,4.0,2.0,-0.5,"Model leans Home (H:0.36, D:0.28, A:0.36) with low confidence. Projected goals: Home 0.51 vs Away 1.88 (Total 2.38).
+• Away side carries genuine attacking threat."
+2026-04-26,LaLiga,25/26,Rayo Vallecano,Real Sociedad,H,0.6250800875140681,0.20692470272569574,0.16799520976023607,0.05,0.05,0.1,0.0,0.0,0.0,-1.375,"Model leans Home (H:0.63, D:0.21, A:0.17) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-04-26,LaLiga,25/26,Valencia,Girona,A,0.3175235822503735,0.3219915743873904,0.3604848433622361,1.2318220701454234,1.316298877274487,2.5481209474199105,-10.181767565839891,9.0,7.0,0.125,"Model leans Away (H:0.32, D:0.32, A:0.36) with low confidence. Projected goals: Home 1.23 vs Away 1.32 (Total 2.55).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-04-26,LaLiga,25/26,Villarreal,Celta,H,0.46594767880314836,0.31892818879754964,0.2151241323993019,1.3187909894496723,1.3937282229965156,2.712519212446188,44.39043636592419,4.0,8.0,0.625,"Model leans Home (H:0.47, D:0.32, A:0.22) with low confidence. Projected goals: Home 1.32 vs Away 1.39 (Total 2.71).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-05,LaLiga,25/26,Alavés,Athletic Club,H,0.6274946134854357,0.20361660999160722,0.168888776522957,0.05,0.05,0.1,0.0,0.0,0.0,-1.375,"Model leans Home (H:0.63, D:0.20, A:0.17) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-05,LaLiga,25/26,Betis,Oviedo,H,0.6439392855108843,0.29116976905814135,0.06489094543097439,1.8304745210967823,0.5182549210160255,2.3487294421128078,121.17913630529847,12.0,4.0,0.875,"Model leans Home (H:0.64, D:0.29, A:0.06) with high confidence. Projected goals: Home 1.83 vs Away 0.52 (Total 2.35).
+• Home side projects to create multiple clear chances."
+2026-03-05,LaLiga,25/26,Celta,Elche,D,0.3709882612067264,0.3757209832091406,0.25329075558413333,1.2672387567814227,1.35317556774776,2.6204143245291824,53.243730900417404,8.0,2.0,0.125,"Model leans Draw (H:0.37, D:0.38, A:0.25) with low confidence. Projected goals: Home 1.27 vs Away 1.35 (Total 2.62).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-03-05,LaLiga,25/26,Espanyol,Real Madrid,A,0.22327302901257695,0.36473009883725266,0.4119968721501701,0.05,0.05,0.1,-128.41094901194742,0.0,15.0,-1.5,"Model leans Away (H:0.22, D:0.36, A:0.41) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-03-05,LaLiga,25/26,Getafe,Rayo Vallecano,H,0.5954508587847277,0.16582327713506387,0.2387258640802087,0.05,0.05,0.1,-21.25319706352957,6.0,0.0,-0.125,"Model leans Home (H:0.60, D:0.17, A:0.24) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-05,LaLiga,25/26,Girona,Mallorca,H,0.38132958715790194,0.33557775886517854,0.28309265397691946,0.9044697633654688,2.032563025210084,2.9370327885755527,30.256786910543497,7.0,7.0,0.125,"Model leans Home (H:0.38, D:0.34, A:0.28) with low confidence. Projected goals: Home 0.90 vs Away 2.03 (Total 2.94).
+• Away side carries genuine attacking threat.
+• Draw probability is material; game may stay level for long spells."
+2026-03-05,LaLiga,25/26,Osasuna,Barcelona,A,0.12250839976399529,0.1861709233650992,0.6913206768709056,0.814848146833646,2.9116605319813877,3.726508678815034,-130.5752630802906,9.0,12.0,0.375,"Model leans Away (H:0.12, D:0.19, A:0.69) with high confidence. Projected goals: Home 0.81 vs Away 2.91 (Total 3.73).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Away side carries genuine attacking threat."
+2026-03-05,LaLiga,25/26,Sevilla,Real Sociedad,H,0.5636000522026848,0.20477928440035795,0.23162066339695805,0.05,0.05,0.1,-50.2898702990376,5.0,0.0,0.25,"Model leans Home (H:0.56, D:0.20, A:0.23) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-05,LaLiga,25/26,Valencia,Atletico Madrid,H,0.5935477992873756,0.17932108655519022,0.22713111415743473,0.05,0.05,0.1,-23.537149719656554,9.0,0.0,0.125,"Model leans Home (H:0.59, D:0.18, A:0.23) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-03-05,LaLiga,25/26,Villarreal,Levante,H,0.5777735158382182,0.3260058668294066,0.09622061733237482,2.033486707566462,1.0324129651860743,3.0658996727525363,118.89101665957332,4.0,5.0,0.875,"Model leans Home (H:0.58, D:0.33, A:0.10) with medium confidence. Projected goals: Home 2.03 vs Away 1.03 (Total 3.07).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Home side projects to create multiple clear chances.
+• Draw probability is material; game may stay level for long spells."
+2026-10-05,LaLiga,25/26,Athletic Club,Valencia,D,0.377476231717228,0.39691305229056795,0.22561071599220395,0.05,0.05,0.1,23.537149719656554,0.0,9.0,-1.375,"Model leans Draw (H:0.38, D:0.40, A:0.23) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-10-05,LaLiga,25/26,Atletico Madrid,Celta,D,0.30525103768084183,0.4318849352931219,0.2628640270260365,0.05,0.05,0.1,-12.664790989318817,0.0,5.0,-1.375,"Model leans Draw (H:0.31, D:0.43, A:0.26) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-10-05,LaLiga,25/26,Barcelona,Real Madrid,A,0.3715931686133309,0.2510363143577327,0.3773705170289363,1.4213554987212278,1.9648288973384032,3.386184396059631,-9.927011700012145,12.0,15.0,1.5,"Model leans Away (H:0.37, D:0.25, A:0.38) with low confidence. Projected goals: Home 1.42 vs Away 1.96 (Total 3.39).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Away side carries genuine attacking threat."
+2026-10-05,LaLiga,25/26,Elche,Alavés,H,0.581434810849634,0.1947632700837166,0.22380191906664976,0.05,0.05,0.1,-40.57893991109859,2.0,0.0,-0.125,"Model leans Home (H:0.58, D:0.19, A:0.22) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-10-05,LaLiga,25/26,Levante,Osasuna,A,0.269456104348542,0.29579068687377463,0.4347532087776838,0.8689839572192515,1.8401313515381956,2.709115308757447,-49.744463535975,4.0,11.0,-0.75,"Model leans Away (H:0.27, D:0.30, A:0.43) with low confidence. Projected goals: Home 0.87 vs Away 1.84 (Total 2.71).
+• Away side carries genuine attacking threat."
+2026-10-05,LaLiga,25/26,Mallorca,Villarreal,A,0.22450500438254994,0.21593677060529254,0.5595582250121576,0.9020349160458134,2.7381600983274272,3.6401950143732407,-100.66739641960316,6.0,4.0,0.375,"Model leans Away (H:0.22, D:0.22, A:0.56) with medium confidence. Projected goals: Home 0.90 vs Away 2.74 (Total 3.64).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Away side carries genuine attacking threat."
+2026-10-05,LaLiga,25/26,Oviedo,Getafe,A,0.36469187517297097,0.20872392068109252,0.42658420414593684,0.4322250639386189,1.1605224003967598,1.5927474643353787,-50.471038797755,4.0,8.0,-0.5,"Model leans Away (H:0.36, D:0.21, A:0.43) with low confidence. Projected goals: Home 0.43 vs Away 1.16 (Total 1.59).
+• Low-scoring profile: Under 2.5 goals lean."
+2026-10-05,LaLiga,25/26,Rayo Vallecano,Girona,H,0.3829702781975997,0.3802151506172217,0.23681457118517862,0.05,0.05,0.1,13.355382153816663,0.0,8.0,-1.375,"Model leans Home (H:0.38, D:0.38, A:0.24) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-10-05,LaLiga,25/26,Real Sociedad,Betis,A,0.271683541283492,0.3551830447677647,0.3731334139487434,0.05,0.05,0.1,-49.4549004440139,0.0,12.0,-1.375,"Model leans Away (H:0.27, D:0.36, A:0.37) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-10-05,LaLiga,25/26,Sevilla,Espanyol,H,0.5642043688705396,0.19071317343437366,0.24508245769508738,0.05,0.05,0.1,-50.2898702990376,6.0,0.0,0.0,"Model leans Home (H:0.56, D:0.19, A:0.25) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-13,LaLiga,25/26,Alavés,Barcelona,A,0.22349359352546333,0.38665254730498266,0.38985385916955384,0.05,0.05,0.1,-118.48393731193528,0.0,12.0,-1.375,"Model leans Away (H:0.22, D:0.39, A:0.39) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-05-13,LaLiga,25/26,Betis,Elche,H,0.4933885411883758,0.32441889348182074,0.18219256532980357,1.560968971148612,1.5003695491500366,3.0613385202986487,90.03384035511249,9.0,2.0,0.625,"Model leans Home (H:0.49, D:0.32, A:0.18) with low confidence. Projected goals: Home 1.56 vs Away 1.50 (Total 3.06).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Away side carries genuine attacking threat.
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-05-13,LaLiga,25/26,Celta,Levante,D,0.2481874007043421,0.5297312950103478,0.22208130428531048,1.4970059880239521,1.113046844754162,2.610052832778114,74.50058029364914,8.0,7.0,0.375,"Model leans Draw (H:0.25, D:0.53, A:0.22) with medium confidence. Projected goals: Home 1.50 vs Away 1.11 (Total 2.61).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Draw probability is material; game may stay level for long spells."
+2026-05-13,LaLiga,25/26,Espanyol,Athletic Club,H,0.6250800875140681,0.20692470272569574,0.16799520976023607,0.05,0.05,0.1,0.0,0.0,0.0,-1.375,"Model leans Home (H:0.63, D:0.21, A:0.17) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-13,LaLiga,25/26,Getafe,Mallorca,H,0.3899424902869731,0.2730297104959195,0.3370277992171073,0.7866086009798585,1.345158906134516,2.1317675071143745,22.35897200083059,6.0,6.0,0.125,"Model leans Home (H:0.39, D:0.27, A:0.34) with low confidence. Projected goals: Home 0.79 vs Away 1.35 (Total 2.13)."
+2026-05-13,LaLiga,25/26,Girona,Real Sociedad,H,0.6086792630937292,0.17344258662379256,0.21787815028247848,0.05,0.05,0.1,-13.355382153816663,7.0,0.0,-0.125,"Model leans Home (H:0.61, D:0.17, A:0.22) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-13,LaLiga,25/26,Osasuna,Atletico Madrid,H,0.623745837341027,0.19439711198887824,0.18185705067009517,0.05,0.05,0.1,-12.091325768355318,9.0,0.0,0.375,"Model leans Home (H:0.62, D:0.19, A:0.18) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-13,LaLiga,25/26,Real Madrid,Oviedo,H,0.832687957941656,0.10721696318127465,0.060095078877069406,2.323613642280656,0.40296924708377513,2.7265828893644315,200.135184873232,15.0,4.0,1.5,"Model leans Home (H:0.83, D:0.11, A:0.06) with high confidence. Projected goals: Home 2.32 vs Away 0.40 (Total 2.73).
+• Home side projects to create multiple clear chances."
+2026-05-13,LaLiga,25/26,Valencia,Rayo Vallecano,H,0.589450667723425,0.18163493200178626,0.22891440027478926,0.05,0.05,0.1,-23.537149719656554,9.0,0.0,0.125,"Model leans Home (H:0.59, D:0.18, A:0.23) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-13,LaLiga,25/26,Villarreal,Sevilla,H,0.5186020730378592,0.3606051782603273,0.12079274870181371,1.9518106643855149,1.3937282229965156,3.3455388873820304,107.34509765428061,4.0,5.0,0.625,"Model leans Home (H:0.52, D:0.36, A:0.12) with medium confidence. Projected goals: Home 1.95 vs Away 1.39 (Total 3.35).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Home side projects to create multiple clear chances.
+• Draw probability is material; game may stay level for long spells."
+2026-05-17,LaLiga,25/26,Athletic Club,Celta,D,0.30801201740715595,0.4131810871692537,0.2788068954235903,0.05,0.05,0.1,-12.664790989318817,0.0,8.0,-1.375,"Model leans Draw (H:0.31, D:0.41, A:0.28) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-05-17,LaLiga,25/26,Atletico Madrid,Girona,D,0.3845664662104421,0.3862245002685375,0.22920903352102048,0.05,0.05,0.1,13.355382153816663,0.0,7.0,-1.375,"Model leans Draw (H:0.38, D:0.39, A:0.23) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-05-17,LaLiga,25/26,Barcelona,Betis,H,0.47620737157270127,0.320928747343159,0.20286388108413958,2.286336418072945,1.5724316334072432,3.8587680514801885,69.02903686792138,12.0,9.0,1.625,"Model leans Home (H:0.48, D:0.32, A:0.20) with low confidence. Projected goals: Home 2.29 vs Away 1.57 (Total 3.86).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Home side projects to create multiple clear chances.
+• Away side carries genuine attacking threat.
+• Draw probability is material; game may stay level for long spells."
+2026-05-17,LaLiga,25/26,Elche,Getafe,H,0.4154876406557924,0.3009726771148286,0.283539682229379,1.026129559063691,0.9737620103473762,1.999891569411067,-19.325742847569018,2.0,6.0,-0.25,"Model leans Home (H:0.42, D:0.30, A:0.28) with low confidence. Projected goals: Home 1.03 vs Away 0.97 (Total 2.00).
+• Low-scoring profile: Under 2.5 goals lean.
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-17,LaLiga,25/26,Levante,Mallorca,H,0.3932370089346979,0.30854178176679875,0.29822120929850343,1.1149130310806958,1.897018970189702,3.011932001270398,-18.22362023997016,7.0,6.0,-0.5,"Model leans Home (H:0.39, D:0.31, A:0.30) with low confidence. Projected goals: Home 1.11 vs Away 1.90 (Total 3.01).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Away side carries genuine attacking threat."
+2026-05-17,LaLiga,25/26,Osasuna,Espanyol,H,0.623745837341027,0.19439711198887824,0.18185705067009517,0.05,0.05,0.1,-12.091325768355318,9.0,0.0,0.375,"Model leans Home (H:0.62, D:0.19, A:0.18) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-17,LaLiga,25/26,Oviedo,Alavés,H,0.5144691229028037,0.20336114038312286,0.2821697367140734,0.05,0.05,0.1,-71.72423586128457,4.0,0.0,-0.5,"Model leans Home (H:0.51, D:0.20, A:0.28) with medium confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-17,LaLiga,25/26,Rayo Vallecano,Villarreal,D,0.27402724206538553,0.3962387767580145,0.32973398117660024,0.05,0.05,0.1,-57.055227355243005,0.0,4.0,-1.375,"Model leans Draw (H:0.27, D:0.40, A:0.33) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-05-17,LaLiga,25/26,Real Sociedad,Valencia,D,0.37906386392561625,0.38919264457806557,0.231743491496318,0.05,0.05,0.1,23.537149719656554,0.0,9.0,-1.375,"Model leans Draw (H:0.38, D:0.39, A:0.23) with low confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-05-17,LaLiga,25/26,Sevilla,Real Madrid,A,0.09708833235187679,0.04061111044984685,0.8623005571982765,0.7419942723249154,3.3351007423117713,4.077095014636686,-178.70081931098503,5.0,15.0,0.125,"Model leans Away (H:0.10, D:0.04, A:0.86) with high confidence. Projected goals: Home 0.74 vs Away 3.34 (Total 4.08).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Away side carries genuine attacking threat."
+2026-05-24,LaLiga,25/26,Alavés,Rayo Vallecano,H,0.6250800875140681,0.20692470272569574,0.16799520976023607,0.05,0.05,0.1,0.0,0.0,0.0,-1.375,"Model leans Home (H:0.63, D:0.21, A:0.17) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-24,LaLiga,25/26,Betis,Levante,H,0.5974552266755028,0.31601941506878317,0.08652535825571393,1.8463073852295413,1.2466124661246614,3.0929198513542024,111.29068974834422,9.0,7.0,0.875,"Model leans Home (H:0.60, D:0.32, A:0.09) with medium confidence. Projected goals: Home 1.85 vs Away 1.25 (Total 3.09).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Home side projects to create multiple clear chances."
+2026-05-24,LaLiga,25/26,Celta,Sevilla,D,0.39017383460811433,0.4163380246681674,0.19348814072371873,1.5106151333696245,1.3858093126385809,2.896424446008205,62.95466128835642,8.0,5.0,0.125,"Model leans Draw (H:0.39, D:0.42, A:0.19) with low confidence. Projected goals: Home 1.51 vs Away 1.39 (Total 2.90).
+• Both teams have a decent scoring outlook (BTTS is plausible).
+• Expected goals are closely balanced — a draw or late swing is realistic.
+• Draw probability is material; game may stay level for long spells."
+2026-05-24,LaLiga,25/26,Espanyol,Real Sociedad,H,0.6250800875140681,0.20692470272569574,0.16799520976023607,0.05,0.05,0.1,0.0,0.0,0.0,-1.375,"Model leans Home (H:0.63, D:0.21, A:0.17) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-24,LaLiga,25/26,Getafe,Osasuna,A,0.38264225433126436,0.20181376833987413,0.41554397732886134,0.6015242242787154,1.2490761271249076,1.8506003514036231,-9.161871295174251,6.0,9.0,-0.125,"Model leans Away (H:0.38, D:0.20, A:0.42) with low confidence. Projected goals: Home 0.60 vs Away 1.25 (Total 1.85).
+• Low-scoring profile: Under 2.5 goals lean."
+2026-05-24,LaLiga,25/26,Girona,Elche,H,0.4191154754472655,0.3157155054762764,0.26516901907645785,0.8839463929284289,2.020905923344947,2.904852316273376,27.223557757281924,7.0,2.0,-0.125,"Model leans Home (H:0.42, D:0.32, A:0.27) with low confidence. Projected goals: Home 0.88 vs Away 2.02 (Total 2.90).
+• Away side carries genuine attacking threat."
+2026-05-24,LaLiga,25/26,Mallorca,Oviedo,H,0.46936852328624157,0.3212267192869759,0.20940475742678252,1.3336962438758846,0.7538802660753879,2.0875765099512726,28.11206679692441,6.0,4.0,0.625,"Model leans Home (H:0.47, D:0.32, A:0.21) with low confidence. Projected goals: Home 1.33 vs Away 0.75 (Total 2.09).
+• Draw probability is material; game may stay level for long spells."
+2026-05-24,LaLiga,25/26,Real Madrid,Athletic Club,H,0.8162382921223021,0.10592016946028605,0.07784153841741157,0.05,0.05,0.1,128.41094901194742,15.0,0.0,1.25,"Model leans Home (H:0.82, D:0.11, A:0.08) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."
+2026-05-24,LaLiga,25/26,Valencia,Barcelona,A,0.09494418112645647,0.128485125929064,0.77657069294448,0.7512248230811104,3.76940133037694,4.52062615345805,-142.02108703159183,9.0,12.0,0.125,"Model leans Away (H:0.09, D:0.13, A:0.78) with high confidence. Projected goals: Home 0.75 vs Away 3.77 (Total 4.52).
+• High-scoring profile: Over 2.5 goals looks plausible.
+• Away side carries genuine attacking threat."
+2026-05-24,LaLiga,25/26,Villarreal,Atletico Madrid,H,0.6615856823072351,0.22994925610614525,0.10846506158662006,0.05,0.05,0.1,57.055227355243005,4.0,0.0,0.625,"Model leans Home (H:0.66, D:0.23, A:0.11) with high confidence. Projected goals: Home 0.05 vs Away 0.05 (Total 0.10).
+• Low-scoring profile: Under 2.5 goals lean.
+• Chances may be limited for both teams (BTTS less likely).
+• Expected goals are closely balanced — a draw or late swing is realistic."

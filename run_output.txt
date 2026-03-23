@@ -1,0 +1,41 @@
+Feature rows (after dropping rows without odds): 1714
+Seasons: ['23/24', '24/25', '25/26']
+Leagues: ['EPL', 'LaLiga']
+Train rows (['23/24', '24/25']): 1318
+Test rows (['25/26']): 396
+
+=== Logistic Regression ===
+Macro F1: 0.44896517334711183
+              precision    recall  f1-score   support
+
+           A     0.4733    0.5167    0.4940       120
+           D     0.3659    0.1485    0.2113       101
+           H     0.5714    0.7314    0.6416       175
+
+    accuracy                         0.5177       396
+   macro avg     0.4702    0.4655    0.4490       396
+weighted avg     0.4893    0.5177    0.4871       396
+
+Confusion Matrix (rows=true H/D/A):
+[[128  16  31]
+ [ 48  15  38]
+ [ 48  10  62]]
+
+=== Random Forest (balanced) ===
+Macro F1: 0.4384148100079314
+              precision    recall  f1-score   support
+
+           A     0.4636    0.4250    0.4435       120
+           D     0.3051    0.1782    0.2250       101
+           H     0.5727    0.7429    0.6468       175
+
+    accuracy                         0.5025       396
+   macro avg     0.4471    0.4487    0.4384       396
+weighted avg     0.4714    0.5025    0.4776       396
+
+Confusion Matrix (rows=true H/D/A):
+[[130  21  24]
+ [ 48  18  35]
+ [ 49  20  51]]
+
+✅ Best model saved to models/best_model.pkl (logreg)

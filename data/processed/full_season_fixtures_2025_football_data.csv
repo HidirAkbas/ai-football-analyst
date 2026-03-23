@@ -1,0 +1,761 @@
+Date,League,Season,HomeTeam,AwayTeam,FTHG,FTAG,FTR,Status
+2025-08-15,EPL,2025,Liverpool FC,AFC Bournemouth,4.0,2.0,H,FINISHED
+2025-08-16,EPL,2025,Aston Villa FC,Newcastle United FC,0.0,0.0,D,FINISHED
+2025-08-16,EPL,2025,Brighton & Hove Albion FC,Fulham FC,1.0,1.0,D,FINISHED
+2025-08-16,EPL,2025,Sunderland AFC,West Ham United FC,3.0,0.0,H,FINISHED
+2025-08-16,EPL,2025,Tottenham Hotspur FC,Burnley FC,3.0,0.0,H,FINISHED
+2025-08-16,EPL,2025,Wolverhampton Wanderers FC,Manchester City FC,0.0,4.0,A,FINISHED
+2025-08-17,EPL,2025,Nottingham Forest FC,Brentford FC,3.0,1.0,H,FINISHED
+2025-08-17,EPL,2025,Chelsea FC,Crystal Palace FC,0.0,0.0,D,FINISHED
+2025-08-17,EPL,2025,Manchester United FC,Arsenal FC,0.0,1.0,A,FINISHED
+2025-08-18,EPL,2025,Leeds United FC,Everton FC,1.0,0.0,H,FINISHED
+2025-08-22,EPL,2025,West Ham United FC,Chelsea FC,1.0,5.0,A,FINISHED
+2025-08-23,EPL,2025,Manchester City FC,Tottenham Hotspur FC,0.0,2.0,A,FINISHED
+2025-08-23,EPL,2025,AFC Bournemouth,Wolverhampton Wanderers FC,1.0,0.0,H,FINISHED
+2025-08-23,EPL,2025,Brentford FC,Aston Villa FC,1.0,0.0,H,FINISHED
+2025-08-23,EPL,2025,Burnley FC,Sunderland AFC,2.0,0.0,H,FINISHED
+2025-08-23,EPL,2025,Arsenal FC,Leeds United FC,5.0,0.0,H,FINISHED
+2025-08-24,EPL,2025,Crystal Palace FC,Nottingham Forest FC,1.0,1.0,D,FINISHED
+2025-08-24,EPL,2025,Everton FC,Brighton & Hove Albion FC,2.0,0.0,H,FINISHED
+2025-08-24,EPL,2025,Fulham FC,Manchester United FC,1.0,1.0,D,FINISHED
+2025-08-25,EPL,2025,Newcastle United FC,Liverpool FC,2.0,3.0,A,FINISHED
+2025-08-30,EPL,2025,Chelsea FC,Fulham FC,2.0,0.0,H,FINISHED
+2025-08-30,EPL,2025,Sunderland AFC,Brentford FC,2.0,1.0,H,FINISHED
+2025-08-30,EPL,2025,Manchester United FC,Burnley FC,3.0,2.0,H,FINISHED
+2025-08-30,EPL,2025,Tottenham Hotspur FC,AFC Bournemouth,0.0,1.0,A,FINISHED
+2025-08-30,EPL,2025,Wolverhampton Wanderers FC,Everton FC,2.0,3.0,A,FINISHED
+2025-08-30,EPL,2025,Leeds United FC,Newcastle United FC,0.0,0.0,D,FINISHED
+2025-08-31,EPL,2025,Brighton & Hove Albion FC,Manchester City FC,2.0,1.0,H,FINISHED
+2025-08-31,EPL,2025,Nottingham Forest FC,West Ham United FC,0.0,3.0,A,FINISHED
+2025-08-31,EPL,2025,Liverpool FC,Arsenal FC,1.0,0.0,H,FINISHED
+2025-08-31,EPL,2025,Aston Villa FC,Crystal Palace FC,0.0,3.0,A,FINISHED
+2025-09-13,EPL,2025,Arsenal FC,Nottingham Forest FC,3.0,0.0,H,FINISHED
+2025-09-13,EPL,2025,AFC Bournemouth,Brighton & Hove Albion FC,2.0,1.0,H,FINISHED
+2025-09-13,EPL,2025,Crystal Palace FC,Sunderland AFC,0.0,0.0,D,FINISHED
+2025-09-13,EPL,2025,Everton FC,Aston Villa FC,0.0,0.0,D,FINISHED
+2025-09-13,EPL,2025,Fulham FC,Leeds United FC,1.0,0.0,H,FINISHED
+2025-09-13,EPL,2025,Newcastle United FC,Wolverhampton Wanderers FC,1.0,0.0,H,FINISHED
+2025-09-13,EPL,2025,West Ham United FC,Tottenham Hotspur FC,0.0,3.0,A,FINISHED
+2025-09-13,EPL,2025,Brentford FC,Chelsea FC,2.0,2.0,D,FINISHED
+2025-09-14,EPL,2025,Burnley FC,Liverpool FC,0.0,1.0,A,FINISHED
+2025-09-14,EPL,2025,Manchester City FC,Manchester United FC,3.0,0.0,H,FINISHED
+2025-09-20,EPL,2025,Liverpool FC,Everton FC,2.0,1.0,H,FINISHED
+2025-09-20,EPL,2025,Brighton & Hove Albion FC,Tottenham Hotspur FC,2.0,2.0,D,FINISHED
+2025-09-20,EPL,2025,Burnley FC,Nottingham Forest FC,1.0,1.0,D,FINISHED
+2025-09-20,EPL,2025,West Ham United FC,Crystal Palace FC,1.0,2.0,A,FINISHED
+2025-09-20,EPL,2025,Wolverhampton Wanderers FC,Leeds United FC,1.0,3.0,A,FINISHED
+2025-09-20,EPL,2025,Manchester United FC,Chelsea FC,2.0,1.0,H,FINISHED
+2025-09-20,EPL,2025,Fulham FC,Brentford FC,3.0,1.0,H,FINISHED
+2025-09-21,EPL,2025,AFC Bournemouth,Newcastle United FC,0.0,0.0,D,FINISHED
+2025-09-21,EPL,2025,Sunderland AFC,Aston Villa FC,1.0,1.0,D,FINISHED
+2025-09-21,EPL,2025,Arsenal FC,Manchester City FC,1.0,1.0,D,FINISHED
+2025-09-27,EPL,2025,Brentford FC,Manchester United FC,3.0,1.0,H,FINISHED
+2025-09-27,EPL,2025,Crystal Palace FC,Liverpool FC,2.0,1.0,H,FINISHED
+2025-09-27,EPL,2025,Chelsea FC,Brighton & Hove Albion FC,1.0,3.0,A,FINISHED
+2025-09-27,EPL,2025,Leeds United FC,AFC Bournemouth,2.0,2.0,D,FINISHED
+2025-09-27,EPL,2025,Manchester City FC,Burnley FC,5.0,1.0,H,FINISHED
+2025-09-27,EPL,2025,Nottingham Forest FC,Sunderland AFC,0.0,1.0,A,FINISHED
+2025-09-27,EPL,2025,Tottenham Hotspur FC,Wolverhampton Wanderers FC,1.0,1.0,D,FINISHED
+2025-09-28,EPL,2025,Aston Villa FC,Fulham FC,3.0,1.0,H,FINISHED
+2025-09-28,EPL,2025,Newcastle United FC,Arsenal FC,1.0,2.0,A,FINISHED
+2025-09-29,EPL,2025,Everton FC,West Ham United FC,1.0,1.0,D,FINISHED
+2025-10-03,EPL,2025,AFC Bournemouth,Fulham FC,3.0,1.0,H,FINISHED
+2025-10-04,EPL,2025,Leeds United FC,Tottenham Hotspur FC,1.0,2.0,A,FINISHED
+2025-10-04,EPL,2025,Arsenal FC,West Ham United FC,2.0,0.0,H,FINISHED
+2025-10-04,EPL,2025,Manchester United FC,Sunderland AFC,2.0,0.0,H,FINISHED
+2025-10-04,EPL,2025,Chelsea FC,Liverpool FC,2.0,1.0,H,FINISHED
+2025-10-05,EPL,2025,Aston Villa FC,Burnley FC,2.0,1.0,H,FINISHED
+2025-10-05,EPL,2025,Everton FC,Crystal Palace FC,2.0,1.0,H,FINISHED
+2025-10-05,EPL,2025,Newcastle United FC,Nottingham Forest FC,2.0,0.0,H,FINISHED
+2025-10-05,EPL,2025,Wolverhampton Wanderers FC,Brighton & Hove Albion FC,1.0,1.0,D,FINISHED
+2025-10-05,EPL,2025,Brentford FC,Manchester City FC,0.0,1.0,A,FINISHED
+2025-10-18,EPL,2025,Nottingham Forest FC,Chelsea FC,0.0,3.0,A,FINISHED
+2025-10-18,EPL,2025,Brighton & Hove Albion FC,Newcastle United FC,2.0,1.0,H,FINISHED
+2025-10-18,EPL,2025,Crystal Palace FC,AFC Bournemouth,3.0,3.0,D,FINISHED
+2025-10-18,EPL,2025,Burnley FC,Leeds United FC,2.0,0.0,H,FINISHED
+2025-10-18,EPL,2025,Manchester City FC,Everton FC,2.0,0.0,H,FINISHED
+2025-10-18,EPL,2025,Sunderland AFC,Wolverhampton Wanderers FC,2.0,0.0,H,FINISHED
+2025-10-18,EPL,2025,Fulham FC,Arsenal FC,0.0,1.0,A,FINISHED
+2025-10-19,EPL,2025,Tottenham Hotspur FC,Aston Villa FC,1.0,2.0,A,FINISHED
+2025-10-19,EPL,2025,Liverpool FC,Manchester United FC,1.0,2.0,A,FINISHED
+2025-10-20,EPL,2025,West Ham United FC,Brentford FC,0.0,2.0,A,FINISHED
+2025-10-24,EPL,2025,Leeds United FC,West Ham United FC,2.0,1.0,H,FINISHED
+2025-10-25,EPL,2025,Chelsea FC,Sunderland AFC,1.0,2.0,A,FINISHED
+2025-10-25,EPL,2025,Newcastle United FC,Fulham FC,2.0,1.0,H,FINISHED
+2025-10-25,EPL,2025,Manchester United FC,Brighton & Hove Albion FC,4.0,2.0,H,FINISHED
+2025-10-25,EPL,2025,Brentford FC,Liverpool FC,3.0,2.0,H,FINISHED
+2025-10-26,EPL,2025,AFC Bournemouth,Nottingham Forest FC,2.0,0.0,H,FINISHED
+2025-10-26,EPL,2025,Aston Villa FC,Manchester City FC,1.0,0.0,H,FINISHED
+2025-10-26,EPL,2025,Arsenal FC,Crystal Palace FC,1.0,0.0,H,FINISHED
+2025-10-26,EPL,2025,Wolverhampton Wanderers FC,Burnley FC,2.0,3.0,A,FINISHED
+2025-10-26,EPL,2025,Everton FC,Tottenham Hotspur FC,0.0,3.0,A,FINISHED
+2025-11-01,EPL,2025,Brighton & Hove Albion FC,Leeds United FC,3.0,0.0,H,FINISHED
+2025-11-01,EPL,2025,Crystal Palace FC,Brentford FC,2.0,0.0,H,FINISHED
+2025-11-01,EPL,2025,Burnley FC,Arsenal FC,0.0,2.0,A,FINISHED
+2025-11-01,EPL,2025,Fulham FC,Wolverhampton Wanderers FC,3.0,0.0,H,FINISHED
+2025-11-01,EPL,2025,Nottingham Forest FC,Manchester United FC,2.0,2.0,D,FINISHED
+2025-11-01,EPL,2025,Tottenham Hotspur FC,Chelsea FC,0.0,1.0,A,FINISHED
+2025-11-01,EPL,2025,Liverpool FC,Aston Villa FC,2.0,0.0,H,FINISHED
+2025-11-02,EPL,2025,West Ham United FC,Newcastle United FC,3.0,1.0,H,FINISHED
+2025-11-02,EPL,2025,Manchester City FC,AFC Bournemouth,3.0,1.0,H,FINISHED
+2025-11-03,EPL,2025,Sunderland AFC,Everton FC,1.0,1.0,D,FINISHED
+2025-11-08,EPL,2025,Tottenham Hotspur FC,Manchester United FC,2.0,2.0,D,FINISHED
+2025-11-08,EPL,2025,Everton FC,Fulham FC,2.0,0.0,H,FINISHED
+2025-11-08,EPL,2025,West Ham United FC,Burnley FC,3.0,2.0,H,FINISHED
+2025-11-08,EPL,2025,Sunderland AFC,Arsenal FC,2.0,2.0,D,FINISHED
+2025-11-08,EPL,2025,Chelsea FC,Wolverhampton Wanderers FC,3.0,0.0,H,FINISHED
+2025-11-09,EPL,2025,Aston Villa FC,AFC Bournemouth,4.0,0.0,H,FINISHED
+2025-11-09,EPL,2025,Crystal Palace FC,Brighton & Hove Albion FC,0.0,0.0,D,FINISHED
+2025-11-09,EPL,2025,Brentford FC,Newcastle United FC,3.0,1.0,H,FINISHED
+2025-11-09,EPL,2025,Nottingham Forest FC,Leeds United FC,3.0,1.0,H,FINISHED
+2025-11-09,EPL,2025,Manchester City FC,Liverpool FC,3.0,0.0,H,FINISHED
+2025-11-22,EPL,2025,Burnley FC,Chelsea FC,0.0,2.0,A,FINISHED
+2025-11-22,EPL,2025,AFC Bournemouth,West Ham United FC,2.0,2.0,D,FINISHED
+2025-11-22,EPL,2025,Brighton & Hove Albion FC,Brentford FC,2.0,1.0,H,FINISHED
+2025-11-22,EPL,2025,Fulham FC,Sunderland AFC,1.0,0.0,H,FINISHED
+2025-11-22,EPL,2025,Liverpool FC,Nottingham Forest FC,0.0,3.0,A,FINISHED
+2025-11-22,EPL,2025,Wolverhampton Wanderers FC,Crystal Palace FC,0.0,2.0,A,FINISHED
+2025-11-22,EPL,2025,Newcastle United FC,Manchester City FC,2.0,1.0,H,FINISHED
+2025-11-23,EPL,2025,Leeds United FC,Aston Villa FC,1.0,2.0,A,FINISHED
+2025-11-23,EPL,2025,Arsenal FC,Tottenham Hotspur FC,4.0,1.0,H,FINISHED
+2025-11-24,EPL,2025,Manchester United FC,Everton FC,0.0,1.0,A,FINISHED
+2025-11-29,EPL,2025,Sunderland AFC,AFC Bournemouth,3.0,2.0,H,FINISHED
+2025-11-29,EPL,2025,Brentford FC,Burnley FC,3.0,1.0,H,FINISHED
+2025-11-29,EPL,2025,Manchester City FC,Leeds United FC,3.0,2.0,H,FINISHED
+2025-11-29,EPL,2025,Everton FC,Newcastle United FC,1.0,4.0,A,FINISHED
+2025-11-29,EPL,2025,Tottenham Hotspur FC,Fulham FC,1.0,2.0,A,FINISHED
+2025-11-30,EPL,2025,Crystal Palace FC,Manchester United FC,1.0,2.0,A,FINISHED
+2025-11-30,EPL,2025,Aston Villa FC,Wolverhampton Wanderers FC,1.0,0.0,H,FINISHED
+2025-11-30,EPL,2025,Nottingham Forest FC,Brighton & Hove Albion FC,0.0,2.0,A,FINISHED
+2025-11-30,EPL,2025,West Ham United FC,Liverpool FC,0.0,2.0,A,FINISHED
+2025-11-30,EPL,2025,Chelsea FC,Arsenal FC,1.0,1.0,D,FINISHED
+2025-12-02,EPL,2025,AFC Bournemouth,Everton FC,0.0,1.0,A,FINISHED
+2025-12-02,EPL,2025,Fulham FC,Manchester City FC,4.0,5.0,A,FINISHED
+2025-12-02,EPL,2025,Newcastle United FC,Tottenham Hotspur FC,2.0,2.0,D,FINISHED
+2025-12-03,EPL,2025,Brighton & Hove Albion FC,Aston Villa FC,3.0,4.0,A,FINISHED
+2025-12-03,EPL,2025,Arsenal FC,Brentford FC,2.0,0.0,H,FINISHED
+2025-12-03,EPL,2025,Burnley FC,Crystal Palace FC,0.0,1.0,A,FINISHED
+2025-12-03,EPL,2025,Wolverhampton Wanderers FC,Nottingham Forest FC,0.0,1.0,A,FINISHED
+2025-12-03,EPL,2025,Liverpool FC,Sunderland AFC,1.0,1.0,D,FINISHED
+2025-12-03,EPL,2025,Leeds United FC,Chelsea FC,3.0,1.0,H,FINISHED
+2025-12-04,EPL,2025,Manchester United FC,West Ham United FC,1.0,1.0,D,FINISHED
+2025-12-06,EPL,2025,Aston Villa FC,Arsenal FC,2.0,1.0,H,FINISHED
+2025-12-06,EPL,2025,AFC Bournemouth,Chelsea FC,0.0,0.0,D,FINISHED
+2025-12-06,EPL,2025,Everton FC,Nottingham Forest FC,3.0,0.0,H,FINISHED
+2025-12-06,EPL,2025,Manchester City FC,Sunderland AFC,3.0,0.0,H,FINISHED
+2025-12-06,EPL,2025,Newcastle United FC,Burnley FC,2.0,1.0,H,FINISHED
+2025-12-06,EPL,2025,Tottenham Hotspur FC,Brentford FC,2.0,0.0,H,FINISHED
+2025-12-06,EPL,2025,Leeds United FC,Liverpool FC,3.0,3.0,D,FINISHED
+2025-12-07,EPL,2025,Brighton & Hove Albion FC,West Ham United FC,1.0,1.0,D,FINISHED
+2025-12-07,EPL,2025,Fulham FC,Crystal Palace FC,1.0,2.0,A,FINISHED
+2025-12-08,EPL,2025,Wolverhampton Wanderers FC,Manchester United FC,1.0,4.0,A,FINISHED
+2025-12-13,EPL,2025,Chelsea FC,Everton FC,2.0,0.0,H,FINISHED
+2025-12-13,EPL,2025,Liverpool FC,Brighton & Hove Albion FC,2.0,0.0,H,FINISHED
+2025-12-13,EPL,2025,Burnley FC,Fulham FC,2.0,3.0,A,FINISHED
+2025-12-13,EPL,2025,Arsenal FC,Wolverhampton Wanderers FC,2.0,1.0,H,FINISHED
+2025-12-14,EPL,2025,Sunderland AFC,Newcastle United FC,1.0,0.0,H,FINISHED
+2025-12-14,EPL,2025,Crystal Palace FC,Manchester City FC,0.0,3.0,A,FINISHED
+2025-12-14,EPL,2025,Nottingham Forest FC,Tottenham Hotspur FC,3.0,0.0,H,FINISHED
+2025-12-14,EPL,2025,West Ham United FC,Aston Villa FC,2.0,3.0,A,FINISHED
+2025-12-14,EPL,2025,Brentford FC,Leeds United FC,1.0,1.0,D,FINISHED
+2025-12-15,EPL,2025,Manchester United FC,AFC Bournemouth,4.0,4.0,D,FINISHED
+2025-12-20,EPL,2025,Newcastle United FC,Chelsea FC,2.0,2.0,D,FINISHED
+2025-12-20,EPL,2025,AFC Bournemouth,Burnley FC,1.0,1.0,D,FINISHED
+2025-12-20,EPL,2025,Brighton & Hove Albion FC,Sunderland AFC,0.0,0.0,D,FINISHED
+2025-12-20,EPL,2025,Manchester City FC,West Ham United FC,3.0,0.0,H,FINISHED
+2025-12-20,EPL,2025,Wolverhampton Wanderers FC,Brentford FC,0.0,2.0,A,FINISHED
+2025-12-20,EPL,2025,Tottenham Hotspur FC,Liverpool FC,1.0,2.0,A,FINISHED
+2025-12-20,EPL,2025,Everton FC,Arsenal FC,0.0,1.0,A,FINISHED
+2025-12-20,EPL,2025,Leeds United FC,Crystal Palace FC,4.0,1.0,H,FINISHED
+2025-12-21,EPL,2025,Aston Villa FC,Manchester United FC,2.0,1.0,H,FINISHED
+2025-12-22,EPL,2025,Fulham FC,Nottingham Forest FC,1.0,0.0,H,FINISHED
+2025-12-26,EPL,2025,Manchester United FC,Newcastle United FC,1.0,0.0,H,FINISHED
+2025-12-27,EPL,2025,Nottingham Forest FC,Manchester City FC,1.0,2.0,A,FINISHED
+2025-12-27,EPL,2025,Arsenal FC,Brighton & Hove Albion FC,2.0,1.0,H,FINISHED
+2025-12-27,EPL,2025,Brentford FC,AFC Bournemouth,4.0,1.0,H,FINISHED
+2025-12-27,EPL,2025,Burnley FC,Everton FC,0.0,0.0,D,FINISHED
+2025-12-27,EPL,2025,Liverpool FC,Wolverhampton Wanderers FC,2.0,1.0,H,FINISHED
+2025-12-27,EPL,2025,West Ham United FC,Fulham FC,0.0,1.0,A,FINISHED
+2025-12-27,EPL,2025,Chelsea FC,Aston Villa FC,1.0,2.0,A,FINISHED
+2025-12-28,EPL,2025,Sunderland AFC,Leeds United FC,1.0,1.0,D,FINISHED
+2025-12-28,EPL,2025,Crystal Palace FC,Tottenham Hotspur FC,0.0,1.0,A,FINISHED
+2025-12-30,EPL,2025,Burnley FC,Newcastle United FC,1.0,3.0,A,FINISHED
+2025-12-30,EPL,2025,Chelsea FC,AFC Bournemouth,2.0,2.0,D,FINISHED
+2025-12-30,EPL,2025,Nottingham Forest FC,Everton FC,0.0,2.0,A,FINISHED
+2025-12-30,EPL,2025,West Ham United FC,Brighton & Hove Albion FC,2.0,2.0,D,FINISHED
+2025-12-30,EPL,2025,Arsenal FC,Aston Villa FC,4.0,1.0,H,FINISHED
+2025-12-30,EPL,2025,Manchester United FC,Wolverhampton Wanderers FC,1.0,1.0,D,FINISHED
+2026-01-01,EPL,2025,Crystal Palace FC,Fulham FC,1.0,1.0,D,FINISHED
+2026-01-01,EPL,2025,Liverpool FC,Leeds United FC,0.0,0.0,D,FINISHED
+2026-01-01,EPL,2025,Sunderland AFC,Manchester City FC,0.0,0.0,D,FINISHED
+2026-01-01,EPL,2025,Brentford FC,Tottenham Hotspur FC,0.0,0.0,D,FINISHED
+2026-01-03,EPL,2025,Aston Villa FC,Nottingham Forest FC,3.0,1.0,H,FINISHED
+2026-01-03,EPL,2025,Brighton & Hove Albion FC,Burnley FC,2.0,0.0,H,FINISHED
+2026-01-03,EPL,2025,Wolverhampton Wanderers FC,West Ham United FC,3.0,0.0,H,FINISHED
+2026-01-03,EPL,2025,AFC Bournemouth,Arsenal FC,2.0,3.0,A,FINISHED
+2026-01-04,EPL,2025,Leeds United FC,Manchester United FC,1.0,1.0,D,FINISHED
+2026-01-04,EPL,2025,Everton FC,Brentford FC,2.0,4.0,A,FINISHED
+2026-01-04,EPL,2025,Newcastle United FC,Crystal Palace FC,2.0,0.0,H,FINISHED
+2026-01-04,EPL,2025,Tottenham Hotspur FC,Sunderland AFC,1.0,1.0,D,FINISHED
+2026-01-04,EPL,2025,Fulham FC,Liverpool FC,2.0,2.0,D,FINISHED
+2026-01-04,EPL,2025,Manchester City FC,Chelsea FC,1.0,1.0,D,FINISHED
+2026-01-06,EPL,2025,West Ham United FC,Nottingham Forest FC,1.0,2.0,A,FINISHED
+2026-01-07,EPL,2025,AFC Bournemouth,Tottenham Hotspur FC,3.0,2.0,H,FINISHED
+2026-01-07,EPL,2025,Crystal Palace FC,Aston Villa FC,0.0,0.0,D,FINISHED
+2026-01-07,EPL,2025,Brentford FC,Sunderland AFC,3.0,0.0,H,FINISHED
+2026-01-07,EPL,2025,Everton FC,Wolverhampton Wanderers FC,1.0,1.0,D,FINISHED
+2026-01-07,EPL,2025,Fulham FC,Chelsea FC,2.0,1.0,H,FINISHED
+2026-01-07,EPL,2025,Manchester City FC,Brighton & Hove Albion FC,1.0,1.0,D,FINISHED
+2026-01-07,EPL,2025,Burnley FC,Manchester United FC,2.0,2.0,D,FINISHED
+2026-01-07,EPL,2025,Newcastle United FC,Leeds United FC,4.0,3.0,H,FINISHED
+2026-01-08,EPL,2025,Arsenal FC,Liverpool FC,0.0,0.0,D,FINISHED
+2026-01-17,EPL,2025,Manchester United FC,Manchester City FC,2.0,0.0,H,FINISHED
+2026-01-17,EPL,2025,Sunderland AFC,Crystal Palace FC,2.0,1.0,H,FINISHED
+2026-01-17,EPL,2025,Chelsea FC,Brentford FC,2.0,0.0,H,FINISHED
+2026-01-17,EPL,2025,Liverpool FC,Burnley FC,1.0,1.0,D,FINISHED
+2026-01-17,EPL,2025,Leeds United FC,Fulham FC,1.0,0.0,H,FINISHED
+2026-01-17,EPL,2025,Tottenham Hotspur FC,West Ham United FC,1.0,2.0,A,FINISHED
+2026-01-17,EPL,2025,Nottingham Forest FC,Arsenal FC,0.0,0.0,D,FINISHED
+2026-01-18,EPL,2025,Wolverhampton Wanderers FC,Newcastle United FC,0.0,0.0,D,FINISHED
+2026-01-18,EPL,2025,Aston Villa FC,Everton FC,0.0,1.0,A,FINISHED
+2026-01-19,EPL,2025,Brighton & Hove Albion FC,AFC Bournemouth,1.0,1.0,D,FINISHED
+2026-01-24,EPL,2025,West Ham United FC,Sunderland AFC,3.0,1.0,H,FINISHED
+2026-01-24,EPL,2025,Burnley FC,Tottenham Hotspur FC,2.0,2.0,D,FINISHED
+2026-01-24,EPL,2025,Fulham FC,Brighton & Hove Albion FC,2.0,1.0,H,FINISHED
+2026-01-24,EPL,2025,Manchester City FC,Wolverhampton Wanderers FC,2.0,0.0,H,FINISHED
+2026-01-24,EPL,2025,AFC Bournemouth,Liverpool FC,3.0,2.0,H,FINISHED
+2026-01-25,EPL,2025,Crystal Palace FC,Chelsea FC,1.0,3.0,A,FINISHED
+2026-01-25,EPL,2025,Brentford FC,Nottingham Forest FC,0.0,2.0,A,FINISHED
+2026-01-25,EPL,2025,Newcastle United FC,Aston Villa FC,0.0,2.0,A,FINISHED
+2026-01-25,EPL,2025,Arsenal FC,Manchester United FC,2.0,3.0,A,FINISHED
+2026-01-26,EPL,2025,Everton FC,Leeds United FC,1.0,1.0,D,FINISHED
+2026-01-31,EPL,2025,Brighton & Hove Albion FC,Everton FC,1.0,1.0,D,FINISHED
+2026-01-31,EPL,2025,Leeds United FC,Arsenal FC,0.0,4.0,A,FINISHED
+2026-01-31,EPL,2025,Wolverhampton Wanderers FC,AFC Bournemouth,0.0,2.0,A,FINISHED
+2026-01-31,EPL,2025,Chelsea FC,West Ham United FC,3.0,2.0,H,FINISHED
+2026-01-31,EPL,2025,Liverpool FC,Newcastle United FC,4.0,1.0,H,FINISHED
+2026-02-01,EPL,2025,Aston Villa FC,Brentford FC,0.0,1.0,A,FINISHED
+2026-02-01,EPL,2025,Manchester United FC,Fulham FC,3.0,2.0,H,FINISHED
+2026-02-01,EPL,2025,Nottingham Forest FC,Crystal Palace FC,1.0,1.0,D,FINISHED
+2026-02-01,EPL,2025,Tottenham Hotspur FC,Manchester City FC,2.0,2.0,D,FINISHED
+2026-02-02,EPL,2025,Sunderland AFC,Burnley FC,3.0,0.0,H,FINISHED
+2026-02-06,EPL,2025,Leeds United FC,Nottingham Forest FC,3.0,1.0,H,FINISHED
+2026-02-07,EPL,2025,Manchester United FC,Tottenham Hotspur FC,2.0,0.0,H,FINISHED
+2026-02-07,EPL,2025,AFC Bournemouth,Aston Villa FC,1.0,1.0,D,FINISHED
+2026-02-07,EPL,2025,Arsenal FC,Sunderland AFC,3.0,0.0,H,FINISHED
+2026-02-07,EPL,2025,Burnley FC,West Ham United FC,0.0,2.0,A,FINISHED
+2026-02-07,EPL,2025,Fulham FC,Everton FC,1.0,2.0,A,FINISHED
+2026-02-07,EPL,2025,Wolverhampton Wanderers FC,Chelsea FC,1.0,3.0,A,FINISHED
+2026-02-07,EPL,2025,Newcastle United FC,Brentford FC,2.0,3.0,A,FINISHED
+2026-02-08,EPL,2025,Brighton & Hove Albion FC,Crystal Palace FC,0.0,1.0,A,FINISHED
+2026-02-08,EPL,2025,Liverpool FC,Manchester City FC,1.0,2.0,A,FINISHED
+2026-02-10,EPL,2025,Chelsea FC,Leeds United FC,2.0,2.0,D,FINISHED
+2026-02-10,EPL,2025,Everton FC,AFC Bournemouth,1.0,2.0,A,FINISHED
+2026-02-10,EPL,2025,Tottenham Hotspur FC,Newcastle United FC,1.0,2.0,A,FINISHED
+2026-02-10,EPL,2025,West Ham United FC,Manchester United FC,1.0,1.0,D,FINISHED
+2026-02-11,EPL,2025,Aston Villa FC,Brighton & Hove Albion FC,1.0,0.0,H,FINISHED
+2026-02-11,EPL,2025,Manchester City FC,Fulham FC,3.0,0.0,H,FINISHED
+2026-02-11,EPL,2025,Nottingham Forest FC,Wolverhampton Wanderers FC,0.0,0.0,D,FINISHED
+2026-02-11,EPL,2025,Crystal Palace FC,Burnley FC,2.0,3.0,A,FINISHED
+2026-02-11,EPL,2025,Sunderland AFC,Liverpool FC,0.0,1.0,A,FINISHED
+2026-02-12,EPL,2025,Brentford FC,Arsenal FC,1.0,1.0,D,FINISHED
+2026-02-18,EPL,2025,Wolverhampton Wanderers FC,Arsenal FC,2.0,2.0,D,FINISHED
+2026-02-21,EPL,2025,Aston Villa FC,Leeds United FC,1.0,1.0,D,FINISHED
+2026-02-21,EPL,2025,Brentford FC,Brighton & Hove Albion FC,0.0,2.0,A,FINISHED
+2026-02-21,EPL,2025,Chelsea FC,Burnley FC,1.0,1.0,D,FINISHED
+2026-02-21,EPL,2025,West Ham United FC,AFC Bournemouth,0.0,0.0,D,FINISHED
+2026-02-21,EPL,2025,Manchester City FC,Newcastle United FC,2.0,1.0,H,FINISHED
+2026-02-22,EPL,2025,Sunderland AFC,Fulham FC,1.0,3.0,A,FINISHED
+2026-02-22,EPL,2025,Crystal Palace FC,Wolverhampton Wanderers FC,1.0,0.0,H,FINISHED
+2026-02-22,EPL,2025,Nottingham Forest FC,Liverpool FC,0.0,1.0,A,FINISHED
+2026-02-22,EPL,2025,Tottenham Hotspur FC,Arsenal FC,1.0,4.0,A,FINISHED
+2026-02-23,EPL,2025,Everton FC,Manchester United FC,0.0,1.0,A,FINISHED
+2026-02-27,EPL,2025,Wolverhampton Wanderers FC,Aston Villa FC,2.0,0.0,H,FINISHED
+2026-02-28,EPL,2025,AFC Bournemouth,Sunderland AFC,1.0,1.0,D,FINISHED
+2026-02-28,EPL,2025,Burnley FC,Brentford FC,3.0,4.0,A,FINISHED
+2026-02-28,EPL,2025,Liverpool FC,West Ham United FC,5.0,2.0,H,FINISHED
+2026-02-28,EPL,2025,Newcastle United FC,Everton FC,2.0,3.0,A,FINISHED
+2026-02-28,EPL,2025,Leeds United FC,Manchester City FC,0.0,1.0,A,FINISHED
+2026-03-01,EPL,2025,Brighton & Hove Albion FC,Nottingham Forest FC,2.0,1.0,H,FINISHED
+2026-03-01,EPL,2025,Fulham FC,Tottenham Hotspur FC,2.0,1.0,H,FINISHED
+2026-03-01,EPL,2025,Manchester United FC,Crystal Palace FC,2.0,1.0,H,FINISHED
+2026-03-01,EPL,2025,Arsenal FC,Chelsea FC,2.0,1.0,H,FINISHED
+2026-03-03,EPL,2025,AFC Bournemouth,Brentford FC,,,,TIMED
+2026-03-03,EPL,2025,Everton FC,Burnley FC,,,,TIMED
+2026-03-03,EPL,2025,Leeds United FC,Sunderland AFC,,,,TIMED
+2026-03-03,EPL,2025,Wolverhampton Wanderers FC,Liverpool FC,,,,TIMED
+2026-03-04,EPL,2025,Aston Villa FC,Chelsea FC,,,,TIMED
+2026-03-04,EPL,2025,Brighton & Hove Albion FC,Arsenal FC,,,,TIMED
+2026-03-04,EPL,2025,Fulham FC,West Ham United FC,,,,TIMED
+2026-03-04,EPL,2025,Manchester City FC,Nottingham Forest FC,,,,TIMED
+2026-03-04,EPL,2025,Newcastle United FC,Manchester United FC,,,,TIMED
+2026-03-05,EPL,2025,Tottenham Hotspur FC,Crystal Palace FC,,,,TIMED
+2026-03-14,EPL,2025,Sunderland AFC,Brighton & Hove Albion FC,,,,TIMED
+2026-03-14,EPL,2025,Burnley FC,AFC Bournemouth,,,,TIMED
+2026-03-14,EPL,2025,Arsenal FC,Everton FC,,,,TIMED
+2026-03-14,EPL,2025,Chelsea FC,Newcastle United FC,,,,TIMED
+2026-03-14,EPL,2025,West Ham United FC,Manchester City FC,,,,TIMED
+2026-03-15,EPL,2025,Crystal Palace FC,Leeds United FC,,,,TIMED
+2026-03-15,EPL,2025,Manchester United FC,Aston Villa FC,,,,TIMED
+2026-03-15,EPL,2025,Nottingham Forest FC,Fulham FC,,,,TIMED
+2026-03-15,EPL,2025,Liverpool FC,Tottenham Hotspur FC,,,,TIMED
+2026-03-16,EPL,2025,Brentford FC,Wolverhampton Wanderers FC,,,,TIMED
+2026-03-20,EPL,2025,AFC Bournemouth,Manchester United FC,,,,TIMED
+2026-03-21,EPL,2025,Manchester City FC,Crystal Palace FC,,,,POSTPONED
+2026-03-21,EPL,2025,Brighton & Hove Albion FC,Liverpool FC,,,,TIMED
+2026-03-21,EPL,2025,Fulham FC,Burnley FC,,,,TIMED
+2026-03-21,EPL,2025,Everton FC,Chelsea FC,,,,TIMED
+2026-03-21,EPL,2025,Leeds United FC,Brentford FC,,,,TIMED
+2026-03-22,EPL,2025,Newcastle United FC,Sunderland AFC,,,,TIMED
+2026-03-22,EPL,2025,Aston Villa FC,West Ham United FC,,,,TIMED
+2026-03-22,EPL,2025,Tottenham Hotspur FC,Nottingham Forest FC,,,,TIMED
+2026-04-11,EPL,2025,Sunderland AFC,Tottenham Hotspur FC,,,,TIMED
+2026-04-11,EPL,2025,Crystal Palace FC,Newcastle United FC,,,,TIMED
+2026-04-11,EPL,2025,Arsenal FC,AFC Bournemouth,,,,TIMED
+2026-04-11,EPL,2025,Brentford FC,Everton FC,,,,TIMED
+2026-04-11,EPL,2025,Burnley FC,Brighton & Hove Albion FC,,,,TIMED
+2026-04-11,EPL,2025,Chelsea FC,Manchester City FC,,,,TIMED
+2026-04-11,EPL,2025,Liverpool FC,Fulham FC,,,,TIMED
+2026-04-11,EPL,2025,Manchester United FC,Leeds United FC,,,,TIMED
+2026-04-11,EPL,2025,Nottingham Forest FC,Aston Villa FC,,,,TIMED
+2026-04-11,EPL,2025,West Ham United FC,Wolverhampton Wanderers FC,,,,TIMED
+2026-04-18,EPL,2025,Newcastle United FC,AFC Bournemouth,,,,TIMED
+2026-04-18,EPL,2025,Nottingham Forest FC,Burnley FC,,,,TIMED
+2026-04-18,EPL,2025,Tottenham Hotspur FC,Brighton & Hove Albion FC,,,,TIMED
+2026-04-18,EPL,2025,Aston Villa FC,Sunderland AFC,,,,TIMED
+2026-04-18,EPL,2025,Crystal Palace FC,West Ham United FC,,,,TIMED
+2026-04-18,EPL,2025,Brentford FC,Fulham FC,,,,TIMED
+2026-04-18,EPL,2025,Chelsea FC,Manchester United FC,,,,TIMED
+2026-04-18,EPL,2025,Everton FC,Liverpool FC,,,,TIMED
+2026-04-18,EPL,2025,Leeds United FC,Wolverhampton Wanderers FC,,,,TIMED
+2026-04-18,EPL,2025,Manchester City FC,Arsenal FC,,,,TIMED
+2026-04-25,EPL,2025,AFC Bournemouth,Leeds United FC,,,,TIMED
+2026-04-25,EPL,2025,Sunderland AFC,Nottingham Forest FC,,,,TIMED
+2026-04-25,EPL,2025,Brighton & Hove Albion FC,Chelsea FC,,,,TIMED
+2026-04-25,EPL,2025,Arsenal FC,Newcastle United FC,,,,TIMED
+2026-04-25,EPL,2025,Burnley FC,Manchester City FC,,,,TIMED
+2026-04-25,EPL,2025,Fulham FC,Aston Villa FC,,,,TIMED
+2026-04-25,EPL,2025,Liverpool FC,Crystal Palace FC,,,,TIMED
+2026-04-25,EPL,2025,Manchester United FC,Brentford FC,,,,TIMED
+2026-04-25,EPL,2025,West Ham United FC,Everton FC,,,,TIMED
+2026-04-25,EPL,2025,Wolverhampton Wanderers FC,Tottenham Hotspur FC,,,,TIMED
+2026-05-02,EPL,2025,AFC Bournemouth,Crystal Palace FC,,,,TIMED
+2026-05-02,EPL,2025,Aston Villa FC,Tottenham Hotspur FC,,,,TIMED
+2026-05-02,EPL,2025,Arsenal FC,Fulham FC,,,,TIMED
+2026-05-02,EPL,2025,Brentford FC,West Ham United FC,,,,TIMED
+2026-05-02,EPL,2025,Chelsea FC,Nottingham Forest FC,,,,TIMED
+2026-05-02,EPL,2025,Everton FC,Manchester City FC,,,,TIMED
+2026-05-02,EPL,2025,Leeds United FC,Burnley FC,,,,TIMED
+2026-05-02,EPL,2025,Manchester United FC,Liverpool FC,,,,TIMED
+2026-05-02,EPL,2025,Newcastle United FC,Brighton & Hove Albion FC,,,,TIMED
+2026-05-02,EPL,2025,Wolverhampton Wanderers FC,Sunderland AFC,,,,TIMED
+2026-05-09,EPL,2025,Sunderland AFC,Manchester United FC,,,,TIMED
+2026-05-09,EPL,2025,Brighton & Hove Albion FC,Wolverhampton Wanderers FC,,,,TIMED
+2026-05-09,EPL,2025,Crystal Palace FC,Everton FC,,,,TIMED
+2026-05-09,EPL,2025,Burnley FC,Aston Villa FC,,,,TIMED
+2026-05-09,EPL,2025,Fulham FC,AFC Bournemouth,,,,TIMED
+2026-05-09,EPL,2025,Liverpool FC,Chelsea FC,,,,TIMED
+2026-05-09,EPL,2025,Manchester City FC,Brentford FC,,,,TIMED
+2026-05-09,EPL,2025,Nottingham Forest FC,Newcastle United FC,,,,TIMED
+2026-05-09,EPL,2025,Tottenham Hotspur FC,Leeds United FC,,,,TIMED
+2026-05-09,EPL,2025,West Ham United FC,Arsenal FC,,,,TIMED
+2026-05-17,EPL,2025,AFC Bournemouth,Manchester City FC,,,,TIMED
+2026-05-17,EPL,2025,Aston Villa FC,Liverpool FC,,,,TIMED
+2026-05-17,EPL,2025,Arsenal FC,Burnley FC,,,,TIMED
+2026-05-17,EPL,2025,Brentford FC,Crystal Palace FC,,,,TIMED
+2026-05-17,EPL,2025,Chelsea FC,Tottenham Hotspur FC,,,,TIMED
+2026-05-17,EPL,2025,Everton FC,Sunderland AFC,,,,TIMED
+2026-05-17,EPL,2025,Leeds United FC,Brighton & Hove Albion FC,,,,TIMED
+2026-05-17,EPL,2025,Manchester United FC,Nottingham Forest FC,,,,TIMED
+2026-05-17,EPL,2025,Newcastle United FC,West Ham United FC,,,,TIMED
+2026-05-17,EPL,2025,Wolverhampton Wanderers FC,Fulham FC,,,,TIMED
+2026-05-24,EPL,2025,Sunderland AFC,Chelsea FC,,,,TIMED
+2026-05-24,EPL,2025,Brighton & Hove Albion FC,Manchester United FC,,,,TIMED
+2026-05-24,EPL,2025,Crystal Palace FC,Arsenal FC,,,,TIMED
+2026-05-24,EPL,2025,Burnley FC,Wolverhampton Wanderers FC,,,,TIMED
+2026-05-24,EPL,2025,Fulham FC,Newcastle United FC,,,,TIMED
+2026-05-24,EPL,2025,Liverpool FC,Brentford FC,,,,TIMED
+2026-05-24,EPL,2025,Manchester City FC,Aston Villa FC,,,,TIMED
+2026-05-24,EPL,2025,Nottingham Forest FC,AFC Bournemouth,,,,TIMED
+2026-05-24,EPL,2025,Tottenham Hotspur FC,Everton FC,,,,TIMED
+2026-05-24,EPL,2025,West Ham United FC,Leeds United FC,,,,TIMED
+2025-08-15,LaLiga,2025,Girona FC,Rayo Vallecano de Madrid,1.0,3.0,A,FINISHED
+2025-08-15,LaLiga,2025,Villarreal CF,Real Oviedo,2.0,0.0,H,FINISHED
+2025-08-16,LaLiga,2025,RCD Mallorca,FC Barcelona,0.0,3.0,A,FINISHED
+2025-08-16,LaLiga,2025,Deportivo Alavés,Levante UD,2.0,1.0,H,FINISHED
+2025-08-16,LaLiga,2025,Valencia CF,Real Sociedad de Fútbol,1.0,1.0,D,FINISHED
+2025-08-17,LaLiga,2025,RC Celta de Vigo,Getafe CF,0.0,2.0,A,FINISHED
+2025-08-17,LaLiga,2025,Athletic Club,Sevilla FC,3.0,2.0,H,FINISHED
+2025-08-17,LaLiga,2025,RCD Espanyol de Barcelona,Club Atlético de Madrid,2.0,1.0,H,FINISHED
+2025-08-18,LaLiga,2025,Elche CF,Real Betis Balompié,1.0,1.0,D,FINISHED
+2025-08-19,LaLiga,2025,Real Madrid CF,CA Osasuna,1.0,0.0,H,FINISHED
+2025-08-22,LaLiga,2025,Real Betis Balompié,Deportivo Alavés,1.0,0.0,H,FINISHED
+2025-08-23,LaLiga,2025,RCD Mallorca,RC Celta de Vigo,1.0,1.0,D,FINISHED
+2025-08-23,LaLiga,2025,Club Atlético de Madrid,Elche CF,1.0,1.0,D,FINISHED
+2025-08-23,LaLiga,2025,Levante UD,FC Barcelona,2.0,3.0,A,FINISHED
+2025-08-24,LaLiga,2025,CA Osasuna,Valencia CF,1.0,0.0,H,FINISHED
+2025-08-24,LaLiga,2025,Real Sociedad de Fútbol,RCD Espanyol de Barcelona,2.0,2.0,D,FINISHED
+2025-08-24,LaLiga,2025,Villarreal CF,Girona FC,5.0,0.0,H,FINISHED
+2025-08-24,LaLiga,2025,Real Oviedo,Real Madrid CF,0.0,3.0,A,FINISHED
+2025-08-25,LaLiga,2025,Athletic Club,Rayo Vallecano de Madrid,1.0,0.0,H,FINISHED
+2025-08-25,LaLiga,2025,Sevilla FC,Getafe CF,1.0,2.0,A,FINISHED
+2025-08-27,LaLiga,2025,RC Celta de Vigo,Real Betis Balompié,1.0,1.0,D,FINISHED
+2025-08-29,LaLiga,2025,Elche CF,Levante UD,2.0,0.0,H,FINISHED
+2025-08-29,LaLiga,2025,Valencia CF,Getafe CF,3.0,0.0,H,FINISHED
+2025-08-30,LaLiga,2025,Deportivo Alavés,Club Atlético de Madrid,1.0,1.0,D,FINISHED
+2025-08-30,LaLiga,2025,Real Oviedo,Real Sociedad de Fútbol,1.0,0.0,H,FINISHED
+2025-08-30,LaLiga,2025,Girona FC,Sevilla FC,0.0,2.0,A,FINISHED
+2025-08-30,LaLiga,2025,Real Madrid CF,RCD Mallorca,2.0,1.0,H,FINISHED
+2025-08-31,LaLiga,2025,RC Celta de Vigo,Villarreal CF,1.0,1.0,D,FINISHED
+2025-08-31,LaLiga,2025,Real Betis Balompié,Athletic Club,1.0,2.0,A,FINISHED
+2025-08-31,LaLiga,2025,RCD Espanyol de Barcelona,CA Osasuna,1.0,0.0,H,FINISHED
+2025-08-31,LaLiga,2025,Rayo Vallecano de Madrid,FC Barcelona,1.0,1.0,D,FINISHED
+2025-09-12,LaLiga,2025,Sevilla FC,Elche CF,2.0,2.0,D,FINISHED
+2025-09-13,LaLiga,2025,Getafe CF,Real Oviedo,2.0,0.0,H,FINISHED
+2025-09-13,LaLiga,2025,Real Sociedad de Fútbol,Real Madrid CF,1.0,2.0,A,FINISHED
+2025-09-13,LaLiga,2025,Athletic Club,Deportivo Alavés,0.0,1.0,A,FINISHED
+2025-09-13,LaLiga,2025,Club Atlético de Madrid,Villarreal CF,2.0,0.0,H,FINISHED
+2025-09-14,LaLiga,2025,RC Celta de Vigo,Girona FC,1.0,1.0,D,FINISHED
+2025-09-14,LaLiga,2025,Levante UD,Real Betis Balompié,2.0,2.0,D,FINISHED
+2025-09-14,LaLiga,2025,CA Osasuna,Rayo Vallecano de Madrid,2.0,0.0,H,FINISHED
+2025-09-14,LaLiga,2025,FC Barcelona,Valencia CF,6.0,0.0,H,FINISHED
+2025-09-15,LaLiga,2025,RCD Espanyol de Barcelona,RCD Mallorca,3.0,2.0,H,FINISHED
+2025-09-19,LaLiga,2025,Real Betis Balompié,Real Sociedad de Fútbol,3.0,1.0,H,FINISHED
+2025-09-20,LaLiga,2025,Girona FC,Levante UD,0.0,4.0,A,FINISHED
+2025-09-20,LaLiga,2025,Real Madrid CF,RCD Espanyol de Barcelona,2.0,0.0,H,FINISHED
+2025-09-20,LaLiga,2025,Villarreal CF,CA Osasuna,2.0,1.0,H,FINISHED
+2025-09-20,LaLiga,2025,Deportivo Alavés,Sevilla FC,1.0,2.0,A,FINISHED
+2025-09-20,LaLiga,2025,Valencia CF,Athletic Club,2.0,0.0,H,FINISHED
+2025-09-21,LaLiga,2025,Rayo Vallecano de Madrid,RC Celta de Vigo,1.0,1.0,D,FINISHED
+2025-09-21,LaLiga,2025,RCD Mallorca,Club Atlético de Madrid,1.0,1.0,D,FINISHED
+2025-09-21,LaLiga,2025,Elche CF,Real Oviedo,1.0,0.0,H,FINISHED
+2025-09-21,LaLiga,2025,FC Barcelona,Getafe CF,3.0,0.0,H,FINISHED
+2025-09-23,LaLiga,2025,Athletic Club,Girona FC,1.0,1.0,D,FINISHED
+2025-09-23,LaLiga,2025,RCD Espanyol de Barcelona,Valencia CF,2.0,2.0,D,FINISHED
+2025-09-23,LaLiga,2025,Levante UD,Real Madrid CF,1.0,4.0,A,FINISHED
+2025-09-23,LaLiga,2025,Sevilla FC,Villarreal CF,1.0,2.0,A,FINISHED
+2025-09-24,LaLiga,2025,Getafe CF,Deportivo Alavés,1.0,1.0,D,FINISHED
+2025-09-24,LaLiga,2025,Club Atlético de Madrid,Rayo Vallecano de Madrid,3.0,2.0,H,FINISHED
+2025-09-24,LaLiga,2025,Real Sociedad de Fútbol,RCD Mallorca,1.0,0.0,H,FINISHED
+2025-09-25,LaLiga,2025,CA Osasuna,Elche CF,1.0,1.0,D,FINISHED
+2025-09-25,LaLiga,2025,Real Oviedo,FC Barcelona,1.0,3.0,A,FINISHED
+2025-09-26,LaLiga,2025,Girona FC,RCD Espanyol de Barcelona,0.0,0.0,D,FINISHED
+2025-09-27,LaLiga,2025,Getafe CF,Levante UD,1.0,1.0,D,FINISHED
+2025-09-27,LaLiga,2025,Club Atlético de Madrid,Real Madrid CF,5.0,2.0,H,FINISHED
+2025-09-27,LaLiga,2025,RCD Mallorca,Deportivo Alavés,1.0,0.0,H,FINISHED
+2025-09-27,LaLiga,2025,Villarreal CF,Athletic Club,1.0,0.0,H,FINISHED
+2025-09-28,LaLiga,2025,Rayo Vallecano de Madrid,Sevilla FC,0.0,1.0,A,FINISHED
+2025-09-28,LaLiga,2025,Elche CF,RC Celta de Vigo,2.0,1.0,H,FINISHED
+2025-09-28,LaLiga,2025,FC Barcelona,Real Sociedad de Fútbol,2.0,1.0,H,FINISHED
+2025-09-28,LaLiga,2025,Real Betis Balompié,CA Osasuna,2.0,0.0,H,FINISHED
+2025-09-30,LaLiga,2025,Valencia CF,Real Oviedo,1.0,2.0,A,FINISHED
+2025-10-03,LaLiga,2025,CA Osasuna,Getafe CF,2.0,1.0,H,FINISHED
+2025-10-04,LaLiga,2025,Real Oviedo,Levante UD,0.0,2.0,A,FINISHED
+2025-10-04,LaLiga,2025,Girona FC,Valencia CF,2.0,1.0,H,FINISHED
+2025-10-04,LaLiga,2025,Athletic Club,RCD Mallorca,2.0,1.0,H,FINISHED
+2025-10-04,LaLiga,2025,Real Madrid CF,Villarreal CF,3.0,1.0,H,FINISHED
+2025-10-05,LaLiga,2025,Deportivo Alavés,Elche CF,3.0,1.0,H,FINISHED
+2025-10-05,LaLiga,2025,Sevilla FC,FC Barcelona,4.0,1.0,H,FINISHED
+2025-10-05,LaLiga,2025,RCD Espanyol de Barcelona,Real Betis Balompié,1.0,2.0,A,FINISHED
+2025-10-05,LaLiga,2025,Real Sociedad de Fútbol,Rayo Vallecano de Madrid,0.0,1.0,A,FINISHED
+2025-10-05,LaLiga,2025,RC Celta de Vigo,Club Atlético de Madrid,1.0,1.0,D,FINISHED
+2025-10-17,LaLiga,2025,Real Oviedo,RCD Espanyol de Barcelona,0.0,2.0,A,FINISHED
+2025-10-18,LaLiga,2025,Sevilla FC,RCD Mallorca,1.0,3.0,A,FINISHED
+2025-10-18,LaLiga,2025,FC Barcelona,Girona FC,2.0,1.0,H,FINISHED
+2025-10-18,LaLiga,2025,Villarreal CF,Real Betis Balompié,2.0,2.0,D,FINISHED
+2025-10-18,LaLiga,2025,Club Atlético de Madrid,CA Osasuna,1.0,0.0,H,FINISHED
+2025-10-19,LaLiga,2025,Elche CF,Athletic Club,0.0,0.0,D,FINISHED
+2025-10-19,LaLiga,2025,RC Celta de Vigo,Real Sociedad de Fútbol,1.0,1.0,D,FINISHED
+2025-10-19,LaLiga,2025,Levante UD,Rayo Vallecano de Madrid,0.0,3.0,A,FINISHED
+2025-10-19,LaLiga,2025,Getafe CF,Real Madrid CF,0.0,1.0,A,FINISHED
+2025-10-20,LaLiga,2025,Deportivo Alavés,Valencia CF,0.0,0.0,D,FINISHED
+2025-10-24,LaLiga,2025,Real Sociedad de Fútbol,Sevilla FC,2.0,1.0,H,FINISHED
+2025-10-25,LaLiga,2025,Girona FC,Real Oviedo,3.0,3.0,D,FINISHED
+2025-10-25,LaLiga,2025,RCD Espanyol de Barcelona,Elche CF,1.0,0.0,H,FINISHED
+2025-10-25,LaLiga,2025,Athletic Club,Getafe CF,0.0,1.0,A,FINISHED
+2025-10-25,LaLiga,2025,Valencia CF,Villarreal CF,0.0,2.0,A,FINISHED
+2025-10-26,LaLiga,2025,RCD Mallorca,Levante UD,1.0,1.0,D,FINISHED
+2025-10-26,LaLiga,2025,Real Madrid CF,FC Barcelona,2.0,1.0,H,FINISHED
+2025-10-26,LaLiga,2025,CA Osasuna,RC Celta de Vigo,2.0,3.0,A,FINISHED
+2025-10-26,LaLiga,2025,Rayo Vallecano de Madrid,Deportivo Alavés,1.0,0.0,H,FINISHED
+2025-10-27,LaLiga,2025,Real Betis Balompié,Club Atlético de Madrid,0.0,2.0,A,FINISHED
+2025-10-31,LaLiga,2025,Getafe CF,Girona FC,2.0,1.0,H,FINISHED
+2025-11-01,LaLiga,2025,Villarreal CF,Rayo Vallecano de Madrid,4.0,0.0,H,FINISHED
+2025-11-01,LaLiga,2025,Club Atlético de Madrid,Sevilla FC,3.0,0.0,H,FINISHED
+2025-11-01,LaLiga,2025,Real Sociedad de Fútbol,Athletic Club,3.0,2.0,H,FINISHED
+2025-11-01,LaLiga,2025,Real Madrid CF,Valencia CF,4.0,0.0,H,FINISHED
+2025-11-02,LaLiga,2025,Levante UD,RC Celta de Vigo,1.0,2.0,A,FINISHED
+2025-11-02,LaLiga,2025,Deportivo Alavés,RCD Espanyol de Barcelona,2.0,1.0,H,FINISHED
+2025-11-02,LaLiga,2025,FC Barcelona,Elche CF,3.0,1.0,H,FINISHED
+2025-11-02,LaLiga,2025,Real Betis Balompié,RCD Mallorca,3.0,0.0,H,FINISHED
+2025-11-03,LaLiga,2025,Real Oviedo,CA Osasuna,0.0,0.0,D,FINISHED
+2025-11-07,LaLiga,2025,Elche CF,Real Sociedad de Fútbol,1.0,1.0,D,FINISHED
+2025-11-08,LaLiga,2025,Girona FC,Deportivo Alavés,1.0,0.0,H,FINISHED
+2025-11-08,LaLiga,2025,Sevilla FC,CA Osasuna,1.0,0.0,H,FINISHED
+2025-11-08,LaLiga,2025,Club Atlético de Madrid,Levante UD,3.0,1.0,H,FINISHED
+2025-11-08,LaLiga,2025,RCD Espanyol de Barcelona,Villarreal CF,0.0,2.0,A,FINISHED
+2025-11-09,LaLiga,2025,Athletic Club,Real Oviedo,1.0,0.0,H,FINISHED
+2025-11-09,LaLiga,2025,Rayo Vallecano de Madrid,Real Madrid CF,0.0,0.0,D,FINISHED
+2025-11-09,LaLiga,2025,Valencia CF,Real Betis Balompié,1.0,1.0,D,FINISHED
+2025-11-09,LaLiga,2025,RCD Mallorca,Getafe CF,1.0,0.0,H,FINISHED
+2025-11-09,LaLiga,2025,RC Celta de Vigo,FC Barcelona,2.0,4.0,A,FINISHED
+2025-11-21,LaLiga,2025,Valencia CF,Levante UD,1.0,0.0,H,FINISHED
+2025-11-22,LaLiga,2025,Deportivo Alavés,RC Celta de Vigo,0.0,1.0,A,FINISHED
+2025-11-22,LaLiga,2025,FC Barcelona,Athletic Club,4.0,0.0,H,FINISHED
+2025-11-22,LaLiga,2025,CA Osasuna,Real Sociedad de Fútbol,1.0,3.0,A,FINISHED
+2025-11-22,LaLiga,2025,Villarreal CF,RCD Mallorca,2.0,1.0,H,FINISHED
+2025-11-23,LaLiga,2025,Real Oviedo,Rayo Vallecano de Madrid,0.0,0.0,D,FINISHED
+2025-11-23,LaLiga,2025,Real Betis Balompié,Girona FC,1.0,1.0,D,FINISHED
+2025-11-23,LaLiga,2025,Getafe CF,Club Atlético de Madrid,0.0,1.0,A,FINISHED
+2025-11-23,LaLiga,2025,Elche CF,Real Madrid CF,2.0,2.0,D,FINISHED
+2025-11-24,LaLiga,2025,RCD Espanyol de Barcelona,Sevilla FC,2.0,1.0,H,FINISHED
+2025-11-28,LaLiga,2025,Getafe CF,Elche CF,1.0,0.0,H,FINISHED
+2025-11-29,LaLiga,2025,RCD Mallorca,CA Osasuna,2.0,2.0,D,FINISHED
+2025-11-29,LaLiga,2025,FC Barcelona,Deportivo Alavés,3.0,1.0,H,FINISHED
+2025-11-29,LaLiga,2025,Levante UD,Athletic Club,0.0,2.0,A,FINISHED
+2025-11-29,LaLiga,2025,Club Atlético de Madrid,Real Oviedo,2.0,0.0,H,FINISHED
+2025-11-30,LaLiga,2025,Real Sociedad de Fútbol,Villarreal CF,2.0,3.0,A,FINISHED
+2025-11-30,LaLiga,2025,Sevilla FC,Real Betis Balompié,0.0,2.0,A,FINISHED
+2025-11-30,LaLiga,2025,RC Celta de Vigo,RCD Espanyol de Barcelona,0.0,1.0,A,FINISHED
+2025-11-30,LaLiga,2025,Girona FC,Real Madrid CF,1.0,1.0,D,FINISHED
+2025-12-01,LaLiga,2025,Rayo Vallecano de Madrid,Valencia CF,1.0,1.0,D,FINISHED
+2025-12-02,LaLiga,2025,FC Barcelona,Club Atlético de Madrid,3.0,1.0,H,FINISHED
+2025-12-03,LaLiga,2025,Athletic Club,Real Madrid CF,0.0,3.0,A,FINISHED
+2025-12-05,LaLiga,2025,Real Oviedo,RCD Mallorca,0.0,0.0,D,FINISHED
+2025-12-06,LaLiga,2025,Villarreal CF,Getafe CF,2.0,0.0,H,FINISHED
+2025-12-06,LaLiga,2025,Deportivo Alavés,Real Sociedad de Fútbol,1.0,0.0,H,FINISHED
+2025-12-06,LaLiga,2025,Real Betis Balompié,FC Barcelona,3.0,5.0,A,FINISHED
+2025-12-06,LaLiga,2025,Athletic Club,Club Atlético de Madrid,1.0,0.0,H,FINISHED
+2025-12-07,LaLiga,2025,Elche CF,Girona FC,3.0,0.0,H,FINISHED
+2025-12-07,LaLiga,2025,Valencia CF,Sevilla FC,1.0,1.0,D,FINISHED
+2025-12-07,LaLiga,2025,RCD Espanyol de Barcelona,Rayo Vallecano de Madrid,1.0,0.0,H,FINISHED
+2025-12-07,LaLiga,2025,Real Madrid CF,RC Celta de Vigo,0.0,2.0,A,FINISHED
+2025-12-08,LaLiga,2025,CA Osasuna,Levante UD,2.0,0.0,H,FINISHED
+2025-12-12,LaLiga,2025,Real Sociedad de Fútbol,Girona FC,1.0,2.0,A,FINISHED
+2025-12-13,LaLiga,2025,Club Atlético de Madrid,Valencia CF,2.0,1.0,H,FINISHED
+2025-12-13,LaLiga,2025,RCD Mallorca,Elche CF,3.0,1.0,H,FINISHED
+2025-12-13,LaLiga,2025,FC Barcelona,CA Osasuna,2.0,0.0,H,FINISHED
+2025-12-13,LaLiga,2025,Getafe CF,RCD Espanyol de Barcelona,0.0,1.0,A,FINISHED
+2025-12-14,LaLiga,2025,Sevilla FC,Real Oviedo,4.0,0.0,H,FINISHED
+2025-12-14,LaLiga,2025,RC Celta de Vigo,Athletic Club,2.0,0.0,H,FINISHED
+2025-12-14,LaLiga,2025,Deportivo Alavés,Real Madrid CF,1.0,2.0,A,FINISHED
+2025-12-15,LaLiga,2025,Rayo Vallecano de Madrid,Real Betis Balompié,0.0,0.0,D,FINISHED
+2025-12-19,LaLiga,2025,Valencia CF,RCD Mallorca,1.0,1.0,D,FINISHED
+2025-12-20,LaLiga,2025,Real Oviedo,RC Celta de Vigo,0.0,0.0,D,FINISHED
+2025-12-20,LaLiga,2025,Levante UD,Real Sociedad de Fútbol,1.0,1.0,D,FINISHED
+2025-12-20,LaLiga,2025,CA Osasuna,Deportivo Alavés,3.0,0.0,H,FINISHED
+2025-12-20,LaLiga,2025,Real Madrid CF,Sevilla FC,2.0,0.0,H,FINISHED
+2025-12-21,LaLiga,2025,Girona FC,Club Atlético de Madrid,0.0,3.0,A,FINISHED
+2025-12-21,LaLiga,2025,Villarreal CF,FC Barcelona,0.0,2.0,A,FINISHED
+2025-12-21,LaLiga,2025,Elche CF,Rayo Vallecano de Madrid,4.0,0.0,H,FINISHED
+2025-12-21,LaLiga,2025,Real Betis Balompié,Getafe CF,4.0,0.0,H,FINISHED
+2025-12-22,LaLiga,2025,Athletic Club,RCD Espanyol de Barcelona,1.0,2.0,A,FINISHED
+2026-01-02,LaLiga,2025,Rayo Vallecano de Madrid,Getafe CF,1.0,1.0,D,FINISHED
+2026-01-03,LaLiga,2025,RC Celta de Vigo,Valencia CF,4.0,1.0,H,FINISHED
+2026-01-03,LaLiga,2025,CA Osasuna,Athletic Club,1.0,1.0,D,FINISHED
+2026-01-03,LaLiga,2025,Elche CF,Villarreal CF,1.0,3.0,A,FINISHED
+2026-01-03,LaLiga,2025,RCD Espanyol de Barcelona,FC Barcelona,0.0,2.0,A,FINISHED
+2026-01-04,LaLiga,2025,Sevilla FC,Levante UD,0.0,3.0,A,FINISHED
+2026-01-04,LaLiga,2025,Real Madrid CF,Real Betis Balompié,5.0,1.0,H,FINISHED
+2026-01-04,LaLiga,2025,Deportivo Alavés,Real Oviedo,1.0,1.0,D,FINISHED
+2026-01-04,LaLiga,2025,RCD Mallorca,Girona FC,1.0,2.0,A,FINISHED
+2026-01-04,LaLiga,2025,Real Sociedad de Fútbol,Club Atlético de Madrid,1.0,1.0,D,FINISHED
+2026-01-09,LaLiga,2025,Getafe CF,Real Sociedad de Fútbol,1.0,2.0,A,FINISHED
+2026-01-10,LaLiga,2025,Real Oviedo,Real Betis Balompié,1.0,1.0,D,FINISHED
+2026-01-10,LaLiga,2025,Villarreal CF,Deportivo Alavés,3.0,1.0,H,FINISHED
+2026-01-10,LaLiga,2025,Girona FC,CA Osasuna,1.0,0.0,H,FINISHED
+2026-01-10,LaLiga,2025,Valencia CF,Elche CF,1.0,1.0,D,FINISHED
+2026-01-11,LaLiga,2025,Rayo Vallecano de Madrid,RCD Mallorca,2.0,1.0,H,FINISHED
+2026-01-11,LaLiga,2025,Levante UD,RCD Espanyol de Barcelona,1.0,1.0,D,FINISHED
+2026-01-12,LaLiga,2025,Sevilla FC,RC Celta de Vigo,0.0,1.0,A,FINISHED
+2026-01-16,LaLiga,2025,RCD Espanyol de Barcelona,Girona FC,0.0,2.0,A,FINISHED
+2026-01-17,LaLiga,2025,Real Madrid CF,Levante UD,2.0,0.0,H,FINISHED
+2026-01-17,LaLiga,2025,RCD Mallorca,Athletic Club,3.0,2.0,H,FINISHED
+2026-01-17,LaLiga,2025,CA Osasuna,Real Oviedo,3.0,2.0,H,FINISHED
+2026-01-17,LaLiga,2025,Real Betis Balompié,Villarreal CF,2.0,0.0,H,FINISHED
+2026-01-18,LaLiga,2025,Getafe CF,Valencia CF,0.0,1.0,A,FINISHED
+2026-01-18,LaLiga,2025,Club Atlético de Madrid,Deportivo Alavés,1.0,0.0,H,FINISHED
+2026-01-18,LaLiga,2025,RC Celta de Vigo,Rayo Vallecano de Madrid,3.0,0.0,H,FINISHED
+2026-01-18,LaLiga,2025,Real Sociedad de Fútbol,FC Barcelona,2.0,1.0,H,FINISHED
+2026-01-19,LaLiga,2025,Elche CF,Sevilla FC,2.0,2.0,D,FINISHED
+2026-01-23,LaLiga,2025,Levante UD,Elche CF,3.0,2.0,H,FINISHED
+2026-01-24,LaLiga,2025,Rayo Vallecano de Madrid,CA Osasuna,1.0,3.0,A,FINISHED
+2026-01-24,LaLiga,2025,Valencia CF,RCD Espanyol de Barcelona,3.0,2.0,H,FINISHED
+2026-01-24,LaLiga,2025,Sevilla FC,Athletic Club,2.0,1.0,H,FINISHED
+2026-01-24,LaLiga,2025,Villarreal CF,Real Madrid CF,0.0,2.0,A,FINISHED
+2026-01-25,LaLiga,2025,Club Atlético de Madrid,RCD Mallorca,3.0,0.0,H,FINISHED
+2026-01-25,LaLiga,2025,FC Barcelona,Real Oviedo,3.0,0.0,H,FINISHED
+2026-01-25,LaLiga,2025,Real Sociedad de Fútbol,RC Celta de Vigo,3.0,1.0,H,FINISHED
+2026-01-25,LaLiga,2025,Deportivo Alavés,Real Betis Balompié,2.0,1.0,H,FINISHED
+2026-01-26,LaLiga,2025,Girona FC,Getafe CF,1.0,1.0,D,FINISHED
+2026-01-30,LaLiga,2025,RCD Espanyol de Barcelona,Deportivo Alavés,1.0,2.0,A,FINISHED
+2026-01-31,LaLiga,2025,Real Oviedo,Girona FC,1.0,0.0,H,FINISHED
+2026-01-31,LaLiga,2025,CA Osasuna,Villarreal CF,2.0,2.0,D,FINISHED
+2026-01-31,LaLiga,2025,Levante UD,Club Atlético de Madrid,0.0,0.0,D,FINISHED
+2026-01-31,LaLiga,2025,Elche CF,FC Barcelona,1.0,3.0,A,FINISHED
+2026-02-01,LaLiga,2025,Real Madrid CF,Rayo Vallecano de Madrid,2.0,1.0,H,FINISHED
+2026-02-01,LaLiga,2025,Real Betis Balompié,Valencia CF,2.0,1.0,H,FINISHED
+2026-02-01,LaLiga,2025,Getafe CF,RC Celta de Vigo,0.0,0.0,D,FINISHED
+2026-02-01,LaLiga,2025,Athletic Club,Real Sociedad de Fútbol,1.0,1.0,D,FINISHED
+2026-02-02,LaLiga,2025,RCD Mallorca,Sevilla FC,4.0,1.0,H,FINISHED
+2026-02-06,LaLiga,2025,RC Celta de Vigo,CA Osasuna,1.0,2.0,A,FINISHED
+2026-02-07,LaLiga,2025,FC Barcelona,RCD Mallorca,3.0,0.0,H,FINISHED
+2026-02-07,LaLiga,2025,Real Sociedad de Fútbol,Elche CF,3.0,1.0,H,FINISHED
+2026-02-08,LaLiga,2025,Deportivo Alavés,Getafe CF,0.0,2.0,A,FINISHED
+2026-02-08,LaLiga,2025,Athletic Club,Levante UD,4.0,2.0,H,FINISHED
+2026-02-08,LaLiga,2025,Sevilla FC,Girona FC,1.0,1.0,D,FINISHED
+2026-02-08,LaLiga,2025,Club Atlético de Madrid,Real Betis Balompié,0.0,1.0,A,FINISHED
+2026-02-08,LaLiga,2025,Valencia CF,Real Madrid CF,0.0,2.0,A,FINISHED
+2026-02-09,LaLiga,2025,Villarreal CF,RCD Espanyol de Barcelona,4.0,1.0,H,FINISHED
+2026-02-13,LaLiga,2025,Elche CF,CA Osasuna,0.0,0.0,D,FINISHED
+2026-02-14,LaLiga,2025,RCD Espanyol de Barcelona,RC Celta de Vigo,2.0,2.0,D,FINISHED
+2026-02-14,LaLiga,2025,Getafe CF,Villarreal CF,2.0,1.0,H,FINISHED
+2026-02-14,LaLiga,2025,Sevilla FC,Deportivo Alavés,1.0,1.0,D,FINISHED
+2026-02-14,LaLiga,2025,Real Madrid CF,Real Sociedad de Fútbol,4.0,1.0,H,FINISHED
+2026-02-15,LaLiga,2025,Real Oviedo,Athletic Club,1.0,2.0,A,FINISHED
+2026-02-15,LaLiga,2025,Rayo Vallecano de Madrid,Club Atlético de Madrid,3.0,0.0,H,FINISHED
+2026-02-15,LaLiga,2025,Levante UD,Valencia CF,0.0,2.0,A,FINISHED
+2026-02-15,LaLiga,2025,RCD Mallorca,Real Betis Balompié,1.0,2.0,A,FINISHED
+2026-02-16,LaLiga,2025,Girona FC,FC Barcelona,2.0,1.0,H,FINISHED
+2026-02-18,LaLiga,2025,Levante UD,Villarreal CF,0.0,1.0,A,FINISHED
+2026-02-20,LaLiga,2025,Athletic Club,Elche CF,2.0,1.0,H,FINISHED
+2026-02-21,LaLiga,2025,Real Sociedad de Fútbol,Real Oviedo,3.0,3.0,D,FINISHED
+2026-02-21,LaLiga,2025,Real Betis Balompié,Rayo Vallecano de Madrid,1.0,1.0,D,FINISHED
+2026-02-21,LaLiga,2025,CA Osasuna,Real Madrid CF,2.0,1.0,H,FINISHED
+2026-02-21,LaLiga,2025,Club Atlético de Madrid,RCD Espanyol de Barcelona,4.0,2.0,H,FINISHED
+2026-02-22,LaLiga,2025,Getafe CF,Sevilla FC,0.0,1.0,A,FINISHED
+2026-02-22,LaLiga,2025,FC Barcelona,Levante UD,3.0,0.0,H,FINISHED
+2026-02-22,LaLiga,2025,RC Celta de Vigo,RCD Mallorca,2.0,0.0,H,FINISHED
+2026-02-22,LaLiga,2025,Villarreal CF,Valencia CF,2.0,1.0,H,FINISHED
+2026-02-23,LaLiga,2025,Deportivo Alavés,Girona FC,2.0,2.0,D,FINISHED
+2026-02-27,LaLiga,2025,Levante UD,Deportivo Alavés,2.0,0.0,H,FINISHED
+2026-02-28,LaLiga,2025,Rayo Vallecano de Madrid,Athletic Club,1.0,1.0,D,FINISHED
+2026-02-28,LaLiga,2025,FC Barcelona,Villarreal CF,4.0,1.0,H,FINISHED
+2026-02-28,LaLiga,2025,RCD Mallorca,Real Sociedad de Fútbol,0.0,1.0,A,FINISHED
+2026-02-28,LaLiga,2025,Real Oviedo,Club Atlético de Madrid,0.0,1.0,A,FINISHED
+2026-03-01,LaLiga,2025,Elche CF,RCD Espanyol de Barcelona,2.0,2.0,D,FINISHED
+2026-03-01,LaLiga,2025,Valencia CF,CA Osasuna,1.0,0.0,H,FINISHED
+2026-03-01,LaLiga,2025,Real Betis Balompié,Sevilla FC,2.0,2.0,D,FINISHED
+2026-03-01,LaLiga,2025,Girona FC,RC Celta de Vigo,1.0,2.0,A,FINISHED
+2026-03-02,LaLiga,2025,Real Madrid CF,Getafe CF,,,,TIMED
+2026-03-04,LaLiga,2025,Rayo Vallecano de Madrid,Real Oviedo,,,,TIMED
+2026-03-06,LaLiga,2025,RC Celta de Vigo,Real Madrid CF,,,,TIMED
+2026-03-07,LaLiga,2025,CA Osasuna,RCD Mallorca,,,,TIMED
+2026-03-07,LaLiga,2025,Levante UD,Girona FC,,,,TIMED
+2026-03-07,LaLiga,2025,Club Atlético de Madrid,Real Sociedad de Fútbol,,,,TIMED
+2026-03-07,LaLiga,2025,Athletic Club,FC Barcelona,,,,TIMED
+2026-03-08,LaLiga,2025,Villarreal CF,Elche CF,,,,TIMED
+2026-03-08,LaLiga,2025,Getafe CF,Real Betis Balompié,,,,TIMED
+2026-03-08,LaLiga,2025,Sevilla FC,Rayo Vallecano de Madrid,,,,TIMED
+2026-03-08,LaLiga,2025,Valencia CF,Deportivo Alavés,,,,TIMED
+2026-03-09,LaLiga,2025,RCD Espanyol de Barcelona,Real Oviedo,,,,TIMED
+2026-03-13,LaLiga,2025,Deportivo Alavés,Villarreal CF,,,,TIMED
+2026-03-14,LaLiga,2025,Girona FC,Athletic Club,,,,TIMED
+2026-03-14,LaLiga,2025,Club Atlético de Madrid,Getafe CF,,,,TIMED
+2026-03-14,LaLiga,2025,Real Oviedo,Valencia CF,,,,TIMED
+2026-03-14,LaLiga,2025,Real Madrid CF,Elche CF,,,,TIMED
+2026-03-15,LaLiga,2025,RCD Mallorca,RCD Espanyol de Barcelona,,,,TIMED
+2026-03-15,LaLiga,2025,FC Barcelona,Sevilla FC,,,,TIMED
+2026-03-15,LaLiga,2025,Real Betis Balompié,RC Celta de Vigo,,,,TIMED
+2026-03-15,LaLiga,2025,Real Sociedad de Fútbol,CA Osasuna,,,,TIMED
+2026-03-16,LaLiga,2025,Rayo Vallecano de Madrid,Levante UD,,,,TIMED
+2026-03-20,LaLiga,2025,Villarreal CF,Real Sociedad de Fútbol,,,,TIMED
+2026-03-21,LaLiga,2025,Elche CF,RCD Mallorca,,,,TIMED
+2026-03-21,LaLiga,2025,RCD Espanyol de Barcelona,Getafe CF,,,,TIMED
+2026-03-21,LaLiga,2025,Levante UD,Real Oviedo,,,,TIMED
+2026-03-21,LaLiga,2025,CA Osasuna,Girona FC,,,,TIMED
+2026-03-21,LaLiga,2025,Sevilla FC,Valencia CF,,,,TIMED
+2026-03-22,LaLiga,2025,FC Barcelona,Rayo Vallecano de Madrid,,,,TIMED
+2026-03-22,LaLiga,2025,RC Celta de Vigo,Deportivo Alavés,,,,TIMED
+2026-03-22,LaLiga,2025,Athletic Club,Real Betis Balompié,,,,TIMED
+2026-03-22,LaLiga,2025,Real Madrid CF,Club Atlético de Madrid,,,,TIMED
+2026-04-05,LaLiga,2025,Deportivo Alavés,CA Osasuna,,,,SCHEDULED
+2026-04-05,LaLiga,2025,Club Atlético de Madrid,FC Barcelona,,,,SCHEDULED
+2026-04-05,LaLiga,2025,Real Betis Balompié,RCD Espanyol de Barcelona,,,,SCHEDULED
+2026-04-05,LaLiga,2025,Girona FC,Villarreal CF,,,,SCHEDULED
+2026-04-05,LaLiga,2025,RCD Mallorca,Real Madrid CF,,,,SCHEDULED
+2026-04-05,LaLiga,2025,Real Oviedo,Sevilla FC,,,,SCHEDULED
+2026-04-05,LaLiga,2025,Getafe CF,Athletic Club,,,,SCHEDULED
+2026-04-05,LaLiga,2025,Valencia CF,RC Celta de Vigo,,,,SCHEDULED
+2026-04-05,LaLiga,2025,Rayo Vallecano de Madrid,Elche CF,,,,SCHEDULED
+2026-04-05,LaLiga,2025,Real Sociedad de Fútbol,Levante UD,,,,SCHEDULED
+2026-04-12,LaLiga,2025,FC Barcelona,RCD Espanyol de Barcelona,,,,SCHEDULED
+2026-04-12,LaLiga,2025,RC Celta de Vigo,Real Oviedo,,,,SCHEDULED
+2026-04-12,LaLiga,2025,Elche CF,Valencia CF,,,,SCHEDULED
+2026-04-12,LaLiga,2025,RCD Mallorca,Rayo Vallecano de Madrid,,,,SCHEDULED
+2026-04-12,LaLiga,2025,Real Sociedad de Fútbol,Deportivo Alavés,,,,SCHEDULED
+2026-04-12,LaLiga,2025,Sevilla FC,Club Atlético de Madrid,,,,SCHEDULED
+2026-04-12,LaLiga,2025,CA Osasuna,Real Betis Balompié,,,,SCHEDULED
+2026-04-12,LaLiga,2025,Levante UD,Getafe CF,,,,SCHEDULED
+2026-04-12,LaLiga,2025,Real Madrid CF,Girona FC,,,,SCHEDULED
+2026-04-12,LaLiga,2025,Athletic Club,Villarreal CF,,,,SCHEDULED
+2026-04-22,LaLiga,2025,Athletic Club,CA Osasuna,,,,SCHEDULED
+2026-04-22,LaLiga,2025,FC Barcelona,RC Celta de Vigo,,,,SCHEDULED
+2026-04-22,LaLiga,2025,Levante UD,Sevilla FC,,,,SCHEDULED
+2026-04-22,LaLiga,2025,RCD Mallorca,Valencia CF,,,,SCHEDULED
+2026-04-22,LaLiga,2025,Real Oviedo,Villarreal CF,,,,SCHEDULED
+2026-04-22,LaLiga,2025,Real Madrid CF,Deportivo Alavés,,,,SCHEDULED
+2026-04-22,LaLiga,2025,Elche CF,Club Atlético de Madrid,,,,SCHEDULED
+2026-04-22,LaLiga,2025,Girona FC,Real Betis Balompié,,,,SCHEDULED
+2026-04-22,LaLiga,2025,Rayo Vallecano de Madrid,RCD Espanyol de Barcelona,,,,SCHEDULED
+2026-04-22,LaLiga,2025,Real Sociedad de Fútbol,Getafe CF,,,,SCHEDULED
+2026-04-26,LaLiga,2025,Deportivo Alavés,RCD Mallorca,,,,SCHEDULED
+2026-04-26,LaLiga,2025,Real Betis Balompié,Real Madrid CF,,,,SCHEDULED
+2026-04-26,LaLiga,2025,RCD Espanyol de Barcelona,Levante UD,,,,SCHEDULED
+2026-04-26,LaLiga,2025,CA Osasuna,Sevilla FC,,,,SCHEDULED
+2026-04-26,LaLiga,2025,Rayo Vallecano de Madrid,Real Sociedad de Fútbol,,,,SCHEDULED
+2026-04-26,LaLiga,2025,Club Atlético de Madrid,Athletic Club,,,,SCHEDULED
+2026-04-26,LaLiga,2025,Getafe CF,FC Barcelona,,,,SCHEDULED
+2026-04-26,LaLiga,2025,Villarreal CF,RC Celta de Vigo,,,,SCHEDULED
+2026-04-26,LaLiga,2025,Real Oviedo,Elche CF,,,,SCHEDULED
+2026-04-26,LaLiga,2025,Valencia CF,Girona FC,,,,SCHEDULED
+2026-05-03,LaLiga,2025,Deportivo Alavés,Athletic Club,,,,SCHEDULED
+2026-05-03,LaLiga,2025,Real Betis Balompié,Real Oviedo,,,,SCHEDULED
+2026-05-03,LaLiga,2025,RC Celta de Vigo,Elche CF,,,,SCHEDULED
+2026-05-03,LaLiga,2025,RCD Espanyol de Barcelona,Real Madrid CF,,,,SCHEDULED
+2026-05-03,LaLiga,2025,Getafe CF,Rayo Vallecano de Madrid,,,,SCHEDULED
+2026-05-03,LaLiga,2025,Girona FC,RCD Mallorca,,,,SCHEDULED
+2026-05-03,LaLiga,2025,Valencia CF,Club Atlético de Madrid,,,,SCHEDULED
+2026-05-03,LaLiga,2025,CA Osasuna,FC Barcelona,,,,SCHEDULED
+2026-05-03,LaLiga,2025,Villarreal CF,Levante UD,,,,SCHEDULED
+2026-05-03,LaLiga,2025,Sevilla FC,Real Sociedad de Fútbol,,,,SCHEDULED
+2026-05-10,LaLiga,2025,Athletic Club,Valencia CF,,,,SCHEDULED
+2026-05-10,LaLiga,2025,Club Atlético de Madrid,RC Celta de Vigo,,,,SCHEDULED
+2026-05-10,LaLiga,2025,FC Barcelona,Real Madrid CF,,,,SCHEDULED
+2026-05-10,LaLiga,2025,Levante UD,CA Osasuna,,,,SCHEDULED
+2026-05-10,LaLiga,2025,RCD Mallorca,Villarreal CF,,,,SCHEDULED
+2026-05-10,LaLiga,2025,Elche CF,Deportivo Alavés,,,,SCHEDULED
+2026-05-10,LaLiga,2025,Real Sociedad de Fútbol,Real Betis Balompié,,,,SCHEDULED
+2026-05-10,LaLiga,2025,Sevilla FC,RCD Espanyol de Barcelona,,,,SCHEDULED
+2026-05-10,LaLiga,2025,Real Oviedo,Getafe CF,,,,SCHEDULED
+2026-05-10,LaLiga,2025,Rayo Vallecano de Madrid,Girona FC,,,,SCHEDULED
+2026-05-13,LaLiga,2025,Deportivo Alavés,FC Barcelona,,,,SCHEDULED
+2026-05-13,LaLiga,2025,Real Betis Balompié,Elche CF,,,,SCHEDULED
+2026-05-13,LaLiga,2025,RC Celta de Vigo,Levante UD,,,,SCHEDULED
+2026-05-13,LaLiga,2025,Getafe CF,RCD Mallorca,,,,SCHEDULED
+2026-05-13,LaLiga,2025,Girona FC,Real Sociedad de Fútbol,,,,SCHEDULED
+2026-05-13,LaLiga,2025,RCD Espanyol de Barcelona,Athletic Club,,,,SCHEDULED
+2026-05-13,LaLiga,2025,CA Osasuna,Club Atlético de Madrid,,,,SCHEDULED
+2026-05-13,LaLiga,2025,Valencia CF,Rayo Vallecano de Madrid,,,,SCHEDULED
+2026-05-13,LaLiga,2025,Villarreal CF,Sevilla FC,,,,SCHEDULED
+2026-05-13,LaLiga,2025,Real Madrid CF,Real Oviedo,,,,SCHEDULED
+2026-05-17,LaLiga,2025,Athletic Club,RC Celta de Vigo,,,,SCHEDULED
+2026-05-17,LaLiga,2025,Club Atlético de Madrid,Girona FC,,,,SCHEDULED
+2026-05-17,LaLiga,2025,FC Barcelona,Real Betis Balompié,,,,SCHEDULED
+2026-05-17,LaLiga,2025,Elche CF,Getafe CF,,,,SCHEDULED
+2026-05-17,LaLiga,2025,Levante UD,RCD Mallorca,,,,SCHEDULED
+2026-05-17,LaLiga,2025,Rayo Vallecano de Madrid,Villarreal CF,,,,SCHEDULED
+2026-05-17,LaLiga,2025,Real Sociedad de Fútbol,Valencia CF,,,,SCHEDULED
+2026-05-17,LaLiga,2025,Real Oviedo,Deportivo Alavés,,,,SCHEDULED
+2026-05-17,LaLiga,2025,CA Osasuna,RCD Espanyol de Barcelona,,,,SCHEDULED
+2026-05-17,LaLiga,2025,Sevilla FC,Real Madrid CF,,,,SCHEDULED
+2026-05-24,LaLiga,2025,Deportivo Alavés,Rayo Vallecano de Madrid,,,,SCHEDULED
+2026-05-24,LaLiga,2025,Real Betis Balompié,Levante UD,,,,SCHEDULED
+2026-05-24,LaLiga,2025,RC Celta de Vigo,Sevilla FC,,,,SCHEDULED
+2026-05-24,LaLiga,2025,RCD Espanyol de Barcelona,Real Sociedad de Fútbol,,,,SCHEDULED
+2026-05-24,LaLiga,2025,Getafe CF,CA Osasuna,,,,SCHEDULED
+2026-05-24,LaLiga,2025,RCD Mallorca,Real Oviedo,,,,SCHEDULED
+2026-05-24,LaLiga,2025,Real Madrid CF,Athletic Club,,,,SCHEDULED
+2026-05-24,LaLiga,2025,Villarreal CF,Club Atlético de Madrid,,,,SCHEDULED
+2026-05-24,LaLiga,2025,Valencia CF,FC Barcelona,,,,SCHEDULED
+2026-05-24,LaLiga,2025,Girona FC,Elche CF,,,,SCHEDULED
